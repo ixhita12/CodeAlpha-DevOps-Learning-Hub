@@ -41,17 +41,19 @@
 
         <ul class="menu">
 
-            <li class="active">
+            <li>
+               <a href="../index.html">
 
-                <i class="fa-solid fa-house"></i>
+                  <i class="fa-solid fa-house"></i>
 
-                <span>Dashboard</span>
+                 <span>Dashboard</span>
 
+                </a>
             </li>
 
             <li>
 
-                <a href="pages/docker.html">
+                <a href="docker.html">
 
                     <i class="fa-brands fa-docker"></i>
 
@@ -63,7 +65,7 @@
 
             <li>
 
-                <a href="pages/aws.html">
+                <a href="aws.html">
 
                     <i class="fa-brands fa-aws"></i>
 
@@ -75,7 +77,7 @@
 
             <li>
 
-                <a href="pages/jenkins.html">
+                <a href="jenkins.html">
 
                     <i class="fa-solid fa-gears"></i>
 
@@ -87,7 +89,7 @@
 
             <li>
 
-                <a href="pages/terraform.html">
+                <a href="terraform.html">
 
                     <i class="fa-solid fa-cubes"></i>
 
@@ -97,9 +99,9 @@
 
             </li>
 
-            <li>
+            <li class="active">
 
-                <a href="pages/kubernetes.html">
+                <a href="kubernetes.html">
 
                     <i class="fa-solid fa-dharmachakra"></i>
 
@@ -111,7 +113,7 @@
 
             <li>
 
-                <a href="pages/linux.html">
+                <a href="linux.html">
 
                     <i class="fa-brands fa-linux"></i>
 
@@ -123,11 +125,11 @@
 
             <li>
 
-                <a href="pages/git.html">
+                <a href="git.html">
 
                     <i class="fa-brands fa-git-alt"></i>
 
-                    <span>Git & GitHub</span>
+                    <span>Git</span>
 
                 </a>
 
@@ -196,7 +198,7 @@
 
         <i class="fa-solid fa-magnifying-glass"></i>
 
-        <input type="text" placeholder="Search Docker topics...">
+        <input type="text" placeholder="Search Kubernetes topics...">
 
     </div>
 
@@ -229,7 +231,7 @@
 </header>
 <!-- ================= WHAT IS KUBERNETES ================= -->
 
-<section class="doc-section">
+<section class="doc-section" id="what-is-kubernetes">
 
 <h2>☸ What is Kubernetes?</h2>
 
@@ -237,21 +239,22 @@
 alt="What is Kubernetes">
 
 <p>
-<strong>Kubernetes (K8s)</strong> is an open-source container orchestration platform that automates the deployment, scaling and management of containerized applications. Instead of managing containers manually, Kubernetes ensures that applications remain available, scalable and reliable.
+<p>
+<strong>Kubernetes (K8s)</strong> is an open-source container orchestration platform that automates the deployment, scaling and management of containerized applications. Instead of managing containers manually, Kubernetes coordinates the entire lifecycle of containers, ensuring applications remain available, scalable and reliable.
 </p>
 
 <p>
-As applications grow, managing hundreds or even thousands of containers becomes difficult. Kubernetes continuously monitors containers, automatically restarts failed ones, distributes traffic and scales applications based on user demand, making it an essential platform for modern cloud-native applications.
+In a typical workflow, a developer first creates an application and packages it into a Docker container. Kubernetes then takes control by scheduling containers on suitable Worker Nodes, continuously monitoring their health and managing the entire cluster automatically.
 </p>
 
 <p>
-It works seamlessly with Docker and cloud platforms such as AWS, Azure and Google Cloud, allowing organizations to deploy applications efficiently across multiple servers.
+It also provides powerful capabilities such as auto scaling, self-healing, load balancing and rolling updates, allowing organizations to deploy cloud-native applications efficiently on platforms like AWS, Microsoft Azure and Google Cloud.
 </p>
 
 <h3>🌍 Real World Example</h3>
 
 <p>
-Imagine an online shopping application during a festival sale. Thousands of users visit the website at the same time. Kubernetes automatically creates additional containers to handle the increased traffic and removes them when demand decreases, ensuring the application remains fast and available without manual intervention.
+Imagine an e-commerce company launching its festive sale. Developers package the application using Docker and deploy it to Kubernetes. As customer traffic suddenly increases, Kubernetes automatically creates additional Pods, distributes requests across Worker Nodes and replaces failed Pods without affecting users. When traffic decreases, extra Pods are removed automatically, optimizing infrastructure costs.
 </p>
 
 </section>
@@ -300,7 +303,7 @@ Kubernetes was originally developed by Google based on its internal container ma
 
 <!-- ================= KUBERNETES ARCHITECTURE ================= -->
 
-<section class="doc-section">
+<section class="doc-section" id="kubernetes-architecture">
 
 <h2>🏗 Kubernetes Architecture</h2>
 
@@ -308,11 +311,12 @@ Kubernetes was originally developed by Google based on its internal container ma
 alt="Kubernetes Architecture">
 
 <p>
-Kubernetes follows a cluster-based architecture where a <strong>Control Plane</strong> manages the entire cluster and multiple <strong>Worker Nodes</strong> run containerized applications. This architecture provides high availability, scalability and fault tolerance.
+<p>
+Kubernetes follows a cluster architecture consisting of a <strong>Control Plane</strong> and multiple <strong>Worker Nodes</strong>. The Control Plane manages the entire cluster by scheduling workloads, maintaining the desired state and monitoring applications, while Worker Nodes execute containerized applications inside Pods.
 </p>
 
 <p>
-The Control Plane decides where applications should run, monitors the cluster and maintains the desired state. Worker Nodes execute the actual workloads by running Pods that contain one or more containers.
+Whenever a new application is deployed, Kubernetes decides the most suitable Worker Node, schedules Pods automatically and continuously monitors them to ensure the application remains healthy and available.
 </p>
 
 <h3>⚙ Core Components</h3>
@@ -380,10 +384,10 @@ Chooses the best Worker Node to run new Pods.
 </div>
 
 </div>
-
+</section>
 <!-- ================= HOW KUBERNETES WORKS ================= -->
 
-<section class="doc-section">
+<section class="doc-section" id="kubernetes-workflow">
 
 <h2>⚡ How Kubernetes Works</h2>
 
@@ -391,11 +395,12 @@ Chooses the best Worker Node to run new Pods.
 alt="Kubernetes Workflow">
 
 <p>
-Kubernetes continuously monitors the health of applications running inside a cluster. Whenever users send requests, Kubernetes automatically routes traffic to healthy Pods, creates new Pods during high traffic and replaces failed Pods without interrupting the application.
+<p>
+The Kubernetes workflow begins when a developer creates an application and packages it into a Docker container. The container image is then submitted to the Kubernetes Control Plane, which analyzes the cluster and selects the most suitable Worker Node for deployment.
 </p>
 
 <p>
-This automated workflow ensures applications remain highly available, scalable and fault tolerant with minimal manual intervention.
+Once deployed, Pods start running on Worker Nodes. Kubernetes continuously monitors these Pods, automatically replaces failed containers, distributes incoming traffic and scales the application whenever workload increases or decreases.
 </p>
 
 <div class="feature-grid">
@@ -468,8 +473,7 @@ Adds or removes Pods automatically based on application traffic.
 
 <p>
 
-User → Load Balancer → Control Plane → Worker Node → Pod → Response
-
+  Developer → Docker Container → Kubernetes Control Plane → Scheduler → Worker Node → Running Pods
 </p>
 
 </div>
@@ -483,7 +487,7 @@ User → Load Balancer → Control Plane → Worker Node → Pod → Response
 <h2>📈 How Kubernetes Handles High Traffic</h2>
 
 <p>
-Modern applications often experience sudden traffic spikes. Instead of relying on manual intervention, Kubernetes automatically manages application workloads by distributing traffic, scaling Pods and recovering from failures. This helps organizations keep applications available even during peak usage.
+  As application traffic grows, Kubernetes continuously monitors resource usage and automatically adjusts the number of running Pods. Instead of relying on manual intervention, it intelligently distributes workloads across Worker Nodes while ensuring uninterrupted application availability.
 </p>
 
 <div class="feature-grid">
@@ -493,7 +497,7 @@ Modern applications often experience sudden traffic spikes. Instead of relying o
 <h4>📈 Auto Scaling</h4>
 
 <p>
-Automatically creates or removes Pods based on CPU usage or incoming traffic.
+  Automatically creates or removes Pods based on CPU usage or incoming traffic.
 </p>
 
 </div>
@@ -552,13 +556,11 @@ Works seamlessly with AWS, Azure and Google Cloud to manage containerized applic
 
 <div class="note-box">
 
-<h4>🌍 Industry Example</h4>
+ <h4>🌍 Industry Example</h4>
 
-<p>
-
-During an online shopping sale, user traffic may increase from hundreds to thousands of requests per minute. Kubernetes automatically launches additional Pods, balances the traffic and removes extra Pods when demand decreases, ensuring the application stays fast and available.
-
-</p>
+ <p>
+ Netflix, Spotify and many large cloud-native companies rely on Kubernetes to run thousands of containers across multiple servers. During peak traffic, Kubernetes automatically launches additional Pods, balances incoming requests and replaces failed containers without causing downtime.
+ </p>
 
 </div>
 
@@ -566,7 +568,7 @@ During an online shopping sale, user traffic may increase from hundreds to thous
 
 <!-- ================= KUBECTL CHEAT SHEET ================= -->
 
-<section class="doc-section">
+<section class="doc-section" id="kubectl-commands">
 
 <h2>⌨️ kubectl Cheat Sheet</h2>
 

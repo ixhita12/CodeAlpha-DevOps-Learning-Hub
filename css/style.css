@@ -176,14 +176,31 @@ body{
 
     background:#C7B249;
 
-    color:#16211C;
-
-    font-weight:600;
+    border-radius:14px;
 
     box-shadow:0 8px 20px rgba(199,178,73,.25);
 
 }
 
+.menu li.active a{
+
+    color:#16211C !important;
+
+    font-weight:600;
+
+}
+
+.menu li.active i{
+
+    color:#16211C !important;
+
+}
+
+.menu li.active span{
+
+    color:#16211C !important;
+
+}
 .menu li.active i{
 
     color:#17231E;
@@ -197,6 +214,15 @@ body{
     color:#fff;
 
     padding-left:24px;
+
+}
+.menu li.active a:hover{
+
+    background:transparent;
+
+    padding-left:18px;
+
+    color:#16211C !important;
 
 }
 
