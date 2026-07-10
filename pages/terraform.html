@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <title>Terraform | DevOps Learning Hub</title>
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="stylesheet" href="../css/responsive.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+    <div class="logo">
+
+       <img src="../assets/icons/logo.png" alt="DevOps Logo">
+       <div class="logo-text">
+
+        <h2>DevOps</h2>
+
+        <span>Learning Hub</span>
+
+       </div>
+
+    </div>
+
+
+        <ul class="menu">
+
+            <li class="active">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>Dashboard</span>
+
+            </li>
+
+            <li>
+
+                <a href="pages/docker.html">
+
+                    <i class="fa-brands fa-docker"></i>
+
+                    <span>Docker</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/aws.html">
+
+                    <i class="fa-brands fa-aws"></i>
+
+                    <span>AWS</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/jenkins.html">
+
+                    <i class="fa-solid fa-gears"></i>
+
+                    <span>Jenkins</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/terraform.html">
+
+                    <i class="fa-solid fa-cubes"></i>
+
+                    <span>Terraform</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/kubernetes.html">
+
+                    <i class="fa-solid fa-dharmachakra"></i>
+
+                    <span>Kubernetes</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/linux.html">
+
+                    <i class="fa-brands fa-linux"></i>
+
+                    <span>Linux</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/git.html">
+
+                    <i class="fa-brands fa-git-alt"></i>
+
+                    <span>Git</span>
+
+                </a>
+
+            </li>
+
+            <hr>
+
+            <li>
+
+                <i class="fa-solid fa-road"></i>
+
+                <span>Roadmap</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-book"></i>
+
+                <span>Cheat Sheets</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-circle-question"></i>
+
+                <span>Interview Q&A</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-circle-info"></i>
+
+                <span>About</span>
+
+            </li>
+
+        </ul>
+
+        <div class="sidebar-footer">
+
+            <label class="switch">
+
+                <input type="checkbox">
+
+                <span class="slider"></span>
+
+            </label>
+
+            <span>Dark Mode</span>
+
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- ================= HEADER ================= -->
+
+<header class="top-header">
+
+    <div class="search-box">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <input type="text" placeholder="Search Git topics...">
+
+    </div>
+
+    <div class="header-actions">
+
+        <button>
+
+            <i class="fa-regular fa-sun"></i>
+
+        </button>
+
+        <button>
+
+            <i class="fa-regular fa-bell"></i>
+
+        </button>
+
+        <div class="profile">
+
+            <img src="https://ui-avatars.com/api/?name=Ishita+Gupta&background=1B2A23&color=fff">
+
+            <span>Ishita Gupta</span>
+
+            <i class="fa-solid fa-angle-down"></i>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!-- ================= WHAT IS TERRAFORM ================= -->
+
+<section class="doc-section">
+
+<h2>🏗 What is Terraform?</h2>
+
+<img src="../assets/images/what-is-terraform.png"
+alt="What is Terraform">
+
+<p>
+<strong>Terraform</strong> is an open-source Infrastructure as Code (IaC) tool developed by HashiCorp. It allows developers and DevOps engineers to create, update and manage cloud infrastructure using simple configuration files instead of manually creating resources through a cloud console.
+</p>
+
+<p>
+Rather than clicking through the AWS, Azure or Google Cloud dashboard every time you need a server or database, Terraform lets you define your entire infrastructure in code. This makes deployments faster, repeatable and consistent across different environments.
+</p>
+
+<p>
+Terraform supports multiple cloud providers, allowing teams to manage virtual machines, networks, storage, databases and many other cloud resources from a single workflow.
+</p>
+
+<h3>🌍 Real-World Example</h3>
+
+<p>
+Imagine your company needs 10 EC2 instances, a VPC, Security Groups and an S3 bucket. Instead of creating each resource manually through the AWS Console, Terraform provisions the complete infrastructure using a single configuration file and a few commands.
+</p>
+
+</section>
+
+<!-- ================= INTERVIEW TIP ================= -->
+
+<section class="doc-section">
+
+<div class="note-box">
+
+<h4>🎯 Interview Tip</h4>
+
+<p>
+
+<strong>Question:</strong> Why do companies use Terraform?
+
+</p>
+
+<p>
+
+<strong>Answer:</strong> Terraform enables Infrastructure as Code, allowing organizations to automate infrastructure provisioning, maintain consistency across environments, reduce manual errors and deploy cloud resources quickly using version-controlled configuration files.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= DID YOU KNOW ================= -->
+
+<section class="doc-section">
+
+<div class="note-box">
+
+<h4>💡 Did You Know?</h4>
+
+<p>
+
+Terraform supports more than <strong>2,000 providers</strong>, allowing you to manage AWS, Azure, Google Cloud, Kubernetes, GitHub, Docker and many other platforms using the same Infrastructure as Code approach.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= TERRAFORM WORKFLOW ================= -->
+
+<section class="doc-section">
+
+<h2>⚡ Terraform Workflow</h2>
+
+<img src="../assets/images/terraform-workflow.png"
+alt="Terraform Workflow">
+
+<p>
+Terraform follows a simple workflow to provision and manage infrastructure. Developers write infrastructure code, Terraform creates an execution plan, and then provisions cloud resources automatically.
+</p>
+
+<div class="feature-grid">
+
+<div class="feature-card">
+
+<h4>📝 Write Code</h4>
+
+<p>
+Define infrastructure using Terraform configuration files (.tf).
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>🔍 terraform plan</h4>
+
+<p>
+Preview the infrastructure changes before applying them.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>🚀 terraform apply</h4>
+
+<p>
+Creates or updates cloud resources automatically.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>☁ Cloud Resources</h4>
+
+<p>
+Terraform provisions EC2, VPC, S3, Databases and other resources.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>🗂 State File</h4>
+
+<p>
+Tracks the current infrastructure to manage future updates.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>🗑 terraform destroy</h4>
+
+<p>
+Removes all infrastructure safely whenever required.
+</p>
+
+</div>
+
+</div>
+
+<div class="note-box">
+
+<h4>💡 Workflow</h4>
+
+<p>
+
+Write Code → Plan → Apply → Infrastructure → Update → Destroy
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= INFRASTRUCTURE AS CODE ================= -->
+
+<section class="doc-section">
+
+<h2>📜 Infrastructure as Code (IaC)</h2>
+
+<img src="../assets/images/infrastructure-as-code.png"
+alt="Infrastructure as Code">
+
+<p>
+Infrastructure as Code (IaC) is the practice of managing cloud infrastructure using code instead of manually creating resources through a web console. Terraform uses IaC to make infrastructure deployment faster, repeatable and version-controlled.
+</p>
+
+<div class="feature-grid">
+
+<div class="feature-card">
+
+<h4>⚡ Automation</h4>
+
+<p>
+Provision complete infrastructure automatically.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>📋 Consistency</h4>
+
+<p>
+Every deployment uses the same configuration.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>🔄 Version Control</h4>
+
+<p>
+Infrastructure code can be stored in Git.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>☁ Multi-Cloud</h4>
+
+<p>
+Works with AWS, Azure, GCP and many providers.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= HOW TERRAFORM AUTOMATES INFRASTRUCTURE ================= -->
+
+<section class="doc-section">
+
+<h2>🚀 How Terraform Automates Infrastructure</h2>
+
+<p>
+Managing cloud resources manually can be slow and error-prone, especially when multiple environments need to be created. Terraform automates infrastructure provisioning by executing configuration files, ensuring every deployment is fast, consistent and repeatable.
+</p>
+
+<div class="feature-grid">
+
+<div class="feature-card">
+
+<h4>⚡ Faster Provisioning</h4>
+
+<p>
+Deploy complete cloud infrastructure in minutes instead of configuring resources manually.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>📋 Consistent Deployments</h4>
+
+<p>
+Every environment is created using the same configuration, reducing configuration mistakes.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>🔄 Easy Updates</h4>
+
+<p>
+Modify the configuration file and Terraform updates only the required resources.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>💰 Cost Optimization</h4>
+
+<p>
+Unused infrastructure can be removed quickly using Terraform commands.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>🔒 Version Controlled</h4>
+
+<p>
+Infrastructure code can be stored and managed using Git repositories.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>🌐 Multi-Cloud Ready</h4>
+
+<p>
+Manage AWS, Azure and Google Cloud using a single workflow.
+</p>
+
+</div>
+
+</div>
+
+<div class="note-box">
+
+<h4>🌍 Industry Example</h4>
+
+<p>
+
+Instead of manually creating VPCs, EC2 instances, Security Groups and S3 buckets for every new project, DevOps teams write a Terraform configuration once and deploy identical infrastructure whenever needed.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= TERRAFORM CHEAT SHEET ================= -->
+
+<section class="doc-section">
+
+<h2>⌨️ Terraform Cheat Sheet</h2>
+
+<p>
+These are the most commonly used Terraform commands for managing cloud infrastructure.
+</p>
+
+<div class="command-list">
+
+<div class="command-box">
+
+<h4>🚀 Initialize</h4>
+
+<code>terraform init</code>
+
+<p>Initializes the Terraform working directory.</p>
+
+</div>
+
+<div class="command-box">
+
+<h4>🔍 Execution Plan</h4>
+
+<code>terraform plan</code>
+
+<p>Shows what changes Terraform will make.</p>
+
+</div>
+
+<div class="command-box">
+
+<h4>✅ Apply Changes</h4>
+
+<code>terraform apply</code>
+
+<p>Creates or updates infrastructure.</p>
+
+</div>
+
+<div class="command-box">
+
+<h4>🗑 Destroy Infrastructure</h4>
+
+<code>terraform destroy</code>
+
+<p>Deletes all managed infrastructure.</p>
+
+</div>
+
+<div class="command-box">
+
+<h4>📄 View State</h4>
+
+<code>terraform show</code>
+
+<p>Displays the current infrastructure state.</p>
+
+</div>
+
+<div class="command-box">
+
+<h4>✔ Validate</h4>
+
+<code>terraform validate</code>
+
+<p>Checks configuration syntax and validity.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= REFERENCES ================= -->
+
+<section class="doc-section">
+
+<h2>📚 References</h2>
+
+<p>
+Explore the official Terraform resources to learn more.
+</p>
+
+<ul class="doc-list">
+
+<li>
+<a href="https://developer.hashicorp.com/terraform/docs" target="_blank">
+Official Terraform Documentation
+</a>
+</li>
+
+<li>
+<a href="https://developer.hashicorp.com/terraform/tutorials" target="_blank">
+Terraform Tutorials
+</a>
+</li>
+
+<li>
+<a href="https://registry.terraform.io/" target="_blank">
+Terraform Registry
+</a>
+</li>
+
+</ul>
+
+</section>

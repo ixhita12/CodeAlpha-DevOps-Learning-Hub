@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Docker | DevOps Learning Hub</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="stylesheet" href="../css/responsive.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+    <div class="logo">
+
+       <img src="../assets/icons/logo.png" alt="DevOps Logo">
+       <div class="logo-text">
+
+        <h2>DevOps</h2>
+
+        <span>Learning Hub</span>
+
+       </div>
+
+    </div>
+
+
+        <ul class="menu">
+
+            <li class="active">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>Dashboard</span>
+
+            </li>
+
+            <li>
+
+                <a href="pages/docker.html">
+
+                    <i class="fa-brands fa-docker"></i>
+
+                    <span>Docker</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/aws.html">
+
+                    <i class="fa-brands fa-aws"></i>
+
+                    <span>AWS</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/jenkins.html">
+
+                    <i class="fa-solid fa-gears"></i>
+
+                    <span>Jenkins</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/terraform.html">
+
+                    <i class="fa-solid fa-cubes"></i>
+
+                    <span>Terraform</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/kubernetes.html">
+
+                    <i class="fa-solid fa-dharmachakra"></i>
+
+                    <span>Kubernetes</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/linux.html">
+
+                    <i class="fa-brands fa-linux"></i>
+
+                    <span>Linux</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/git.html">
+
+                    <i class="fa-brands fa-git-alt"></i>
+
+                    <span>Git & GitHub</span>
+
+                </a>
+
+            </li>
+
+            <hr>
+
+            <li>
+
+                <i class="fa-solid fa-road"></i>
+
+                <span>Roadmap</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-book"></i>
+
+                <span>Cheat Sheets</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-circle-question"></i>
+
+                <span>Interview Q&A</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-circle-info"></i>
+
+                <span>About</span>
+
+            </li>
+
+        </ul>
+
+        <div class="sidebar-footer">
+
+            <label class="switch">
+
+                <input type="checkbox">
+
+                <span class="slider"></span>
+
+            </label>
+
+            <span>Dark Mode</span>
+
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- ================= HEADER ================= -->
+
+<header class="top-header">
+
+    <div class="search-box">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <input type="text" placeholder="Search Docker topics...">
+
+    </div>
+
+    <div class="header-actions">
+
+        <button>
+
+            <i class="fa-regular fa-sun"></i>
+
+        </button>
+
+        <button>
+
+            <i class="fa-regular fa-bell"></i>
+
+        </button>
+
+        <div class="profile">
+
+            <img src="https://ui-avatars.com/api/?name=Ishita+Gupta&background=1B2A23&color=fff">
+
+            <span>Ishita Gupta</span>
+
+            <i class="fa-solid fa-angle-down"></i>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!-- ================= WHAT IS AWS ================= -->
+
+<section class="doc-section">
+
+    <h2>☁️ What is AWS?</h2>
+
+    <img src="../assets/images/what-is-aws.png" alt="What is AWS">
+
+    <p>
+        <strong>Amazon Web Services (AWS)</strong> is a cloud computing platform provided by Amazon that allows users to build, deploy and manage applications over the internet. Instead of purchasing and maintaining expensive physical servers, businesses can rent computing resources such as virtual machines, storage, databases and networking services whenever they need them.
+    </p>
+
+    <p>
+        AWS follows a <strong>pay-as-you-go</strong> pricing model, which means you only pay for the services you use. Whether you are hosting a small personal website or running applications used by millions of users, AWS provides the flexibility to scale resources up or down based on demand.
+    </p>
+
+    <p>
+        Today, AWS offers more than <strong>200 cloud services</strong> across multiple regions and availability zones around the world. These services help organizations improve performance, reduce infrastructure costs and deploy applications faster while maintaining high security and reliability.
+    </p>
+
+    <h3>🌍 Real World Example</h3>
+
+    <p>
+        Imagine you have developed an e-commerce website. Instead of buying servers, networking devices and storage systems, you can host your entire application on AWS. You can use <strong>EC2</strong> to run your application, <strong>S3</strong> to store images and files, <strong>RDS</strong> to manage the database and <strong>CloudFront</strong> to deliver content quickly to users around the world. This allows your application to remain available even when thousands of users access it simultaneously.
+    </p>
+
+</section>
+
+<!-- ================= AWS GLOBAL INFRASTRUCTURE ================= -->
+
+<section class="doc-section">
+
+    <h2>🌍 AWS Global Infrastructure</h2>
+
+    <img src="../assets/images/aws-global-infrastructure.png"
+         alt="AWS Global Infrastructure">
+
+    <p>
+        AWS has one of the largest cloud infrastructures in the world. It consists of <strong>Regions</strong>, <strong>Availability Zones (AZs)</strong> and <strong>Edge Locations</strong>, which work together to deliver fast, secure and highly available cloud services.
+    </p>
+
+    <p>
+        By distributing services across multiple locations, AWS ensures that applications remain available even if one data center experiences a failure. This architecture provides high availability, fault tolerance and low latency for users around the world.
+    </p>
+
+    <h3>Key Components</h3>
+
+    <ul class="doc-list">
+
+        <li><strong>🌎 Region</strong> – A geographical area where AWS has multiple data centers.</li>
+
+        <li><strong>🏢 Availability Zone (AZ)</strong> – One or more isolated data centers inside a Region.</li>
+
+        <li><strong>⚡ Edge Location</strong> – Used by CloudFront to deliver content with lower latency.</li>
+
+        <li><strong>🔒 Global Network</strong> – Secure private network connecting AWS services worldwide.</li>
+
+    </ul>
+
+    <div class="note-box">
+
+        <h4>💡 Remember</h4>
+
+        <p>
+
+            Region → Availability Zone → Data Center → Cloud Services
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= CORE AWS SERVICES ================= -->
+
+<section class="doc-section">
+
+    <h2>⚙️ Most Used AWS Services</h2>
+
+    <p>
+        AWS offers more than <strong>200 cloud services</strong>, but a few services are used in almost every cloud project. Learning these services first will help you understand how applications are deployed, stored, secured and monitored on AWS.
+    </p>
+
+    <p>
+        The services below are the building blocks of most AWS architectures and are commonly used by developers, cloud engineers and DevOps professionals.
+    </p>
+
+    <hr>
+
+    <h3>🖥 Amazon EC2 (Elastic Compute Cloud)</h3>
+
+    <p><strong>📌 Purpose:</strong> Launch virtual servers in the cloud.</p>
+
+    <p><strong>💡 Common Uses:</strong></p>
+
+    <ul class="doc-list">
+        <li>Host websites and web applications.</li>
+        <li>Deploy backend APIs and services.</li>
+        <li>Create Linux or Windows virtual machines.</li>
+        <li>Development and testing environments.</li>
+    </ul>
+
+    <p><strong>🌍 Real-World Example:</strong> Host a portfolio website or Node.js application on an Ubuntu EC2 instance.</p>
+
+    <hr>
+
+    <h3>🪣 Amazon S3 (Simple Storage Service)</h3>
+
+    <p><strong>📌 Purpose:</strong> Store files and objects securely in the cloud.</p>
+
+    <p><strong>💡 Common Uses:</strong></p>
+
+    <ul class="doc-list">
+        <li>Store images, videos and documents.</li>
+        <li>Application backups.</li>
+        <li>Static website hosting.</li>
+        <li>Log and media storage.</li>
+    </ul>
+
+    <p><strong>🌍 Real-World Example:</strong> An e-commerce website stores all product images inside an S3 bucket.</p>
+
+    <hr>
+
+    <h3>👤 IAM (Identity and Access Management)</h3>
+
+    <p><strong>📌 Purpose:</strong> Manage users, roles and permissions.</p>
+
+    <p><strong>💡 Common Uses:</strong></p>
+
+    <ul class="doc-list">
+        <li>Create AWS users and groups.</li>
+        <li>Assign roles and permissions.</li>
+        <li>Secure cloud resources.</li>
+        <li>Control resource access.</li>
+    </ul>
+
+    <p><strong>🌍 Real-World Example:</strong> Developers get EC2 access while database administrators receive access only to RDS.</p>
+
+    <hr>
+
+    <h3>🌐 Amazon VPC (Virtual Private Cloud)</h3>
+
+    <p><strong>📌 Purpose:</strong> Create a private and secure network in AWS.</p>
+
+    <p><strong>💡 Common Uses:</strong></p>
+
+    <ul class="doc-list">
+        <li>Create public and private subnets.</li>
+        <li>Configure route tables.</li>
+        <li>Attach Internet Gateways.</li>
+        <li>Protect resources using Security Groups.</li>
+    </ul>
+
+    <p><strong>🌍 Real-World Example:</strong> Keep the database in a private subnet while the web server runs in a public subnet.</p>
+
+    <hr>
+
+    <h3>🗄 Amazon RDS (Relational Database Service)</h3>
+
+    <p><strong>📌 Purpose:</strong> Run managed SQL databases without manual maintenance.</p>
+
+    <p><strong>💡 Common Uses:</strong></p>
+
+    <ul class="doc-list">
+        <li>MySQL databases.</li>
+        <li>PostgreSQL databases.</li>
+        <li>MariaDB databases.</li>
+        <li>Application data storage.</li>
+    </ul>
+
+    <p><strong>🌍 Real-World Example:</strong> Store customer accounts, orders and transactions for an online shopping application.</p>
+
+    <hr>
+
+    <h3>⚡ AWS Lambda</h3>
+
+    <p><strong>📌 Purpose:</strong> Run code without managing servers.</p>
+
+    <p><strong>💡 Common Uses:</strong></p>
+
+    <ul class="doc-list">
+        <li>Serverless applications.</li>
+        <li>API backend functions.</li>
+        <li>Image processing.</li>
+        <li>Automation tasks.</li>
+    </ul>
+
+    <p><strong>🌍 Real-World Example:</strong> Automatically resize an image whenever it is uploaded to an S3 bucket.</p>
+
+    <hr>
+
+    <h3>🌍 Amazon CloudFront</h3>
+
+    <p><strong>📌 Purpose:</strong> Deliver website content faster using a global CDN.</p>
+
+    <p><strong>💡 Common Uses:</strong></p>
+
+    <ul class="doc-list">
+        <li>Website acceleration.</li>
+        <li>Video streaming.</li>
+        <li>Image delivery.</li>
+        <li>Content caching.</li>
+    </ul>
+
+    <p><strong>🌍 Real-World Example:</strong> Stream videos and deliver images quickly to users across different countries.</p>
+
+    <hr>
+
+    <h3>📊 Amazon CloudWatch</h3>
+
+    <p><strong>📌 Purpose:</strong> Monitor AWS resources and applications.</p>
+
+    <p><strong>💡 Common Uses:</strong></p>
+
+    <ul class="doc-list">
+        <li>Monitor EC2 instances.</li>
+        <li>Collect logs and metrics.</li>
+        <li>Create alarms.</li>
+        <li>Track application performance.</li>
+    </ul>
+
+    <p><strong>🌍 Real-World Example:</strong> Send an alert automatically when an EC2 instance reaches high CPU usage.</p>
+
+    <div class="note-box">
+
+        <h4>💡 Quick Revision</h4>
+
+        <table class="service-table">
+
+            <tr>
+                <th>Service</th>
+                <th>Main Role</th>
+            </tr>
+
+            <tr>
+                <td>EC2</td>
+                <td>Launch Virtual Servers</td>
+            </tr>
+
+            <tr>
+                <td>S3</td>
+                <td>Store Files & Backups</td>
+            </tr>
+
+            <tr>
+                <td>IAM</td>
+                <td>Manage Users & Permissions</td>
+            </tr>
+
+            <tr>
+                <td>VPC</td>
+                <td>Create Secure Network</td>
+            </tr>
+
+            <tr>
+                <td>RDS</td>
+                <td>Managed SQL Database</td>
+            </tr>
+
+            <tr>
+                <td>Lambda</td>
+                <td>Serverless Computing</td>
+            </tr>
+
+            <tr>
+                <td>CloudFront</td>
+                <td>Content Delivery Network</td>
+            </tr>
+
+            <tr>
+                <td>CloudWatch</td>
+                <td>Monitoring & Alerts</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</section>
+<!-- ================= AWS CLI COMMANDS ================= -->
+
+<section class="doc-section">
+
+    <h2>⌨️ Common AWS CLI Commands</h2>
+
+    <p>
+        AWS CLI (Command Line Interface) allows users to interact with AWS services directly from the terminal. Instead of using the AWS Management Console, you can manage cloud resources using simple commands.
+    </p>
+
+    <table class="service-table">
+
+        <tr>
+            <th>Command</th>
+            <th>Purpose</th>
+        </tr>
+
+        <tr>
+            <td><code>aws --version</code></td>
+            <td>Check installed AWS CLI version.</td>
+        </tr>
+
+        <tr>
+            <td><code>aws configure</code></td>
+            <td>Configure AWS Access Key and Secret Key.</td>
+        </tr>
+
+        <tr>
+            <td><code>aws s3 ls</code></td>
+            <td>List all S3 buckets.</td>
+        </tr>
+
+        <tr>
+            <td><code>aws ec2 describe-instances</code></td>
+            <td>View all EC2 instances.</td>
+        </tr>
+
+        <tr>
+            <td><code>aws iam list-users</code></td>
+            <td>Display IAM users.</td>
+        </tr>
+
+        <tr>
+            <td><code>aws s3 cp file.txt s3://bucket-name</code></td>
+            <td>Upload a file to an S3 bucket.</td>
+        </tr>
+
+        <tr>
+            <td><code>aws ec2 start-instances</code></td>
+            <td>Start an EC2 instance.</td>
+        </tr>
+
+        <tr>
+            <td><code>aws ec2 stop-instances</code></td>
+            <td>Stop an EC2 instance.</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<!-- ================= REFERENCES ================= -->
+
+<section class="doc-section">
+
+<h2>📚 References</h2>
+
+<p>
+To explore AWS in more detail, visit the official learning resources below.
+</p>
+
+<ul class="doc-list">
+
+<li>
+<a href="https://docs.aws.amazon.com/" target="_blank">
+Official AWS Documentation
+</a>
+</li>
+
+<li>
+<a href="https://skillbuilder.aws/" target="_blank">
+AWS Skill Builder
+</a>
+</li>
+
+<li>
+<a href="https://aws.amazon.com/free/" target="_blank">
+AWS Free Tier
+</a>
+</li>
+
+<li>
+<a href="https://docs.aws.amazon.com/cli/" target="_blank">
+AWS CLI Documentation
+</a>
+</li></ul>
+
+</section>

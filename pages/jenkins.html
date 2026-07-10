@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jenkins | DevOps Learning Hub</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="stylesheet" href="../css/responsive.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+    <div class="logo">
+
+       <img src="../assets/icons/logo.png" alt="DevOps Logo">
+       <div class="logo-text">
+
+        <h2>DevOps</h2>
+
+        <span>Learning Hub</span>
+
+       </div>
+
+    </div>
+
+
+        <ul class="menu">
+
+            <li class="active">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>Dashboard</span>
+
+            </li>
+
+            <li>
+
+                <a href="pages/docker.html">
+
+                    <i class="fa-brands fa-docker"></i>
+
+                    <span>Docker</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/aws.html">
+
+                    <i class="fa-brands fa-aws"></i>
+
+                    <span>AWS</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/jenkins.html">
+
+                    <i class="fa-solid fa-gears"></i>
+
+                    <span>Jenkins</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/terraform.html">
+
+                    <i class="fa-solid fa-cubes"></i>
+
+                    <span>Terraform</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/kubernetes.html">
+
+                    <i class="fa-solid fa-dharmachakra"></i>
+
+                    <span>Kubernetes</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/linux.html">
+
+                    <i class="fa-brands fa-linux"></i>
+
+                    <span>Linux</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/git.html">
+
+                    <i class="fa-brands fa-git-alt"></i>
+
+                    <span>Git & GitHub</span>
+
+                </a>
+
+            </li>
+
+            <hr>
+
+            <li>
+
+                <i class="fa-solid fa-road"></i>
+
+                <span>Roadmap</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-book"></i>
+
+                <span>Cheat Sheets</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-circle-question"></i>
+
+                <span>Interview Q&A</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-circle-info"></i>
+
+                <span>About</span>
+
+            </li>
+
+        </ul>
+
+        <div class="sidebar-footer">
+
+            <label class="switch">
+
+                <input type="checkbox">
+
+                <span class="slider"></span>
+
+            </label>
+
+            <span>Dark Mode</span>
+
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- ================= HEADER ================= -->
+
+<header class="top-header">
+
+    <div class="search-box">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <input type="text" placeholder="Search Docker topics...">
+
+    </div>
+
+    <div class="header-actions">
+
+        <button>
+
+            <i class="fa-regular fa-sun"></i>
+
+        </button>
+
+        <button>
+
+            <i class="fa-regular fa-bell"></i>
+
+        </button>
+
+        <div class="profile">
+
+            <img src="https://ui-avatars.com/api/?name=Ishita+Gupta&background=1B2A23&color=fff">
+
+            <span>Ishita Gupta</span>
+
+            <i class="fa-solid fa-angle-down"></i>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!-- ================= WHAT IS JENKINS ================= -->
+
+<section class="doc-section">
+
+    <h2>⚙️ What is Jenkins?</h2>
+
+    <img src="../assets/images/what-is-jenkins.png"
+         alt="What is Jenkins">
+
+    <p>
+        <strong>Jenkins</strong> is an open-source automation server that automates repetitive software development tasks. Instead of manually building, testing and deploying an application every time the code changes, Jenkins performs these tasks automatically through predefined pipelines.
+    </p>
+
+    <p>
+        In a software development team, developers frequently update the application by pushing new code to a Git repository. Jenkins continuously monitors these changes and automatically starts the next steps such as building the project, running automated tests and deploying the application if everything is successful.
+    </p>
+
+    <p>
+        By automating the complete delivery process, Jenkins saves time, reduces human errors and helps development teams release software faster and more reliably.
+    </p>
+    <h3>🌍 Real-World Example</h3>
+
+    <p>
+       Imagine a company where 20 developers are working on the same application. Every day, they push new code to GitHub. Without Jenkins, someone would have to manually download the latest code, build the application, run tests and deploy it to the server after every update.
+    </p>
+
+    <p>
+       With <strong>Jenkins</strong>, this entire process is automated. As soon as a developer pushes code to GitHub, Jenkins automatically starts the pipeline, builds the application, runs the tests and deploys the latest version if everything is successful. This saves time, reduces human errors and allows teams to deliver software much faster.
+    </p>
+
+    <div class="note-box">
+
+ <h4>💡 Without Jenkins vs With Jenkins</h4>
+
+ <table class="service-table">
+
+  <tr>
+     <th>Without Jenkins</th>
+     <th>With Jenkins</th>
+ </tr>
+
+  <tr>
+     <td>Build application manually</td>
+     <td>Automatic build</td>
+  </tr>
+
+   <tr>
+     <td>Run tests manually</td>
+     <td>Automated testing</td>
+   </tr>
+
+   <tr>
+     <td>Deploy manually</td>
+     <td>Automatic deployment</td>
+   </tr>
+
+   <tr>
+      <td>More chances of human errors</td>
+      <td>Consistent and reliable process</td>
+   </tr>
+
+   <tr>
+     <td>Slower software delivery</td>
+     <td>Faster CI/CD pipeline</td>
+    </tr>
+
+</table>
+
+</div>
+
+</section>
+
+<!-- ================= WHY JENKINS WAS CREATED ================= -->
+
+<section class="doc-section">
+
+<h2>🤔 Why Jenkins Was Created?</h2>
+
+<img src="../assets/images/why-jenkins.png"
+alt="Why Jenkins Was Created">
+
+<p>
+Before Jenkins, software development teams had to build, test and deploy applications manually after every code update. This process was repetitive, time-consuming and often resulted in deployment errors.
+</p>
+
+<p>
+Jenkins was introduced to automate these repetitive tasks. Instead of waiting for someone to build or deploy the application manually, Jenkins performs these steps automatically whenever new code is pushed to a repository.
+</p>
+
+<table class="service-table">
+
+<tr>
+<th>Without Jenkins</th>
+<th>With Jenkins</th>
+</tr>
+
+<tr>
+<td>Manual Build</td>
+<td>Automatic Build</td>
+</tr>
+
+<tr>
+<td>Manual Testing</td>
+<td>Automated Testing</td>
+</tr>
+
+<tr>
+<td>Manual Deployment</td>
+<td>Automatic Deployment</td>
+</tr>
+
+<tr>
+<td>Slow Releases</td>
+<td>Faster Software Delivery</td>
+</tr>
+
+<tr>
+<td>More Human Errors</td>
+<td>Reliable & Consistent Process</td>
+</tr>
+
+</table>
+
+</section>
+
+<!-- ================= JENKINS PIPELINE ================= -->
+
+<section class="doc-section">
+
+<h2>🚀 Jenkins Pipeline</h2>
+
+<img src="../assets/images/jenkins-pipeline.png"
+alt="Jenkins Pipeline">
+
+<p>
+A Jenkins Pipeline is a series of automated stages that transform source code into a deployed application. Every stage runs automatically, ensuring faster and more reliable software delivery.
+</p>
+
+<table class="service-table">
+
+<tr>
+<th>Stage</th>
+<th>Action</th>
+</tr>
+
+<tr>
+<td>Source</td>
+<td>Fetch latest code from Git.</td>
+</tr>
+
+<tr>
+<td>Build</td>
+<td>Compile the application.</td>
+</tr>
+
+<tr>
+<td>Test</td>
+<td>Run automated tests.</td>
+</tr>
+
+<tr>
+<td>Package</td>
+<td>Create deployable artifacts.</td>
+</tr>
+
+<tr>
+<td>Deploy</td>
+<td>Deploy to the target server.</td>
+</tr>
+
+<tr>
+<td>Monitor</td>
+<td>Track application health.</td>
+</tr>
+
+</table>
+
+<div class="note-box">
+
+<h4>💡 Pipeline Flow</h4>
+
+<p>
+
+Code → Build → Test → Package → Deploy → Monitor
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= HOW JENKINS HELPS ================= -->
+
+<section class="doc-section">
+
+<h2>💼 How Jenkins Speeds Up Software Delivery</h2>
+
+<p>
+Jenkins automates repetitive development tasks, allowing teams to focus on writing code instead of manually building, testing and deploying applications.
+</p>
+
+<table class="service-table">
+
+<tr>
+<th>Development Challenge</th>
+<th>Jenkins Solution</th>
+</tr>
+
+<tr>
+<td>Repeated manual builds</td>
+<td>Automatic builds after every commit.</td>
+</tr>
+
+<tr>
+<td>Time-consuming testing</td>
+<td>Runs automated test suites.</td>
+</tr>
+
+<tr>
+<td>Slow deployments</td>
+<td>Deploys applications automatically.</td>
+</tr>
+
+<tr>
+<td>Frequent human errors</td>
+<td>Provides consistent CI/CD pipelines.</td>
+</tr>
+
+<tr>
+<td>Delayed software releases</td>
+<td>Enables faster and continuous delivery.</td>
+</tr>
+
+</table>
+
+<div class="note-box">
+
+<h4>🌍 Industry Example</h4>
+
+<p>
+
+In a software company with multiple developers, Jenkins automatically builds, tests and deploys every code update, allowing teams to release new features quickly without manual intervention.
+
+</p>
+
+</div>
+
+</section>

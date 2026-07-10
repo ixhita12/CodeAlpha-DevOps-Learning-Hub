@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <title>Git | DevOps Learning Hub</title>
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="stylesheet" href="../css/responsive.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+    <div class="logo">
+
+       <img src="../assets/icons/logo.png" alt="DevOps Logo">
+       <div class="logo-text">
+
+        <h2>DevOps</h2>
+
+        <span>Learning Hub</span>
+
+       </div>
+
+    </div>
+
+
+        <ul class="menu">
+
+            <li class="active">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>Dashboard</span>
+
+            </li>
+
+            <li>
+
+                <a href="pages/docker.html">
+
+                    <i class="fa-brands fa-docker"></i>
+
+                    <span>Docker</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/aws.html">
+
+                    <i class="fa-brands fa-aws"></i>
+
+                    <span>AWS</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/jenkins.html">
+
+                    <i class="fa-solid fa-gears"></i>
+
+                    <span>Jenkins</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/terraform.html">
+
+                    <i class="fa-solid fa-cubes"></i>
+
+                    <span>Terraform</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/kubernetes.html">
+
+                    <i class="fa-solid fa-dharmachakra"></i>
+
+                    <span>Kubernetes</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/linux.html">
+
+                    <i class="fa-brands fa-linux"></i>
+
+                    <span>Linux</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/git.html">
+
+                    <i class="fa-brands fa-git-alt"></i>
+
+                    <span>Git</span>
+
+                </a>
+
+            </li>
+
+            <hr>
+
+            <li>
+
+                <i class="fa-solid fa-road"></i>
+
+                <span>Roadmap</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-book"></i>
+
+                <span>Cheat Sheets</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-circle-question"></i>
+
+                <span>Interview Q&A</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-circle-info"></i>
+
+                <span>About</span>
+
+            </li>
+
+        </ul>
+
+        <div class="sidebar-footer">
+
+            <label class="switch">
+
+                <input type="checkbox">
+
+                <span class="slider"></span>
+
+            </label>
+
+            <span>Dark Mode</span>
+
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- ================= HEADER ================= -->
+
+<header class="top-header">
+
+    <div class="search-box">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <input type="text" placeholder="Search Git topics...">
+
+    </div>
+
+    <div class="header-actions">
+
+        <button>
+
+            <i class="fa-regular fa-sun"></i>
+
+        </button>
+
+        <button>
+
+            <i class="fa-regular fa-bell"></i>
+
+        </button>
+
+        <div class="profile">
+
+            <img src="https://ui-avatars.com/api/?name=Ishita+Gupta&background=1B2A23&color=fff">
+
+            <span>Ishita Gupta</span>
+
+            <i class="fa-solid fa-angle-down"></i>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!-- ================= WHAT IS GIT ================= -->
+
+<section class="doc-section">
+
+    <h2>🔀 What is Git?</h2>
+
+    <img src="../assets/images/what-is-git.png" alt="What is Git">
+
+    <p>
+        <strong>Git</strong> is a distributed version control system that helps developers track changes in their source code. It allows multiple developers to work on the same project without overwriting each other's work.
+    </p>
+
+    <p>
+        Git keeps the complete history of every change, making it easy to restore previous versions, compare changes and collaborate with team members efficiently.
+    </p>
+
+    <p>
+        Today, Git is one of the most widely used tools in software development and forms the foundation of modern DevOps workflows.
+    </p>
+
+    <h3>🌍 Real World Example</h3>
+
+    <p>
+        Imagine a team of five developers working on the same website. Git allows each developer to work independently on their own branch and later merge all changes safely into the main project.
+    </p>
+
+</section>
+
+<!-- ================= GIT WORKFLOW ================= -->
+
+<section class="doc-section">
+
+    <h2>🔄 Git Workflow</h2>
+
+    <img src="../assets/images/git-workflow.png" alt="Git Workflow">
+
+    <p>
+        Git follows a simple workflow where developers make changes, stage them, commit them locally and finally push them to a remote repository such as GitHub.
+    </p>
+
+    <h3>Workflow Steps</h3>
+
+    <ul class="doc-list">
+
+        <li><strong>Working Directory</strong> – Modify project files.</li>
+
+        <li><strong>Git Add</strong> – Stage selected changes.</li>
+
+        <li><strong>Git Commit</strong> – Save changes locally.</li>
+
+        <li><strong>Git Push</strong> – Upload commits to GitHub.</li>
+
+        <li><strong>Git Pull</strong> – Download the latest changes from GitHub.</li>
+
+    </ul>
+
+    <div class="note-box">
+
+        <h4>💡 Git Flow</h4>
+
+        <p>
+
+            Working Directory → Git Add → Commit → Push → GitHub
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= GIT BRANCHING ================= -->
+
+<section class="doc-section">
+
+    <h2>🌿 Git Branching</h2>
+
+    <img src="../assets/images/git-branching.png" alt="Git Branching">
+
+    <p>
+        Git Branching allows developers to work on new features or bug fixes without affecting the main project. Each developer can create a separate branch, make changes independently and merge them into the main branch after testing.
+    </p>
+
+    <p>
+        Branching makes collaboration easier, keeps the main code stable and allows multiple features to be developed simultaneously.
+    </p>
+
+    <h3>📌 Common Branches</h3>
+
+    <ul class="doc-list">
+
+        <li><strong>Main (Master)</strong> – Contains the stable production-ready code.</li>
+
+        <li><strong>Feature Branch</strong> – Used to develop new features independently.</li>
+
+        <li><strong>Bugfix Branch</strong> – Used to fix bugs without affecting the main branch.</li>
+
+        <li><strong>Hotfix Branch</strong> – Used to quickly fix critical production issues.</li>
+
+    </ul>
+
+    <div class="note-box">
+
+        <h4>💡 Simple Workflow</h4>
+
+        <p>
+
+            Main → Create Branch → Develop → Commit → Merge → Main
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= CONNECTING GIT TO GITHUB ================= -->
+
+<section class="doc-section">
+
+    <h2>🔗 Connecting Git to GitHub</h2>
+
+    <img src="../assets/images/git-to-github.png" alt="Connecting Git to GitHub">
+
+    <p>
+        After creating a project locally using Git, you can connect it to a GitHub repository to store your code online, collaborate with others and keep a secure backup of your project.
+    </p>
+
+    <p>
+        The process is simple: initialize Git, commit your changes, connect the remote repository and push your code to GitHub.
+    </p>
+
+    <h3>📌 Steps to Connect Git with GitHub</h3>
+
+    <ol class="doc-steps">
+
+        <li>Create a new repository on GitHub.</li>
+
+        <li>Initialize Git in your project folder.</li>
+
+        <li>Add project files to the staging area.</li>
+
+        <li>Create your first commit.</li>
+
+        <li>Connect your local repository to GitHub.</li>
+
+        <li>Push your code to the remote repository.</li>
+
+    </ol>
+
+    <table class="service-table">
+
+        <tr>
+            <th>Step</th>
+            <th>Command</th>
+        </tr>
+
+        <tr>
+            <td>Initialize Repository</td>
+            <td><code>git init</code></td>
+        </tr>
+
+        <tr>
+            <td>Add Files</td>
+            <td><code>git add .</code></td>
+        </tr>
+
+        <tr>
+            <td>Create Commit</td>
+            <td><code>git commit -m "Initial Commit"</code></td>
+        </tr>
+
+        <tr>
+            <td>Connect Remote Repository</td>
+            <td><code>git remote add origin &lt;repository-url&gt;</code></td>
+        </tr>
+
+        <tr>
+            <td>Push Code</td>
+            <td><code>git push -u origin main</code></td>
+        </tr>
+
+    </table>
+
+    <div class="note-box">
+
+        <h4>💡 Workflow Summary</h4>
+
+        <p>
+
+            Local Project → Git Repository → GitHub Repository
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= GIT COMMANDS ================= -->
+
+<section class="doc-section">
+
+    <h2>⌨️ Common Git Commands</h2>
+
+    <p>
+        Git provides many commands to manage repositories, track changes and collaborate with other developers. Below are some of the most commonly used Git commands that every beginner should know.
+    </p>
+
+    <table class="service-table">
+
+        <tr>
+            <th>Command</th>
+            <th>Purpose</th>
+        </tr>
+
+        <tr>
+            <td><code>git init</code></td>
+            <td>Create a new Git repository.</td>
+        </tr>
+
+        <tr>
+            <td><code>git clone &lt;repository-url&gt;</code></td>
+            <td>Copy an existing repository to your local machine.</td>
+        </tr>
+
+        <tr>
+            <td><code>git status</code></td>
+            <td>Check the current status of your repository.</td>
+        </tr>
+
+        <tr>
+            <td><code>git add .</code></td>
+            <td>Stage all modified files for commit.</td>
+        </tr>
+
+        <tr>
+            <td><code>git commit -m "message"</code></td>
+            <td>Save staged changes with a commit message.</td>
+        </tr>
+
+        <tr>
+            <td><code>git push origin main</code></td>
+            <td>Upload local commits to the remote repository.</td>
+        </tr>
+
+        <tr>
+            <td><code>git pull origin main</code></td>
+            <td>Download and merge the latest changes from GitHub.</td>
+        </tr>
+
+        <tr>
+            <td><code>git branch</code></td>
+            <td>View or create branches.</td>
+        </tr>
+
+        <tr>
+            <td><code>git checkout branch-name</code></td>
+            <td>Switch to another branch.</td>
+        </tr>
+
+        <tr>
+            <td><code>git merge branch-name</code></td>
+            <td>Merge another branch into the current branch.</td>
+        </tr>
+
+        <tr>
+            <td><code>git log</code></td>
+            <td>Display commit history.</td>
+        </tr>
+
+        <tr>
+            <td><code>git diff</code></td>
+            <td>Compare changes between files or commits.</td>
+        </tr>
+
+        <tr>
+            <td><code>git stash</code></td>
+            <td>Temporarily save uncommitted changes.</td>
+        </tr>
+
+        <tr>
+            <td><code>git reset</code></td>
+            <td>Undo commits or unstage files.</td>
+        </tr>
+
+    </table>
+
+    <div class="note-box">
+
+        <h4>💡 Git Command Flow</h4>
+
+        <p>
+
+            git init → git add → git commit → git push → git pull
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= REFERENCES ================= -->
+
+<section class="doc-section">
+
+<h2>📚 References</h2>
+
+<ul class="doc-list">
+
+<li>
+<a href="https://git-scm.com/" target="_blank">
+Official Git Documentation
+</a>
+</li>
+
+<li>
+<a href="https://github.com/" target="_blank">
+GitHub
+</a>
+</li>
+
+<li>
+<a href="https://docs.github.com/" target="_blank">
+GitHub Docs
+</a>
+</li>
+
+</ul>
+
+</section>

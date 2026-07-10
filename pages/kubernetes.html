@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kubernetes | DevOps Learning Hub</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="stylesheet" href="../css/responsive.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+    <div class="logo">
+
+       <img src="../assets/icons/logo.png" alt="DevOps Logo">
+       <div class="logo-text">
+
+        <h2>DevOps</h2>
+
+        <span>Learning Hub</span>
+
+       </div>
+
+    </div>
+
+
+        <ul class="menu">
+
+            <li class="active">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>Dashboard</span>
+
+            </li>
+
+            <li>
+
+                <a href="pages/docker.html">
+
+                    <i class="fa-brands fa-docker"></i>
+
+                    <span>Docker</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/aws.html">
+
+                    <i class="fa-brands fa-aws"></i>
+
+                    <span>AWS</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/jenkins.html">
+
+                    <i class="fa-solid fa-gears"></i>
+
+                    <span>Jenkins</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/terraform.html">
+
+                    <i class="fa-solid fa-cubes"></i>
+
+                    <span>Terraform</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/kubernetes.html">
+
+                    <i class="fa-solid fa-dharmachakra"></i>
+
+                    <span>Kubernetes</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/linux.html">
+
+                    <i class="fa-brands fa-linux"></i>
+
+                    <span>Linux</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/git.html">
+
+                    <i class="fa-brands fa-git-alt"></i>
+
+                    <span>Git & GitHub</span>
+
+                </a>
+
+            </li>
+
+            <hr>
+
+            <li>
+
+                <i class="fa-solid fa-road"></i>
+
+                <span>Roadmap</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-book"></i>
+
+                <span>Cheat Sheets</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-circle-question"></i>
+
+                <span>Interview Q&A</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-circle-info"></i>
+
+                <span>About</span>
+
+            </li>
+
+        </ul>
+
+        <div class="sidebar-footer">
+
+            <label class="switch">
+
+                <input type="checkbox">
+
+                <span class="slider"></span>
+
+            </label>
+
+            <span>Dark Mode</span>
+
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- ================= HEADER ================= -->
+
+<header class="top-header">
+
+    <div class="search-box">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <input type="text" placeholder="Search Docker topics...">
+
+    </div>
+
+    <div class="header-actions">
+
+        <button>
+
+            <i class="fa-regular fa-sun"></i>
+
+        </button>
+
+        <button>
+
+            <i class="fa-regular fa-bell"></i>
+
+        </button>
+
+        <div class="profile">
+
+            <img src="https://ui-avatars.com/api/?name=Ishita+Gupta&background=1B2A23&color=fff">
+
+            <span>Ishita Gupta</span>
+
+            <i class="fa-solid fa-angle-down"></i>
+
+        </div>
+
+    </div>
+
+</header>
+<!-- ================= WHAT IS KUBERNETES ================= -->
+
+<section class="doc-section">
+
+<h2>☸ What is Kubernetes?</h2>
+
+<img src="../assets/images/what-is-kubernetes.png"
+alt="What is Kubernetes">
+
+<p>
+<strong>Kubernetes (K8s)</strong> is an open-source container orchestration platform that automates the deployment, scaling and management of containerized applications. Instead of managing containers manually, Kubernetes ensures that applications remain available, scalable and reliable.
+</p>
+
+<p>
+As applications grow, managing hundreds or even thousands of containers becomes difficult. Kubernetes continuously monitors containers, automatically restarts failed ones, distributes traffic and scales applications based on user demand, making it an essential platform for modern cloud-native applications.
+</p>
+
+<p>
+It works seamlessly with Docker and cloud platforms such as AWS, Azure and Google Cloud, allowing organizations to deploy applications efficiently across multiple servers.
+</p>
+
+<h3>🌍 Real World Example</h3>
+
+<p>
+Imagine an online shopping application during a festival sale. Thousands of users visit the website at the same time. Kubernetes automatically creates additional containers to handle the increased traffic and removes them when demand decreases, ensuring the application remains fast and available without manual intervention.
+</p>
+
+</section>
+
+<!-- ================= INTERVIEW TIP ================= -->
+
+<section class="doc-section">
+
+<div class="note-box">
+
+<h4>🎯 Interview Tip</h4>
+
+<p>
+
+<strong>Question:</strong> Why do companies use Kubernetes?
+
+</p>
+
+<p>
+
+<strong>Answer:</strong> Kubernetes automates container deployment, scaling and management. It provides high availability, self-healing, load balancing and automatic scaling, making applications more reliable and easier to manage.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= DID YOU KNOW ================= -->
+
+<section class="doc-section">
+
+<div class="note-box">
+
+<h4>💡 Did You Know?</h4>
+
+<p>
+
+Kubernetes was originally developed by Google based on its internal container management platform called <strong>Borg</strong>. Today, it is maintained by the <strong>Cloud Native Computing Foundation (CNCF)</strong> and is one of the most popular container orchestration platforms in the world.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= KUBERNETES ARCHITECTURE ================= -->
+
+<section class="doc-section">
+
+<h2>🏗 Kubernetes Architecture</h2>
+
+<img src="../assets/images/kubernetes-architecture.png"
+alt="Kubernetes Architecture">
+
+<p>
+Kubernetes follows a cluster-based architecture where a <strong>Control Plane</strong> manages the entire cluster and multiple <strong>Worker Nodes</strong> run containerized applications. This architecture provides high availability, scalability and fault tolerance.
+</p>
+
+<p>
+The Control Plane decides where applications should run, monitors the cluster and maintains the desired state. Worker Nodes execute the actual workloads by running Pods that contain one or more containers.
+</p>
+
+<h3>⚙ Core Components</h3>
+
+<div class="feature-grid">
+
+<div class="feature-card">
+
+<h4>🎯 Control Plane</h4>
+
+<p>
+Controls the entire cluster, schedules Pods and manages the desired state.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>🖥 Worker Node</h4>
+
+<p>
+Runs Pods and executes containerized applications.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>📦 Pod</h4>
+
+<p>
+The smallest deployable unit that contains one or more containers.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>🌐 Service</h4>
+
+<p>
+Provides a stable network endpoint for Pods.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>🗄 etcd</h4>
+
+<p>
+Stores the cluster configuration and current state.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>📍 Scheduler</h4>
+
+<p>
+Chooses the best Worker Node to run new Pods.
+</p>
+
+</div>
+
+</div>
+
+<!-- ================= HOW KUBERNETES WORKS ================= -->
+
+<section class="doc-section">
+
+<h2>⚡ How Kubernetes Works</h2>
+
+<img src="../assets/images/kubernetes-workflow.png"
+alt="Kubernetes Workflow">
+
+<p>
+Kubernetes continuously monitors the health of applications running inside a cluster. Whenever users send requests, Kubernetes automatically routes traffic to healthy Pods, creates new Pods during high traffic and replaces failed Pods without interrupting the application.
+</p>
+
+<p>
+This automated workflow ensures applications remain highly available, scalable and fault tolerant with minimal manual intervention.
+</p>
+
+<div class="feature-grid">
+
+<div class="feature-card">
+
+<h4>👨‍💻 User Request</h4>
+
+<p>
+Users access the application through a public endpoint or Load Balancer.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>⚖ Load Balancer</h4>
+
+<p>
+Distributes incoming traffic across available application Pods.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>🎯 Scheduler</h4>
+
+<p>
+Selects the most suitable Worker Node for running new Pods.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>📦 Pods</h4>
+
+<p>
+Containers run inside Pods and handle application requests.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>🔄 Self-Healing</h4>
+
+<p>
+Automatically recreates Pods if any container crashes.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>📈 Auto Scaling</h4>
+
+<p>
+Adds or removes Pods automatically based on application traffic.
+</p>
+
+</div>
+
+</div>
+
+<div class="note-box">
+
+<h4>💡 Kubernetes Workflow</h4>
+
+<p>
+
+User → Load Balancer → Control Plane → Worker Node → Pod → Response
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= HOW KUBERNETES HANDLES HIGH TRAFFIC ================= -->
+
+<section class="doc-section">
+
+<h2>📈 How Kubernetes Handles High Traffic</h2>
+
+<p>
+Modern applications often experience sudden traffic spikes. Instead of relying on manual intervention, Kubernetes automatically manages application workloads by distributing traffic, scaling Pods and recovering from failures. This helps organizations keep applications available even during peak usage.
+</p>
+
+<div class="feature-grid">
+
+<div class="feature-card">
+
+<h4>📈 Auto Scaling</h4>
+
+<p>
+Automatically creates or removes Pods based on CPU usage or incoming traffic.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>❤️ Self-Healing</h4>
+
+<p>
+If a Pod crashes, Kubernetes automatically creates a new one to keep the application running.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>⚖️ Load Balancing</h4>
+
+<p>
+Distributes incoming requests evenly across healthy Pods to avoid overloading a single container.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>🚀 Rolling Updates</h4>
+
+<p>
+Deploys new application versions gradually without causing downtime for users.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>🛡 High Availability</h4>
+
+<p>
+Runs applications across multiple Worker Nodes so services remain available even if one node fails.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h4>☁ Cloud Ready</h4>
+
+<p>
+Works seamlessly with AWS, Azure and Google Cloud to manage containerized applications at scale.
+</p>
+
+</div>
+
+</div>
+
+<div class="note-box">
+
+<h4>🌍 Industry Example</h4>
+
+<p>
+
+During an online shopping sale, user traffic may increase from hundreds to thousands of requests per minute. Kubernetes automatically launches additional Pods, balances the traffic and removes extra Pods when demand decreases, ensuring the application stays fast and available.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= KUBECTL CHEAT SHEET ================= -->
+
+<section class="doc-section">
+
+<h2>⌨️ kubectl Cheat Sheet</h2>
+
+<p>
+These are the most frequently used <strong>kubectl</strong> commands for managing a Kubernetes cluster.
+</p>
+
+<div class="command-list">
+
+<div class="command-box">
+
+<h4>📦 View Pods</h4>
+
+<code>kubectl get pods</code>
+
+<p>Displays all running Pods in the current namespace.</p>
+
+</div>
+
+<div class="command-box">
+
+<h4>🖥 View Nodes</h4>
+
+<code>kubectl get nodes</code>
+
+<p>Lists all Worker Nodes available in the cluster.</p>
+
+</div>
+
+<div class="command-box">
+
+<h4>🚀 Deploy Application</h4>
+
+<code>kubectl apply -f app.yaml</code>
+
+<p>Creates or updates resources from a YAML file.</p>
+
+</div>
+
+<div class="command-box">
+
+<h4>📄 Describe Pod</h4>
+
+<code>kubectl describe pod pod-name</code>
+
+<p>Shows detailed information about a Pod.</p>
+
+</div>
+
+<div class="command-box">
+
+<h4>🗑 Delete Pod</h4>
+
+<code>kubectl delete pod pod-name</code>
+
+<p>Removes a Pod from the cluster.</p>
+
+</div>
+
+<div class="command-box">
+
+<h4>📋 View Logs</h4>
+
+<code>kubectl logs pod-name</code>
+
+<p>Displays application logs for troubleshooting.</p>
+
+</div>
+
+</div>
+
+</section>
+<!-- ================= REFERENCES ================= -->
+
+<section class="doc-section">
+
+<h2>📚 References</h2>
+
+<p>
+Explore these official resources to learn Kubernetes in more detail.
+</p>
+
+<ul class="doc-list">
+
+<li>
+<a href="https://kubernetes.io/docs/" target="_blank">
+Official Kubernetes Documentation
+</a>
+</li>
+
+<li>
+<a href="https://kubernetes.io/" target="_blank">
+Kubernetes Official Website
+</a>
+</li>
+
+<li>
+<a href="https://kubernetes.io/docs/reference/kubectl/" target="_blank">
+kubectl Command Reference
+</a>
+</li>
+
+</ul>
+
+</section>

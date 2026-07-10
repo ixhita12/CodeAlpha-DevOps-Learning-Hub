@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Docker | DevOps Learning Hub</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="stylesheet" href="../css/responsive.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+    <div class="logo">
+
+       <img src="../assets/icons/logo.png" alt="DevOps Logo">
+       <div class="logo-text">
+
+        <h2>DevOps</h2>
+
+        <span>Learning Hub</span>
+
+       </div>
+
+    </div>
+
+
+        <ul class="menu">
+
+            <li class="active">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>Dashboard</span>
+
+            </li>
+
+            <li>
+
+                <a href="pages/docker.html">
+
+                    <i class="fa-brands fa-docker"></i>
+
+                    <span>Docker</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/aws.html">
+
+                    <i class="fa-brands fa-aws"></i>
+
+                    <span>AWS</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/jenkins.html">
+
+                    <i class="fa-solid fa-gears"></i>
+
+                    <span>Jenkins</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/terraform.html">
+
+                    <i class="fa-solid fa-cubes"></i>
+
+                    <span>Terraform</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/kubernetes.html">
+
+                    <i class="fa-solid fa-dharmachakra"></i>
+
+                    <span>Kubernetes</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/linux.html">
+
+                    <i class="fa-brands fa-linux"></i>
+
+                    <span>Linux</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="pages/git.html">
+
+                    <i class="fa-brands fa-git-alt"></i>
+
+                    <span>Git & GitHub</span>
+
+                </a>
+
+            </li>
+
+            <hr>
+
+            <li>
+
+                <i class="fa-solid fa-road"></i>
+
+                <span>Roadmap</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-book"></i>
+
+                <span>Cheat Sheets</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-circle-question"></i>
+
+                <span>Interview Q&A</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-circle-info"></i>
+
+                <span>About</span>
+
+            </li>
+
+        </ul>
+
+        <div class="sidebar-footer">
+
+            <label class="switch">
+
+                <input type="checkbox">
+
+                <span class="slider"></span>
+
+            </label>
+
+            <span>Dark Mode</span>
+
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- ================= HEADER ================= -->
+
+<header class="top-header">
+
+    <div class="search-box">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <input type="text" placeholder="Search Docker topics...">
+
+    </div>
+
+    <div class="header-actions">
+
+        <button>
+
+            <i class="fa-regular fa-sun"></i>
+
+        </button>
+
+        <button>
+
+            <i class="fa-regular fa-bell"></i>
+
+        </button>
+
+        <div class="profile">
+
+            <img src="https://ui-avatars.com/api/?name=Ishita+Gupta&background=1B2A23&color=fff">
+
+            <span>Ishita Gupta</span>
+
+            <i class="fa-solid fa-angle-down"></i>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+<!-- ================= WHAT IS DOCKER ================= -->
+
+<section class="doc-section">
+
+    <h2>🐳 What is Docker?</h2>
+
+    <img src="../assets/images/what-is-docker.png" alt="What is Docker">
+
+    <p>
+        <strong>Docker</strong> is an open-source containerization platform that enables developers to build, package, ship and run applications inside lightweight containers. A container is an isolated environment that includes everything an application needs to run, such as the source code, runtime, libraries, dependencies and configuration files. Since all these components are bundled together, the application behaves consistently regardless of where it is deployed.
+    </p>
+
+    <p>
+        Before Docker became popular, developers often faced a common issue known as <strong>"It works on my machine."</strong> An application that worked perfectly on a developer's laptop would often fail when deployed to a testing server or production environment because of differences in operating systems, software versions or missing dependencies. Docker solves this problem by ensuring that the same container runs identically across development, testing and production environments.
+    </p>
+
+    <p>
+        Unlike traditional virtual machines, Docker containers share the host operating system's kernel, making them much smaller, faster and more efficient. Containers start within seconds, consume fewer system resources and allow multiple applications to run independently on the same machine without interfering with each other. This makes Docker an excellent choice for modern cloud-native applications and DevOps workflows.
+    </p>
+
+    <p>
+        Docker has become one of the most widely used technologies in software development because it simplifies application deployment, improves collaboration between developers and operations teams, and integrates seamlessly with CI/CD pipelines. It also works perfectly with cloud platforms such as AWS, Microsoft Azure and Google Cloud, making it easier to deploy scalable applications.
+    </p>
+
+    <h3>Real World Example</h3>
+
+    <p>
+        Imagine a team developing an e-commerce website using Python and MySQL. Without Docker, every team member would need to install the same software versions manually, which could lead to compatibility issues. By using Docker, the entire application—including Python, MySQL, required libraries and configurations—is packaged into containers. Every developer, tester and production server runs the exact same environment, ensuring consistent results and reducing deployment errors.
+    </p>
+
+</section>
+
+<div class="note-box">
+
+<h4>🎯 Interview Tip</h4>
+
+<p>
+
+<strong>Question:</strong> Why should a company use Docker?
+
+</p>
+
+<p>
+
+<strong>Answer:</strong> Docker provides a consistent runtime environment, simplifies deployments, reduces dependency issues and enables faster software delivery across development, testing and production.
+
+</p>
+
+</div>
+
+<div class="note-box">
+
+<h4>💡 Did You Know?</h4>
+
+<p>
+
+Netflix, Spotify and PayPal use Docker containers to deploy applications consistently across thousands of servers.
+
+</p>
+
+</div>
+
+<!-- ================= WHY DOCKER ================= -->
+
+<section class="doc-section">
+
+    <h2>🚀 Why Do We Need Docker?</h2>
+
+
+    <p>
+        Imagine you have developed a web application on your laptop and it works perfectly. But when you give the same project to another developer or deploy it on a server, it suddenly stops working. This usually happens because the software versions, libraries or system configuration are different.
+    </p>
+
+    <p>
+        This is one of the biggest problems developers face, often called <strong>"It works on my machine"</strong>. Finding and fixing these environment issues takes time and delays deployment.
+    </p>
+
+    <p>
+        <strong>Docker solves this problem.</strong> It packages your application along with everything it needs—such as libraries, dependencies and configuration files—into a single container. This container can run on any system that has Docker installed, giving the same result everywhere.
+    </p>
+
+    <p>
+        Docker is also lightweight and starts much faster than a Virtual Machine because it shares the host operating system instead of creating a complete new operating system. This saves memory, improves performance and makes deployment much faster.
+    </p>
+
+    <h3>Why Companies Use Docker</h3>
+
+    <ul class="doc-list">
+
+        <li>✅ Same application runs everywhere without configuration issues.</li>
+
+        <li>✅ Faster deployment and updates.</li>
+
+        <li>✅ Lightweight and uses fewer system resources.</li>
+
+        <li>✅ Makes collaboration easier for development teams.</li>
+
+        <li>✅ Integrates easily with CI/CD pipelines.</li>
+
+        <li>✅ Widely used with AWS, Azure and Google Cloud.</li>
+
+    </ul>
+
+    <h3>Real-World Example</h3>
+
+    <p>
+        Suppose a team of five developers is working on the same project. Without Docker, every developer has to install the correct software versions manually, and even a small difference can cause errors. With Docker, everyone uses the same container, so the application works exactly the same on every laptop, testing server and production server.
+    </p>
+
+</section>
+
+<!-- ================= DOCKER ARCHITECTURE ================= -->
+
+<section class="doc-section">
+
+    <h2>🏗 Docker Architecture</h2>
+
+    <img src="../assets/images/docker-architecture.png"
+         alt="Docker Architecture">
+
+    <p>
+        Docker Architecture defines how different Docker components work together to build, manage and run containers. Instead of working as a single program, Docker follows a client-server architecture where each component has a specific responsibility.
+    </p>
+
+    <p>
+        When a user runs a Docker command such as <strong>docker run nginx</strong>, the command is first sent to the Docker Client. The client communicates with the Docker Daemon, which performs all the required operations like downloading images, creating containers and starting applications.
+    </p>
+
+    <p>
+        If the required Docker image is not available on the local system, Docker automatically downloads it from <strong>Docker Hub</strong>. Once the image is available, Docker creates a container from that image and starts the application inside it.
+    </p>
+
+    <p>
+        This architecture makes Docker fast, reliable and portable because every container runs in an isolated environment while sharing the host operating system's kernel.
+    </p>
+
+    <h3>Main Components of Docker Architecture</h3>
+
+    <h4>1. Docker Client</h4>
+
+    <p>
+        Docker Client is the interface through which users interact with Docker. Whenever you execute commands like <strong>docker build</strong>, <strong>docker run</strong> or <strong>docker pull</strong>, these commands are sent to the Docker Daemon for execution.
+    </p>
+
+    <h4>2. Docker Daemon</h4>
+
+    <p>
+        Docker Daemon is the background service responsible for creating, running and managing Docker containers, images, networks and volumes. It performs all the tasks requested by the Docker Client.
+    </p>
+
+    <h4>3. Docker Images</h4>
+
+    <p>
+        Docker Images are read-only templates that contain the application code, libraries and all required dependencies. Every Docker container is created from an image.
+    </p>
+
+    <h4>4. Docker Containers</h4>
+
+    <p>
+        A Docker Container is the running instance of a Docker image. It provides an isolated environment where the application executes without affecting the host system or other containers.
+    </p>
+
+    <h4>5. Docker Hub</h4>
+
+    <p>
+        Docker Hub is an online repository where Docker images are stored. Developers can download official images or upload their own custom images for sharing with others.
+    </p>
+
+</section>
+
+<div class="note-box">
+
+    <h4>💡 Remember</h4>
+
+    <p>
+        Docker follows a <strong>Client–Server Architecture</strong>.
+        The Docker Client sends commands to the Docker Daemon, the
+        Daemon processes those commands, downloads images from Docker Hub
+        if required, and finally creates and runs containers.
+    </p>
+
+</div>
+
+<!-- ================= PROBLEMS SOLVED BY DOCKER ================= -->
+
+<section class="doc-section">
+
+    <h2>💼 Problems Solved by Docker</h2>
+
+    <p>
+        Before Docker, developers often faced issues where an application worked perfectly on one system but failed on another due to different operating systems, libraries or software versions. Docker solves these problems by packaging the application and all its dependencies into a container, ensuring it runs the same way everywhere.
+    </p>
+
+    <table class="service-table">
+
+        <tr>
+            <th>Common Problem</th>
+            <th>Docker Solution</th>
+        </tr>
+
+        <tr>
+            <td>"It works on my machine" issue</td>
+            <td>Runs the same container in every environment.</td>
+        </tr>
+
+        <tr>
+            <td>Different software versions</td>
+            <td>Bundles all dependencies together.</td>
+        </tr>
+
+        <tr>
+            <td>Slow application deployment</td>
+            <td>Containers start within seconds.</td>
+        </tr>
+
+        <tr>
+            <td>Environment mismatch</td>
+            <td>Provides identical development, testing and production environments.</td>
+        </tr>
+
+        <tr>
+            <td>Difficult application portability</td>
+            <td>Run containers on any Docker-supported platform.</td>
+        </tr>
+
+    </table>
+
+    <div class="note-box">
+
+        <h4>🌍 Real-World Impact</h4>
+
+        <p>
+            Imagine a team developing an e-commerce application. Instead of configuring the application separately on every developer's laptop and server, the team creates one Docker image. Everyone uses the same image, eliminating configuration issues and making deployments faster and more reliable.
+        </p>
+
+    </div>
+
+</section>
+<!-- ================= DOCKER WORKFLOW ================= -->
+
+<section class="doc-section">
+
+    <h2>⚙️ Docker Workflow</h2>
+
+    <img src="../assets/images/docker-workflow.png"
+         alt="Docker Workflow">
+
+    <p>
+        Docker Workflow explains the complete journey of an application—from writing the code to running it inside a container. Instead of installing software and dependencies manually on every system, Docker packages everything into a container, making deployment faster and more reliable.
+    </p>
+
+    <p>
+        The workflow starts with writing a <strong>Dockerfile</strong>. Docker uses this file to create an <strong>Image</strong>. A <strong>Container</strong> is then created from that image, and the application starts running. If the image is not available locally, Docker automatically downloads it from <strong>Docker Hub</strong>.
+    </p>
+
+    <h3>Workflow Steps</h3>
+
+    <ol class="doc-steps">
+
+        <li><strong>Step 1:</strong> Write a Dockerfile containing instructions for your application.</li>
+
+        <li><strong>Step 2:</strong> Build a Docker Image using <code>docker build</code>.</li>
+
+        <li><strong>Step 3:</strong> Docker stores the image locally or downloads it from Docker Hub if required.</li>
+
+        <li><strong>Step 4:</strong> Create a Docker Container using <code>docker run</code>.</li>
+
+        <li><strong>Step 5:</strong> The application starts running inside the container and can be accessed by users.</li>
+
+    </ol>
+
+    <div class="note-box">
+
+        <h4>💡 Workflow Summary</h4>
+
+        <p>
+            <strong>Dockerfile → Image → Docker Hub (Optional) → Container → Running Application</strong>
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= DOCKER INSTALLATION ================= -->
+
+<section class="doc-section">
+
+    <h2>💻 Docker Installation</h2>
+
+
+    <p>
+        Docker can be installed on Windows, Linux and macOS. The installation process is simple, but the steps are slightly different for each operating system. After installing Docker, you can start creating and running containers using Docker commands.
+    </p>
+
+    <h3>🪟 Windows</h3>
+
+    <ul class="doc-list">
+
+        <li>Download Docker Desktop from the official Docker website.</li>
+
+        <li>Run the installer and complete the setup.</li>
+
+        <li>Enable WSL 2 when prompted.</li>
+
+        <li>Restart your computer.</li>
+
+        <li>Open Docker Desktop and verify the installation.</li>
+
+    </ul>
+
+    <h3>🐧 Linux (Ubuntu)</h3>
+
+    <pre class="code-block">
+sudo apt update
+sudo apt install docker.io
+sudo systemctl start docker
+sudo systemctl enable docker
+docker --version
+    </pre>
+
+    <h3>🍎 macOS</h3>
+
+    <ul class="doc-list">
+
+        <li>Download Docker Desktop for macOS.</li>
+
+        <li>Install the application.</li>
+
+        <li>Launch Docker Desktop.</li>
+
+        <li>Verify installation using <strong>docker --version</strong>.</li>
+
+    </ul>
+
+    <div class="note-box">
+
+        <h4>🔗 Official Download</h4>
+
+        <p>
+            Download Docker Desktop only from the official Docker website to ensure you get the latest and secure version.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= DOCKER COMMANDS ================= -->
+
+<section class="doc-section">
+
+    <h2>⌨️ Important Docker Commands</h2>
+
+    <p>
+        Docker provides many commands to manage images, containers, networks and volumes. Below are the most commonly used commands that every beginner should know.
+    </p>
+
+    <div class="command-box">
+
+        <h3>1. Check Docker Version</h3>
+
+        <code>docker --version</code>
+
+        <p><strong>Purpose:</strong> Displays the installed Docker version.</p>
+
+    </div>
+
+    <div class="command-box">
+
+        <h3>2. List All Images</h3>
+
+        <code>docker images</code>
+
+        <p><strong>Purpose:</strong> Shows all Docker images available on your local machine.</p>
+
+    </div>
+
+    <div class="command-box">
+
+        <h3>3. List Running Containers</h3>
+
+        <code>docker ps</code>
+
+        <p><strong>Purpose:</strong> Displays only the containers that are currently running.</p>
+
+    </div>
+
+    <div class="command-box">
+
+        <h3>4. List All Containers</h3>
+
+        <code>docker ps -a</code>
+
+        <p><strong>Purpose:</strong> Displays both running and stopped containers.</p>
+
+    </div>
+
+    <div class="command-box">
+
+        <h3>5. Pull an Image</h3>
+
+        <code>docker pull nginx</code>
+
+        <p><strong>Purpose:</strong> Downloads the nginx image from Docker Hub.</p>
+
+    </div>
+
+    <div class="command-box">
+
+        <h3>6. Run a Container</h3>
+
+        <code>docker run nginx</code>
+
+        <p><strong>Purpose:</strong> Creates and starts a new container using the specified image.</p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= REFERENCES ================= -->
+
+<section class="doc-section">
+
+    <h2>📚 References</h2>
+
+    <p>
+        To learn Docker in more detail, you can use these official resources and documentation.
+    </p>
+
+    <ul class="doc-list">
+
+        <li>
+            🌐 <a href="https://docs.docker.com/" target="_blank">
+                Official Docker Documentation
+            </a>
+        </li>
+
+        <li>
+            🐳 <a href="https://hub.docker.com/" target="_blank">
+                Docker Hub
+            </a>
+        </li>
+
+        <li>
+            💻 <a href="https://github.com/docker" target="_blank">
+                Docker GitHub
+            </a>
+        </li>
+
+    </ul>
+
+</section>
+
+</body>
+
+</html>
