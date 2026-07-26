@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+
+  devops-learning-hub:
+
+    build: .
+
+    container_name: devops-learning-hub
+
+    ports:
+      - "8080:80"
+
+    restart: always

@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Azure | DevOps Learning Hub</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="stylesheet" href="../css/responsive.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+    <div class="logo">
+
+       <img src="../assets/icons/logo.png" alt="DevOps Logo">
+       <div class="logo-text">
+
+        <h2>DevOps</h2>
+
+        <span>Learning Hub</span>
+
+       </div>
+
+    </div>
+
+        <ul class="menu">
+
+            <li>
+                <a href="../index.html">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Dashboard</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="docker.html">
+                    <i class="fa-brands fa-docker"></i>
+                    <span>Docker</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="aws.html">
+                    <i class="fa-brands fa-aws"></i>
+                    <span>AWS</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="jenkins.html">
+                    <i class="fa-solid fa-gears"></i>
+                    <span>Jenkins</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="terraform.html">
+                    <i class="fa-solid fa-cubes"></i>
+                    <span>Terraform</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="kubernetes.html">
+                    <i class="fa-solid fa-dharmachakra"></i>
+                    <span>Kubernetes</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="linux.html">
+                    <i class="fa-brands fa-linux"></i>
+                    <span>Linux</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="git.html">
+                    <i class="fa-brands fa-git-alt"></i>
+                    <span>Git</span>
+                </a>
+            </li>
+
+            <li class="active">
+                <a href="azure.html">
+                    <i class="fa-brands fa-microsoft"></i>
+                    <span>Azure</span>
+                </a>
+            </li>
+
+            <hr>
+
+            <li>
+                <a href="roadmap.html">
+                    <i class="fa-solid fa-road"></i>
+                    <span>Roadmap</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="cheatsheets.html">
+                    <i class="fa-solid fa-book"></i>
+                    <span>Cheat Sheets</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="interview.html">
+                    <i class="fa-solid fa-circle-question"></i>
+                    <span>Interview Q&A</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="about.html">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <span>About</span>
+                </a>
+            </li>
+
+        </ul>
+
+        <div class="sidebar-footer">
+            <label class="switch">
+                <input type="checkbox">
+                <span class="slider"></span>
+            </label>
+            <span>Dark Mode</span>
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="top-header">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search Azure topics...">
+            </div>
+            <div class="header-actions">
+                <button><i class="fa-regular fa-sun"></i></button>
+                <button><i class="fa-regular fa-bell"></i></button>
+                <div class="profile">
+                    <img src="https://ui-avatars.com/api/?name=Ishita+Gupta&background=1B2A23&color=fff">
+                    <span>Ishita Gupta</span>
+                    <i class="fa-solid fa-angle-down"></i>
+                </div>
+            </div>
+        </header>
+
+        <!-- ================= WHAT IS AZURE ================= -->
+        <section class="doc-section" id="what-is-azure">
+
+            <h2>☁ What is Microsoft Azure?</h2>
+
+            <img src="../assets/images/what-is-azure.png" alt="What is Azure">
+
+            <p>
+                <strong>Microsoft Azure</strong> is a cloud computing platform that provides on-demand compute,
+                storage, networking and managed services over the internet, so teams can build and run
+                applications without owning physical servers.
+            </p>
+
+            <p>
+                Azure is organized around Resource Groups (logical containers for related resources),
+                Regions (physical data center locations around the world) and a huge catalog of services
+                ranging from virtual machines to fully managed databases and Kubernetes clusters.
+            </p>
+
+            <h3>🌍 Real-World Example</h3>
+
+            <p>
+                Imagine hosting a portfolio website. Instead of buying a physical server, you deploy it to
+                <strong>Azure App Service</strong> on the Free (F1) tier — Azure handles the OS patching,
+                scaling and networking, and you just push your code.
+            </p>
+
+        </section>
+
+        <!-- ================= AZURE VS AWS ================= -->
+        <section class="doc-section">
+
+            <h2>🔁 Azure vs AWS — Quick Mapping</h2>
+
+            <p>
+                If you already know AWS, most Azure services have a close equivalent — the concepts transfer,
+                only the names and console change.
+            </p>
+
+            <table class="service-table">
+
+                <tr>
+                    <th>AWS Service</th>
+                    <th>Azure Equivalent</th>
+                    <th>Purpose</th>
+                </tr>
+
+                <tr>
+                    <td>EC2</td>
+                    <td>Virtual Machines</td>
+                    <td>Resizable virtual servers.</td>
+                </tr>
+
+                <tr>
+                    <td>S3</td>
+                    <td>Blob Storage</td>
+                    <td>Object storage for files and backups.</td>
+                </tr>
+
+                <tr>
+                    <td>VPC</td>
+                    <td>Virtual Network (VNet)</td>
+                    <td>Isolated private network.</td>
+                </tr>
+
+                <tr>
+                    <td>IAM</td>
+                    <td>Azure Active Directory / Entra ID</td>
+                    <td>Identity and access management.</td>
+                </tr>
+
+                <tr>
+                    <td>RDS</td>
+                    <td>Azure SQL Database</td>
+                    <td>Managed relational database.</td>
+                </tr>
+
+                <tr>
+                    <td>Elastic Beanstalk</td>
+                    <td>App Service</td>
+                    <td>Managed hosting for web apps.</td>
+                </tr>
+
+                <tr>
+                    <td>EKS</td>
+                    <td>Azure Kubernetes Service (AKS)</td>
+                    <td>Managed Kubernetes clusters.</td>
+                </tr>
+
+                <tr>
+                    <td>CloudWatch</td>
+                    <td>Azure Monitor</td>
+                    <td>Metrics, logs and alerting.</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <!-- ================= CORE SERVICES ================= -->
+        <section class="doc-section" id="azure-services">
+
+            <h2>🧩 Core Azure Services</h2>
+
+            <div class="feature-grid">
+
+                <div class="feature-card">
+                    <h4>🖥 Virtual Machines</h4>
+                    <p>On-demand Linux or Windows servers, billed by the minute.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h4>🌐 App Service</h4>
+                    <p>Fully managed hosting for web apps and APIs — free F1 tier available.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h4>📦 Blob Storage</h4>
+                    <p>Scalable object storage for files, images and backups.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h4>🔐 Azure Active Directory</h4>
+                    <p>Identity, authentication and access control across Azure.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h4>🗄 Azure SQL Database</h4>
+                    <p>Managed relational database with built-in backups and scaling.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h4>☸ AKS</h4>
+                    <p>Managed Kubernetes clusters for container orchestration.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h4>📊 Azure Monitor</h4>
+                    <p>Centralized metrics, logs and alerts for all your resources.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h4>🏗 Azure Resource Manager (ARM)</h4>
+                    <p>The deployment engine behind Azure — what Terraform talks to.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= FREE TIER ================= -->
+        <section class="doc-section">
+
+            <div class="note-box">
+
+                <h4>💰 Azure Free Tier</h4>
+
+                <p>
+                    A new Azure account gets a 12-month free trial with popular services (like a small Linux
+                    VM and App Service) plus a set of "always free" services with monthly limits that never
+                    expire — useful for keeping a portfolio project running at no cost after the trial ends.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- ================= AZURE CLI ================= -->
+        <section class="doc-section" id="azure-cli">
+
+            <h2>⌨️ Azure CLI Cheat Sheet</h2>
+
+            <p>
+                The <code>az</code> command-line tool lets you create and manage Azure resources from your
+                terminal — the same operations you'd otherwise click through in the portal.
+            </p>
+
+            <table class="service-table">
+
+                <tr>
+                    <th>Command</th>
+                    <th>Purpose</th>
+                </tr>
+
+                <tr>
+                    <td><code>az login</code></td>
+                    <td>Authenticate the CLI with your Azure account.</td>
+                </tr>
+
+                <tr>
+                    <td><code>az account show</code></td>
+                    <td>Display the currently active subscription.</td>
+                </tr>
+
+                <tr>
+                    <td><code>az group create --name rg1 --location eastus</code></td>
+                    <td>Create a resource group in a given region.</td>
+                </tr>
+
+                <tr>
+                    <td><code>az webapp up --name my-app --sku F1</code></td>
+                    <td>Deploy a web app to App Service on the free tier.</td>
+                </tr>
+
+                <tr>
+                    <td><code>az vm list</code></td>
+                    <td>List virtual machines in the subscription.</td>
+                </tr>
+
+                <tr>
+                    <td><code>az group delete --name rg1</code></td>
+                    <td>Delete a resource group and everything inside it.</td>
+                </tr>
+
+            </table>
+
+            <div class="note-box">
+                <h4>💡 Cleanup Tip</h4>
+                <p>
+                    Deleting the Resource Group is the fastest way to remove everything you created in one
+                    go — handy for avoiding surprise charges on a free-tier account.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- ================= REFERENCES ================= -->
+        <section class="doc-section">
+
+            <h2>📚 References</h2>
+
+            <ul class="doc-list">
+
+                <li>
+                    <a href="https://learn.microsoft.com/azure/" target="_blank">
+                        Official Azure Documentation
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://azure.microsoft.com/free/" target="_blank">
+                        Azure Free Account
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://learn.microsoft.com/cli/azure/" target="_blank">
+                        Azure CLI Reference
+                    </a>
+                </li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+
+</html>

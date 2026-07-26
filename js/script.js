@@ -44,5 +44,27 @@ const searchData = [
   { keyword: "github", page: "pages/git.html" },
   { keyword: "what is git", page: "pages/git.html#what-is-git" },
   { keyword: "git workflow", page: "pages/git.html#git-workflow" },
-  { keyword: "git commands", page: "pages/git.html#git-commands" }
+  { keyword: "git commands", page: "pages/git.html#git-commands" },
+
+  // Azure
+  { keyword: "azure", page: "pages/azure.html" },
+  { keyword: "what is azure", page: "pages/azure.html#what-is-azure" },
+  { keyword: "azure services", page: "pages/azure.html#azure-services" },
+  { keyword: "azure cli", page: "pages/azure.html#azure-cli" },
+
+  // Roadmap
+  { keyword: "roadmap", page: "pages/roadmap.html" },
+  { keyword: "devops roadmap", page: "pages/roadmap.html#roadmap-intro" },
+
+  // Cheat Sheets
+  { keyword: "cheat sheets", page: "pages/cheatsheets.html" },
+  { keyword: "cheatsheets", page: "pages/cheatsheets.html" },
+
+  // Interview
+  { keyword: "interview", page: "pages/interview.html" },
+  { keyword: "interview questions", page: "pages/interview.html" },
+  { keyword: "interview q&a", page: "pages/interview.html" },
+
+  // About
+  { keyword: "about", page: "pages/about.html" }
 ];
