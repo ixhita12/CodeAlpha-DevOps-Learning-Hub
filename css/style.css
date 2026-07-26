@@ -611,7 +611,19 @@ body{
     display:block;
 
 }
+.hero{
+    flex-direction:column;
+    text-align:center;
+    justify-content:center;
+}
 
+.hero h1{
+    margin-bottom:15px;
+}
+
+.hero p{
+    max-width:700px;
+}
 
 /* ===========================
    SECTION HEADING
@@ -1456,4 +1468,421 @@ overflow-x:auto;
 margin:0;
 font-size:14px;
 line-height:1.6;
+}
+/* ================= LEARNING RESOURCES ================= */
+
+.resources-section {
+    margin-top: 50px;
+}
+
+.resources-section h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #1B2A23;
+}
+
+.resources-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.resource-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 24px;
+    text-decoration: none;
+    color: inherit;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.resource-card i {
+    font-size: 32px;
+    color: #1c5338;
+    margin-bottom: 15px;
+}
+
+.resource-card h3 {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.resource-card p {
+    color: #1a1919;
+    line-height: 1.6;
+}
+
+.resource-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+/*=========================================
+            ROADMAP SECTION
+=========================================*/
+
+.roadmap{
+    margin:80px 0;
+}
+
+.roadmap-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.roadmap-title h2{
+    font-family:'Poppins',sans-serif;
+    font-size:44px;
+    color:#1B2A23;
+    margin-bottom:15px;
+}
+
+.roadmap-title p{
+    max-width:760px;
+    margin:auto;
+    color:#666;
+    line-height:1.8;
+}
+
+/*=========================================
+            ROW
+=========================================*/
+
+.roadmap-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:25px;
+    margin-bottom:70px;
+}
+
+
+
+/*=========================================
+            CARD
+=========================================*/
+
+.roadmap-card{
+
+    width:270px;
+
+    background:#fff;
+
+    border-radius:24px;
+
+    padding:28px;
+
+    border:1px solid #E8DDD0;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+    position:relative;
+
+}
+
+.roadmap-card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:#C7B249;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+
+}
+
+.roadmap-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:0;
+
+    width:100%;
+
+    height:6px;
+
+    background:#C7B249;
+
+}
+
+/*=========================================
+        STEP NUMBER
+=========================================*/
+
+.step{
+
+    width:50px;
+
+    height:50px;
+
+    background:#1B2A23;
+
+    color:#fff;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    font-weight:700;
+
+    margin-bottom:18px;
+
+}
+
+/*=========================================
+        ICON
+=========================================*/
+
+.roadmap-card i{
+
+    width:75px;
+
+    height:75px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:18px;
+
+    font-size:34px;
+
+    margin-bottom:18px;
+
+}
+
+.linux i{
+    background:#FFF9E4;
+    color:#222;
+}
+
+.git i{
+    background:#FFF0EB;
+    color:#F05032;
+}
+
+.docker i{
+    background:#EAF7FF;
+    color:#2496ED;
+}
+
+.aws i{
+    background:#FFF4E8;
+    color:#FF9900;
+}
+
+.azure i{
+    background:#EDF5FF;
+    color:#0078D4;
+}
+
+.jenkins i{
+    background:#FFF2EC;
+    color:#D24939;
+}
+
+.terraform i{
+    background:#F3EEFF;
+    color:#7B42F6;
+}
+
+.kubernetes i{
+    background:#EDF4FF;
+    color:#326CE5;
+}
+
+.roadmap-card h3{
+
+    font-size:28px;
+
+    color:#1B2A23;
+
+    margin-bottom:14px;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+.roadmap-card ul{
+
+    padding-left:18px;
+
+}
+
+.roadmap-card li{
+
+    margin-bottom:10px;
+
+    line-height:1.7;
+
+    color:#444;
+
+}
+
+/*=========================================
+        CONNECTOR ARROWS
+=========================================*/
+
+.roadmap-arrow{
+
+    width:80px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.roadmap-arrow::before{
+
+    content:"";
+
+    width:55px;
+
+    height:3px;
+
+    background:#C7B249;
+
+}
+
+.roadmap-arrow::after{
+
+    content:"➜";
+
+    color:#C7B249;
+
+    font-size:22px;
+
+    margin-left:8px;
+
+}
+.reverse .roadmap-arrow i{
+
+    left:-6px;
+
+    right:auto;
+
+    transform:rotate(180deg);
+
+}
+
+/*=========================================
+        TURN CONNECTOR
+=========================================*/
+
+.roadmap-center{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    margin:-20px 0 45px;
+
+}
+
+.roadmap-line{
+
+    width:4px;
+
+    height:100px;
+
+    background:#C7B249;
+
+    border-radius:20px;
+
+}
+
+.roadmap-down{
+
+    margin-top:-2px;
+
+    color:#C7B249;
+
+    font-size:28px;
+
+}
+
+/*=========================================
+        CARD ANIMATION
+=========================================*/
+
+.roadmap-card{
+
+    animation:roadmapFade .7s ease;
+
+}
+
+@keyframes roadmapFade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.roadmap-card:hover .step{
+
+    transform:scale(1.08);
+
+    transition:.3s ease;
+
+}
+
+.roadmap-card:hover i{
+
+    transform:scale(1.08);
+
+    transition:.35s;
+
+}
+.roadmap-card span{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    background:#1B2A23;
+
+    color:#fff;
+
+    font-weight:700;
+
+    margin-bottom:18px;
+
 }
