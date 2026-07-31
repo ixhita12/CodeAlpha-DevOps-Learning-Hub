@@ -70,7 +70,7 @@ body{
 
 .sidebar{
 
-    width:310px;
+    width:250px;
 
     background:var(--sidebar);
 
@@ -88,15 +88,15 @@ body{
 
     display:flex;
     align-items:center;
-    gap:18px;
+    gap: 1px;
     margin-bottom:50px;
 
 }
 
 .logo img{
 
-    width:92px;
-    height:82px;
+    width:90px;
+    height:80px;
     object-fit:contain;
     flex-shrink:0;
 
@@ -1885,4 +1885,15 @@ line-height:1.6;
 
     margin-bottom:18px;
 
+}
+.doc-list a {
+    color: #0d6efd;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.doc-list a:hover {
+    color: #084298;
+    text-decoration: underline;
 }

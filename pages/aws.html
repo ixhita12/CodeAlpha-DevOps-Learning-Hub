@@ -7,14 +7,13 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Docker | DevOps Learning Hub</title>
+    <title>AWS | DevOps Learning Hub</title>
 
     <link rel="stylesheet" href="../css/style.css">
-
     <link rel="stylesheet" href="../css/responsive.css">
 
     <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 
 </head>
 
@@ -22,589 +21,1949 @@
 
 <div class="dashboard">
 
-    <!-- Sidebar -->
+    <!-- ================= SIDEBAR ================= -->
+
     <aside class="sidebar">
 
-    <div class="logo">
+        <div class="logo">
 
-       <img src="../assets/icons/logo.png" alt="DevOps Logo">
-       <div class="logo-text">
+            <img src="../assets/icons/logo.png" alt="DevOps Logo">
 
-        <h2>DevOps</h2>
+            <div class="logo-text">
 
-        <span>Learning Hub</span>
+                <h2>DevOps</h2>
 
-       </div>
+                <span>Learning Hub</span>
 
-    </div>
+            </div>
 
+        </div>
 
         <ul class="menu">
 
-         <li>
-
-           <a href="../index.html">
-
-             <i class="fa-solid fa-house"></i>
-
-             <span>Dashboard</span>
-
-             </a>
-
-            </li>
             <li>
-
-                <a href="docker.html">
-
-                    <i class="fa-brands fa-docker"></i>
-
-                    <span>Docker</span>
-
+                <a href="../index.html">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Dashboard</span>
                 </a>
+            </li>
 
+            <li>
+                <a href="docker.html">
+                    <i class="fa-brands fa-docker"></i>
+                    <span>Docker</span>
+                </a>
             </li>
 
             <li class="active">
-
                 <a href="aws.html">
-
                     <i class="fa-brands fa-aws"></i>
-
                     <span>AWS</span>
-
                 </a>
-
+            </li>
+            <li>
+                <a href="azure.html">
+                   <i class="fa-brands fa-microsoft"></i>
+                    <span>Azure</span>
+                </a>
             </li>
 
             <li>
-
                 <a href="jenkins.html">
-
                     <i class="fa-solid fa-gears"></i>
-
                     <span>Jenkins</span>
-
                 </a>
-
             </li>
 
             <li>
-
                 <a href="terraform.html">
-
                     <i class="fa-solid fa-cubes"></i>
-
                     <span>Terraform</span>
-
                 </a>
-
             </li>
 
             <li>
-
                 <a href="kubernetes.html">
-
                     <i class="fa-solid fa-dharmachakra"></i>
-
                     <span>Kubernetes</span>
-
                 </a>
-
             </li>
 
             <li>
-
                 <a href="linux.html">
-
                     <i class="fa-brands fa-linux"></i>
-
                     <span>Linux</span>
-
                 </a>
-
             </li>
 
             <li>
-
                 <a href="git.html">
-
                     <i class="fa-brands fa-git-alt"></i>
-
                     <span>Git</span>
-
                 </a>
-
             </li>
 
             <hr>
 
             <li>
-
-                <i class="fa-solid fa-road"></i>
-
-                <span>Roadmap</span>
-
+                <a href="roadmap.html">
+                    <i class="fa-solid fa-road"></i>
+                    <span>Roadmap</span>
+                </a>
             </li>
 
             <li>
-
-                <i class="fa-solid fa-book"></i>
-
-                <span>Cheat Sheets</span>
-
+                <a href="cheatsheets.html">
+                    <i class="fa-solid fa-book"></i>
+                    <span>Cheat Sheets</span>
+                </a>
             </li>
 
             <li>
-
-                <i class="fa-solid fa-circle-question"></i>
-
-                <span>Interview Q&A</span>
-
+                <a href="interview.html">
+                    <i class="fa-solid fa-circle-question"></i>
+                    <span>Interview Q&A</span>
+                </a>
             </li>
 
             <li>
-
-                <i class="fa-solid fa-circle-info"></i>
-
-                <span>About</span>
-
+                <a href="about.html">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <span>About</span>
+                </a>
             </li>
 
         </ul>
 
         <div class="sidebar-footer">
-
             <label class="switch">
-
                 <input type="checkbox">
-
                 <span class="slider"></span>
-
             </label>
-
             <span>Dark Mode</span>
-
         </div>
 
     </aside>
 
-    <!-- Main Content -->
+    <!-- ================= MAIN CONTENT ================= -->
+
     <main class="main-content">
 
         <!-- ================= HEADER ================= -->
 
-<header class="top-header">
+        <header class="top-header">
 
-    <div class="search-box">
+            <div class="search-box">
 
-        <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
 
-        <input type="text" placeholder="Search Aws topics...">
+                <input type="text" placeholder="Search documentation...">
 
-    </div>
+            </div>
 
-    <div class="header-actions">
+            <div class="header-actions">
 
-        <button>
+                <button>
 
-            <i class="fa-regular fa-sun"></i>
+                    <i class="fa-regular fa-sun"></i>
 
-        </button>
+                </button>
 
-        <button>
+                <button>
 
-            <i class="fa-regular fa-bell"></i>
+                    <i class="fa-regular fa-bell"></i>
 
-        </button>
+                </button>
 
-        <div class="profile">
+                <div class="profile">
 
-            <img src="https://ui-avatars.com/api/?name=Ishita+Gupta&background=1B2A23&color=fff">
+                    <img src="https://ui-avatars.com/api/?name=Ishita+Gupta&background=1B2A23&color=fff"
+                         alt="Profile">
 
-            <span>Ishita Gupta</span>
+                    <span>Ishita Gupta</span>
 
-            <i class="fa-solid fa-angle-down"></i>
+                    <i class="fa-solid fa-angle-down"></i>
 
-        </div>
+                </div>
 
-    </div>
+            </div>
 
-</header>
-
-<!-- ================= WHAT IS AWS ================= -->
+        </header>
+        <!-- ================= WHAT IS AWS ================= -->
 
 <section class="doc-section" id="what-is-aws">
 
-    <h2>☁️ What is AWS?</h2>
+    <h2>
+        <i class="fa-brands fa-aws"></i>
+        What is AWS?
+    </h2>
 
-    <img src="../assets/images/what-is-aws.png" alt="What is AWS">
+    <img src="../assets/images/what-is-aws.png"
+         alt="What is AWS">
 
     <p>
-        <strong>Amazon Web Services (AWS)</strong> is a cloud computing platform provided by Amazon that allows users to build, deploy and manage applications over the internet. Instead of purchasing and maintaining expensive physical servers, businesses can rent computing resources such as virtual machines, storage, databases and networking services whenever they need them.
+
+        <strong>Amazon Web Services (AWS)</strong> is a cloud computing platform developed by Amazon. It provides on-demand cloud services such as virtual servers, storage, databases, networking, security and many other tools that help individuals and organizations build, deploy and manage applications over the internet.
+
     </p>
 
     <p>
-        AWS follows a <strong>pay-as-you-go</strong> pricing model, which means you only pay for the services you use. Whether you are hosting a small personal website or running applications used by millions of users, AWS provides the flexibility to scale resources up or down based on demand.
+
+        Instead of purchasing and maintaining expensive physical servers, AWS allows users to rent computing resources whenever they need them. This reduces infrastructure costs and makes application deployment much faster and easier.
+
     </p>
 
     <p>
-        Today, AWS offers more than <strong>200 cloud services</strong> across multiple regions and availability zones around the world. These services help organizations improve performance, reduce infrastructure costs and deploy applications faster while maintaining high security and reliability.
+
+        AWS follows a <strong>pay-as-you-go</strong> pricing model. This means you pay only for the services that you use. Whether you are hosting a personal website, running a business application or managing enterprise workloads, AWS provides scalable and reliable cloud solutions.
+
     </p>
 
-    <h3>🌍 Real World Example</h3>
+    <p>
+
+        Today, AWS offers more than <strong>200 cloud services</strong> across multiple Regions and Availability Zones around the world. These services help developers, cloud engineers and DevOps professionals build secure, highly available and scalable applications.
+
+    </p>
+
+    <h3>Real-World Example</h3>
 
     <p>
-        Imagine you have developed an e-commerce website. Instead of buying servers, networking devices and storage systems, you can host your entire application on AWS. You can use <strong>EC2</strong> to run your application, <strong>S3</strong> to store images and files, <strong>RDS</strong> to manage the database and <strong>CloudFront</strong> to deliver content quickly to users around the world. This allows your application to remain available even when thousands of users access it simultaneously.
+
+        Imagine you have developed an online shopping website. Instead of buying physical servers, networking devices and storage systems, you can host your entire application on AWS. You can launch an EC2 instance for your web server, store product images in Amazon S3, manage user permissions with IAM and monitor application performance using CloudWatch. This makes the application easier to deploy, manage and scale as the number of users increases.
+
     </p>
 
 </section>
 
+<!-- ================= WHY AWS ================= -->
+
+<section class="doc-section" id="why-aws">
+
+    <h2>
+
+        <i class="fa-solid fa-cloud"></i>
+
+        Why AWS?
+
+    </h2>
+
+
+    <p>
+
+        Before cloud computing became popular, organizations had to purchase physical servers, networking devices and storage systems to host their applications. Setting up this infrastructure required a large investment, regular maintenance and dedicated IT teams. Expanding the infrastructure also took a significant amount of time and money.
+
+    </p>
+
+    <p>
+
+        AWS solves these challenges by providing cloud services over the internet. Instead of buying hardware, users can launch virtual resources within minutes and pay only for what they use. This makes application deployment faster, more flexible and cost-effective.
+
+    </p>
+
+    <p>
+
+        AWS also allows businesses to increase or decrease computing resources based on demand. If an application receives more traffic, additional resources can be added quickly. When demand decreases, unused resources can be removed, helping organizations reduce unnecessary costs.
+
+    </p>
+
+    <p>
+
+        Because of its reliability, security and global infrastructure, AWS is widely used for web applications, mobile applications, data analytics, artificial intelligence, backups and enterprise solutions.
+
+    </p>
+
+    <h3>Benefits of AWS</h3>
+
+    <ul class="doc-list">
+
+        <li>Pay only for the resources you use.</li>
+
+        <li>Launch cloud resources within minutes.</li>
+
+        <li>Easily scale applications based on demand.</li>
+
+        <li>Highly secure cloud environment.</li>
+
+        <li>Global infrastructure with multiple Regions and Availability Zones.</li>
+
+        <li>Supports a wide range of cloud services for different business needs.</li>
+
+    </ul>
+
+    <h3>Real-World Example</h3>
+
+    <p>
+
+        Imagine a food delivery application that experiences heavy traffic during weekends and festivals. Instead of purchasing additional physical servers, the company can use AWS to automatically increase computing resources when traffic grows and reduce them when demand returns to normal. This improves performance while keeping infrastructure costs under control.
+
+    </p>
+
+</section>
+
+<div class="note-box">
+
+    <h4>Remember</h4>
+
+    <p>
+
+        AWS helps organizations reduce infrastructure costs, deploy applications faster, improve scalability and maintain high availability without managing physical servers.
+
+    </p>
+
+</div>
+
+<div class="note-box">
+
+    <h4>Interview Tip</h4>
+
+    <p>
+
+        <strong>Question:</strong> Why do companies use AWS?
+
+    </p>
+
+    <p>
+
+        <strong>Answer:</strong> Companies use AWS because it provides scalable, secure and cost-effective cloud services. It allows organizations to deploy applications quickly, pay only for the resources they use and easily scale their infrastructure based on business requirements.
+
+    </p>
+
+</div>
 <!-- ================= AWS GLOBAL INFRASTRUCTURE ================= -->
 
 <section class="doc-section" id="aws-global-infrastructure">
 
-    <h2>🌍 AWS Global Infrastructure</h2>
+    <h2>
+
+        <i class="fa-solid fa-earth-americas"></i>
+
+        AWS Global Infrastructure
+
+    </h2>
 
     <img src="../assets/images/aws-global-infrastructure.png"
          alt="AWS Global Infrastructure">
 
     <p>
-        AWS has one of the largest cloud infrastructures in the world. It consists of <strong>Regions</strong>, <strong>Availability Zones (AZs)</strong> and <strong>Edge Locations</strong>, which work together to deliver fast, secure and highly available cloud services.
+
+        AWS has one of the largest cloud infrastructures in the world. Instead of operating from a single location, AWS provides cloud services through multiple geographical locations across different countries. This global infrastructure helps deliver applications with high availability, low latency and improved reliability.
+
     </p>
 
     <p>
-        By distributing services across multiple locations, AWS ensures that applications remain available even if one data center experiences a failure. This architecture provides high availability, fault tolerance and low latency for users around the world.
+
+        AWS Global Infrastructure is mainly divided into <strong>Regions</strong>, <strong>Availability Zones (AZs)</strong> and <strong>Edge Locations</strong>. Each component has a specific role in delivering secure and scalable cloud services.
+
+    </p>
+
+    <h3>1. AWS Region</h3>
+
+    <p>
+
+        A <strong>Region</strong> is a physical geographic area where AWS has multiple data centers. Every Region is completely independent and designed to provide high availability and disaster recovery. Users can choose a Region based on their business requirements, customer location and compliance needs.
+
+    </p>
+
+    <h3>2. Availability Zone (AZ)</h3>
+
+    <p>
+
+        An <strong>Availability Zone</strong> is one or more isolated data centers within an AWS Region. Each Availability Zone has independent power, cooling and networking. If one Availability Zone becomes unavailable, applications can continue running in another Availability Zone within the same Region.
+
+    </p>
+
+    <h3>3. Edge Location</h3>
+
+    <p>
+
+        An <strong>Edge Location</strong> is a site used by AWS services such as Amazon CloudFront to deliver content closer to end users. By storing frequently accessed content near users, Edge Locations reduce latency and improve website performance.
+
+    </p>
+
+    <h3>4. AWS Global Network</h3>
+
+    <p>
+
+        AWS Regions, Availability Zones and Edge Locations are connected through a secure private global network. This network enables fast communication between AWS services while maintaining high levels of security and reliability.
+
     </p>
 
     <h3>Key Components</h3>
 
-    <ul class="doc-list">
+    <table class="service-table">
 
-        <li><strong>🌎 Region</strong> – A geographical area where AWS has multiple data centers.</li>
+        <tr>
 
-        <li><strong>🏢 Availability Zone (AZ)</strong> – One or more isolated data centers inside a Region.</li>
+            <th>Component</th>
 
-        <li><strong>⚡ Edge Location</strong> – Used by CloudFront to deliver content with lower latency.</li>
+            <th>Description</th>
 
-        <li><strong>🔒 Global Network</strong> – Secure private network connecting AWS services worldwide.</li>
+        </tr>
 
-    </ul>
+        <tr>
 
-    <div class="note-box">
+            <td>Region</td>
 
-        <h4>💡 Remember</h4>
+            <td>A geographical area containing multiple Availability Zones.</td>
 
-        <p>
+        </tr>
 
-            Region → Availability Zone → Data Center → Cloud Services
+        <tr>
 
-        </p>
+            <td>Availability Zone</td>
 
-    </div>
+            <td>One or more isolated data centers within a Region.</td>
+
+        </tr>
+
+        <tr>
+
+            <td>Edge Location</td>
+
+            <td>Delivers content closer to users for lower latency.</td>
+
+        </tr>
+
+        <tr>
+
+            <td>Global Network</td>
+
+            <td>Secure private network connecting AWS infrastructure worldwide.</td>
+
+        </tr>
+
+    </table>
+
+    <h3>Real-World Example</h3>
+
+    <p>
+
+        Imagine a video streaming platform with users in India, Europe and the United States. Instead of serving every user from a single data center, AWS hosts the application in multiple Regions and delivers videos through nearby Edge Locations. This reduces loading time and improves the user experience even during periods of high traffic.
+
+    </p>
 
 </section>
 
+<div class="note-box">
+
+    <h4>Remember</h4>
+
+    <p>
+
+        <strong>Region → Availability Zone → Data Center → Cloud Services</strong>
+
+    </p>
+
+</div>
+
+<div class="note-box">
+
+    <h4>Interview Tip</h4>
+
+    <p>
+
+        <strong>Question:</strong> What is the difference between a Region and an Availability Zone?
+
+    </p>
+
+    <p>
+
+        <strong>Answer:</strong> A Region is a geographical location that contains multiple Availability Zones, while an Availability Zone is one or more isolated data centers within a Region designed to provide high availability and fault tolerance.
+
+    </p>
+
+</div>
 <!-- ================= CORE AWS SERVICES ================= -->
 
-<section class="doc-section" id="aws-services">
+<section class="doc-section" id="core-aws-services">
 
-    <h2>⚙️ Most Used AWS Services</h2>
+    <h2>
+
+        <i class="fa-solid fa-layer-group"></i>
+
+        Core AWS Services
+
+    </h2>
+
 
     <p>
-        AWS offers more than <strong>200 cloud services</strong>, but a few services are used in almost every cloud project. Learning these services first will help you understand how applications are deployed, stored, secured and monitored on AWS.
+
+        AWS provides more than <strong>200 cloud services</strong> for different business and technical requirements. Although there are many services available, a few core services are used in almost every cloud project. Learning these services is the first step toward understanding AWS and building cloud applications.
+
     </p>
 
     <p>
-        The services below are the building blocks of most AWS architectures and are commonly used by developers, cloud engineers and DevOps professionals.
+
+        These services help developers and organizations deploy applications, store data, manage users, build secure networks and monitor cloud resources efficiently.
+
     </p>
 
     <hr>
 
-    <h3>🖥 Amazon EC2 (Elastic Compute Cloud)</h3>
+    <h3>Amazon EC2 (Elastic Compute Cloud)</h3>
 
-    <p><strong>📌 Purpose:</strong> Launch virtual servers in the cloud.</p>
+    <p>
 
-    <p><strong>💡 Common Uses:</strong></p>
+        <strong>Purpose:</strong> Launch and manage virtual servers in the cloud.
+
+    </p>
 
     <ul class="doc-list">
+
         <li>Host websites and web applications.</li>
-        <li>Deploy backend APIs and services.</li>
+
         <li>Create Linux or Windows virtual machines.</li>
-        <li>Development and testing environments.</li>
+
+        <li>Deploy backend applications and APIs.</li>
+
+        <li>Support development and testing environments.</li>
+
     </ul>
 
-    <p><strong>🌍 Real-World Example:</strong> Host a portfolio website or Node.js application on an Ubuntu EC2 instance.</p>
+    <p>
+
+        <strong>Real-World Example:</strong> Hosting a company website on an Ubuntu EC2 instance.
+
+    </p>
 
     <hr>
 
-    <h3>🪣 Amazon S3 (Simple Storage Service)</h3>
+    <h3>Amazon S3 (Simple Storage Service)</h3>
 
-    <p><strong>📌 Purpose:</strong> Store files and objects securely in the cloud.</p>
+    <p>
 
-    <p><strong>💡 Common Uses:</strong></p>
+        <strong>Purpose:</strong> Store files and objects securely in the cloud.
+
+    </p>
 
     <ul class="doc-list">
+
         <li>Store images, videos and documents.</li>
+
         <li>Application backups.</li>
+
         <li>Static website hosting.</li>
+
         <li>Log and media storage.</li>
+
     </ul>
 
-    <p><strong>🌍 Real-World Example:</strong> An e-commerce website stores all product images inside an S3 bucket.</p>
+    <p>
+
+        <strong>Real-World Example:</strong> Storing product images for an e-commerce application.
+
+    </p>
 
     <hr>
 
-    <h3>👤 IAM (Identity and Access Management)</h3>
+    <h3>IAM (Identity and Access Management)</h3>
 
-    <p><strong>📌 Purpose:</strong> Manage users, roles and permissions.</p>
+    <p>
 
-    <p><strong>💡 Common Uses:</strong></p>
+        <strong>Purpose:</strong> Manage users, groups, roles and permissions.
+
+    </p>
 
     <ul class="doc-list">
+
         <li>Create AWS users and groups.</li>
-        <li>Assign roles and permissions.</li>
-        <li>Secure cloud resources.</li>
-        <li>Control resource access.</li>
+
+        <li>Assign permissions securely.</li>
+
+        <li>Control access to AWS resources.</li>
+
+        <li>Improve cloud security.</li>
+
     </ul>
 
-    <p><strong>🌍 Real-World Example:</strong> Developers get EC2 access while database administrators receive access only to RDS.</p>
+    <p>
+
+        <strong>Real-World Example:</strong> Allowing developers to access EC2 while restricting database access.
+
+    </p>
 
     <hr>
 
-    <h3>🌐 Amazon VPC (Virtual Private Cloud)</h3>
+    <h3>Amazon VPC (Virtual Private Cloud)</h3>
 
-    <p><strong>📌 Purpose:</strong> Create a private and secure network in AWS.</p>
+    <p>
 
-    <p><strong>💡 Common Uses:</strong></p>
+        <strong>Purpose:</strong> Create a secure private network inside AWS.
+
+    </p>
 
     <ul class="doc-list">
+
         <li>Create public and private subnets.</li>
-        <li>Configure route tables.</li>
-        <li>Attach Internet Gateways.</li>
-        <li>Protect resources using Security Groups.</li>
+
+        <li>Configure routing.</li>
+
+        <li>Connect resources securely.</li>
+
+        <li>Protect applications using Security Groups.</li>
+
     </ul>
 
-    <p><strong>🌍 Real-World Example:</strong> Keep the database in a private subnet while the web server runs in a public subnet.</p>
+    <p>
+
+        <strong>Real-World Example:</strong> Keeping the web server in a public subnet and the database in a private subnet.
+
+    </p>
 
     <hr>
 
-    <h3>🗄 Amazon RDS (Relational Database Service)</h3>
+    <h3>Amazon RDS (Relational Database Service)</h3>
 
-    <p><strong>📌 Purpose:</strong> Run managed SQL databases without manual maintenance.</p>
+    <p>
 
-    <p><strong>💡 Common Uses:</strong></p>
+        <strong>Purpose:</strong> Run managed relational databases without manual administration.
+
+    </p>
 
     <ul class="doc-list">
-        <li>MySQL databases.</li>
-        <li>PostgreSQL databases.</li>
-        <li>MariaDB databases.</li>
-        <li>Application data storage.</li>
+
+        <li>Supports MySQL, PostgreSQL and MariaDB.</li>
+
+        <li>Automatic backups.</li>
+
+        <li>Easy database scaling.</li>
+
+        <li>High availability.</li>
+
     </ul>
 
-    <p><strong>🌍 Real-World Example:</strong> Store customer accounts, orders and transactions for an online shopping application.</p>
+    <p>
+
+        <strong>Real-World Example:</strong> Storing customer and order information for an online shopping platform.
+
+    </p>
 
     <hr>
 
-    <h3>⚡ AWS Lambda</h3>
+    <h3>AWS Lambda</h3>
 
-    <p><strong>📌 Purpose:</strong> Run code without managing servers.</p>
+    <p>
 
-    <p><strong>💡 Common Uses:</strong></p>
+        <strong>Purpose:</strong> Run code without managing servers.
+
+    </p>
 
     <ul class="doc-list">
+
         <li>Serverless applications.</li>
-        <li>API backend functions.</li>
-        <li>Image processing.</li>
-        <li>Automation tasks.</li>
+
+        <li>Event-driven automation.</li>
+
+        <li>Backend APIs.</li>
+
+        <li>Image and file processing.</li>
+
     </ul>
 
-    <p><strong>🌍 Real-World Example:</strong> Automatically resize an image whenever it is uploaded to an S3 bucket.</p>
+    <p>
+
+        <strong>Real-World Example:</strong> Automatically resizing images uploaded to an S3 bucket.
+
+    </p>
 
     <hr>
 
-    <h3>🌍 Amazon CloudFront</h3>
+    <h3>Amazon CloudWatch</h3>
 
-    <p><strong>📌 Purpose:</strong> Deliver website content faster using a global CDN.</p>
+    <p>
 
-    <p><strong>💡 Common Uses:</strong></p>
+        <strong>Purpose:</strong> Monitor AWS resources and applications.
 
-    <ul class="doc-list">
-        <li>Website acceleration.</li>
-        <li>Video streaming.</li>
-        <li>Image delivery.</li>
-        <li>Content caching.</li>
-    </ul>
-
-    <p><strong>🌍 Real-World Example:</strong> Stream videos and deliver images quickly to users across different countries.</p>
-
-    <hr>
-
-    <h3>📊 Amazon CloudWatch</h3>
-
-    <p><strong>📌 Purpose:</strong> Monitor AWS resources and applications.</p>
-
-    <p><strong>💡 Common Uses:</strong></p>
+    </p>
 
     <ul class="doc-list">
+
         <li>Monitor EC2 instances.</li>
+
         <li>Collect logs and metrics.</li>
+
         <li>Create alarms.</li>
+
         <li>Track application performance.</li>
+
     </ul>
 
-    <p><strong>🌍 Real-World Example:</strong> Send an alert automatically when an EC2 instance reaches high CPU usage.</p>
+    <p>
 
-    <div class="note-box">
+        <strong>Real-World Example:</strong> Sending an alert when CPU usage becomes too high.
 
-        <h4>💡 Quick Revision</h4>
+    </p>
 
-        <table class="service-table">
+    <hr>
 
-            <tr>
-                <th>Service</th>
-                <th>Main Role</th>
-            </tr>
+    <h3>Elastic Load Balancer (ELB)</h3>
 
-            <tr>
-                <td>EC2</td>
-                <td>Launch Virtual Servers</td>
-            </tr>
+    <p>
 
-            <tr>
-                <td>S3</td>
-                <td>Store Files & Backups</td>
-            </tr>
+        <strong>Purpose:</strong> Distribute incoming traffic across multiple servers.
 
-            <tr>
-                <td>IAM</td>
-                <td>Manage Users & Permissions</td>
-            </tr>
+    </p>
 
-            <tr>
-                <td>VPC</td>
-                <td>Create Secure Network</td>
-            </tr>
+    <ul class="doc-list">
 
-            <tr>
-                <td>RDS</td>
-                <td>Managed SQL Database</td>
-            </tr>
+        <li>Improve application availability.</li>
 
-            <tr>
-                <td>Lambda</td>
-                <td>Serverless Computing</td>
-            </tr>
+        <li>Handle large numbers of users.</li>
 
-            <tr>
-                <td>CloudFront</td>
-                <td>Content Delivery Network</td>
-            </tr>
+        <li>Increase fault tolerance.</li>
 
-            <tr>
-                <td>CloudWatch</td>
-                <td>Monitoring & Alerts</td>
-            </tr>
+        <li>Support automatic scaling.</li>
 
-        </table>
+    </ul>
 
-    </div>
+    <p>
+
+        <strong>Real-World Example:</strong> Sharing website traffic across multiple EC2 instances during a sale or festival.
+
+    </p>
 
 </section>
-<!-- ================= AWS CLI COMMANDS ================= -->
+
+<div class="note-box">
+
+    <h4>Quick Revision</h4>
+
+    <table class="service-table">
+
+        <tr>
+
+            <th>Service</th>
+
+            <th>Main Purpose</th>
+
+        </tr>
+
+        <tr>
+
+            <td>EC2</td>
+
+            <td>Virtual Servers</td>
+
+        </tr>
+
+        <tr>
+
+            <td>S3</td>
+
+            <td>Object Storage</td>
+
+        </tr>
+
+        <tr>
+
+            <td>IAM</td>
+
+            <td>Identity & Access Management</td>
+
+        </tr>
+
+        <tr>
+
+            <td>VPC</td>
+
+            <td>Private Network</td>
+
+        </tr>
+
+        <tr>
+
+            <td>RDS</td>
+
+            <td>Managed Database</td>
+
+        </tr>
+
+        <tr>
+
+            <td>Lambda</td>
+
+            <td>Serverless Computing</td>
+
+        </tr>
+
+        <tr>
+
+            <td>CloudWatch</td>
+
+            <td>Monitoring</td>
+
+        </tr>
+
+        <tr>
+
+            <td>ELB</td>
+
+            <td>Traffic Distribution</td>
+
+        </tr>
+
+    </table>
+
+</div>
+<!-- ================= AMAZON EC2 ================= -->
+
+<section class="doc-section" id="amazon-ec2">
+
+    <h2>
+
+        <i class="fa-solid fa-server"></i>
+
+        Amazon EC2 (Elastic Compute Cloud)
+
+    </h2>
+
+    <img src="../assets/images/ec2-architecture.png"
+         alt="Amazon EC2 Architecture">
+
+    <p>
+
+        <strong>Amazon Elastic Compute Cloud (EC2)</strong> is a web service that allows you to launch and manage virtual servers in the AWS cloud. These virtual servers are called <strong>EC2 Instances</strong>. You can use them to host websites, deploy applications, run databases, and perform development or testing tasks without purchasing physical hardware.
+
+    </p>
+
+    <p>
+
+        EC2 provides complete control over the operating system, storage, networking, and security settings of your virtual machine. You can start, stop, restart, or terminate an instance whenever required and pay only for the time it is running.
+
+    </p>
+
+    <h3>Key Features of Amazon EC2</h3>
+
+    <ul class="doc-list">
+
+        <li>Launch Linux or Windows virtual machines in minutes.</li>
+
+        <li>Choose different instance types based on CPU, memory and storage requirements.</li>
+
+        <li>Secure instances using Security Groups and Key Pairs.</li>
+
+        <li>Easily scale resources according to application demand.</li>
+
+        <li>Integrates with other AWS services such as S3, IAM, CloudWatch and Load Balancer.</li>
+
+    </ul>
+
+    <h3>Common Uses</h3>
+
+    <ul class="doc-list">
+
+        <li>Hosting websites and web applications.</li>
+
+        <li>Running backend APIs.</li>
+
+        <li>Software development and testing.</li>
+
+        <li>Application deployment.</li>
+
+        <li>Game servers and business applications.</li>
+
+    </ul>
+
+    <h3>How EC2 Works</h3>
+
+    <ol class="doc-list">
+
+        <li>Create an AWS account.</li>
+
+        <li>Choose an Amazon Machine Image (AMI).</li>
+
+        <li>Select an Instance Type.</li>
+
+        <li>Configure storage and networking.</li>
+
+        <li>Create or select a Key Pair.</li>
+
+        <li>Configure Security Groups.</li>
+
+        <li>Launch the EC2 Instance.</li>
+
+        <li>Connect using SSH (Linux) or RDP (Windows).</li>
+
+    </ol>
+
+    <h3>Real-World Example</h3>
+
+    <p>
+
+        A company wants to host its online shopping website. Instead of purchasing physical servers, it launches an Ubuntu EC2 instance, installs Nginx and deploys the website. As traffic increases during a sale, the company can launch additional EC2 instances and use a Load Balancer to distribute traffic.
+
+    </p>
+
+</section>
+
+<!-- ================= AMAZON S3 ================= -->
+
+<section class="doc-section" id="amazon-s3">
+
+    <h2>
+
+        <i class="fa-solid fa-database"></i>
+
+        Amazon S3 (Simple Storage Service)
+
+    </h2>
+
+    <img src="../assets/images/amazon-s3-architecture.png"
+         alt="Amazon S3 Architecture">
+
+    <p>
+
+        <strong>Amazon Simple Storage Service (Amazon S3)</strong> is an object storage service provided by AWS. It is designed to store and retrieve any amount of data from anywhere over the internet. S3 is highly durable, scalable and secure, making it one of the most widely used AWS services.
+
+    </p>
+
+    <p>
+
+        Data in Amazon S3 is stored as <strong>objects</strong> inside <strong>buckets</strong>. A bucket acts like a container that holds files such as images, videos, documents, backups and application data.
+
+    </p>
+
+    <h3>Key Features</h3>
+
+    <ul class="doc-list">
+
+        <li>Store unlimited files and objects.</li>
+
+        <li>Highly durable and available storage.</li>
+
+        <li>Secure access using IAM policies and bucket permissions.</li>
+
+        <li>Supports versioning and lifecycle management.</li>
+
+        <li>Can host static websites.</li>
+
+    </ul>
+
+    <h3>Important Terms</h3>
+
+    <table class="service-table">
+
+        <tr>
+
+            <th>Term</th>
+
+            <th>Description</th>
+
+        </tr>
+
+        <tr>
+
+            <td>Bucket</td>
+
+            <td>A container used to store objects.</td>
+
+        </tr>
+
+        <tr>
+
+            <td>Object</td>
+
+            <td>A file stored inside a bucket.</td>
+
+        </tr>
+
+        <tr>
+
+            <td>Key</td>
+
+            <td>The unique name used to identify an object.</td>
+
+        </tr>
+
+        <tr>
+
+            <td>Versioning</td>
+
+            <td>Keeps multiple versions of the same object.</td>
+
+        </tr>
+
+    </table>
+
+    <h3>Common Use Cases</h3>
+
+    <ul class="doc-list">
+
+        <li>Application backups.</li>
+
+        <li>Image and video storage.</li>
+
+        <li>Static website hosting.</li>
+
+        <li>Log file storage.</li>
+
+        <li>Data archiving.</li>
+
+    </ul>
+
+    <h3>Real-World Example</h3>
+
+    <p>
+
+        An e-commerce company stores product images, invoices and customer documents in Amazon S3. Whenever users visit the website, these files are retrieved directly from the S3 bucket, providing secure and reliable storage.
+
+    </p>
+
+</section>
+
+<div class="note-box">
+
+    <h4>Remember</h4>
+
+    <p>
+
+        <strong>Bucket = Container</strong><br>
+
+        <strong>Object = File stored inside the bucket</strong>
+
+    </p>
+
+</div>
+
+<!-- ================= IAM ================= -->
+
+<section class="doc-section" id="iam">
+
+    <h2>
+
+        <i class="fa-solid fa-user-shield"></i>
+
+        IAM (Identity and Access Management)
+
+    </h2>
+
+    <p>
+
+        <strong>Identity and Access Management (IAM)</strong> is an AWS service that helps you securely control who can access your AWS resources and what actions they are allowed to perform. Instead of sharing one AWS account with everyone, IAM allows you to create individual users, groups and roles with specific permissions.
+
+    </p>
+
+    <p>
+
+        IAM follows the <strong>principle of least privilege</strong>, which means users should receive only the permissions they need to perform their tasks. This improves security and reduces the risk of unauthorized access.
+
+    </p>
+
+    <h3>Key Components of IAM</h3>
+
+    <table class="service-table">
+
+        <tr>
+
+            <th>Component</th>
+
+            <th>Description</th>
+
+        </tr>
+
+        <tr>
+
+            <td>User</td>
+
+            <td>An individual person or application that needs access to AWS resources.</td>
+
+        </tr>
+
+        <tr>
+
+            <td>Group</td>
+
+            <td>A collection of IAM users with the same permissions.</td>
+
+        </tr>
+
+        <tr>
+
+            <td>Role</td>
+
+            <td>A temporary identity that provides permissions to AWS services, applications or users.</td>
+
+        </tr>
+
+        <tr>
+
+            <td>Policy</td>
+
+            <td>A JSON document that defines permissions for users, groups or roles.</td>
+
+        </tr>
+
+    </table>
+
+    <h3>Features of IAM</h3>
+
+    <ul class="doc-list">
+
+        <li>Create multiple users for different team members.</li>
+
+        <li>Assign permissions using IAM Policies.</li>
+
+        <li>Organize users into Groups.</li>
+
+        <li>Use IAM Roles for temporary access.</li>
+
+        <li>Enable Multi-Factor Authentication (MFA) for better security.</li>
+
+    </ul>
+
+    <h3>Real-World Example</h3>
+
+    <p>
+
+        In a software company, developers may need access to EC2 instances, while database administrators need access to Amazon RDS. Using IAM, each team receives only the permissions required for their work, keeping the AWS environment secure.
+
+    </p>
+
+</section>
+
+<div class="note-box">
+
+    <h4>Remember</h4>
+
+    <p>
+
+        <strong>IAM manages authentication and authorization in AWS.</strong>
+
+    </p>
+
+</div>
+
+<!-- ================= AMAZON VPC ================= -->
+
+<section class="doc-section" id="amazon-vpc">
+
+    <h2>
+
+        <i class="fa-solid fa-network-wired"></i>
+
+        Amazon VPC (Virtual Private Cloud)
+
+    </h2>
+
+    <img src="../assets/images/aws-vpc-architecture.png"
+         alt="Amazon VPC Architecture">
+
+    <p>
+
+        <strong>Amazon Virtual Private Cloud (Amazon VPC)</strong> is a networking service that allows you to create a secure and isolated virtual network within AWS. It gives you complete control over your network configuration, including IP address ranges, subnets, routing, and security settings.
+
+    </p>
+
+    <p>
+
+        With Amazon VPC, you can launch AWS resources such as EC2 instances inside your own private network. You decide which resources are publicly accessible and which remain private, making your applications more secure and easier to manage.
+
+    </p>
+
+    <h3>Key Components of Amazon VPC</h3>
+
+    <table class="service-table">
+
+        <tr>
+            <th>Component</th>
+            <th>Description</th>
+        </tr>
+
+        <tr>
+            <td>VPC</td>
+            <td>A private virtual network inside AWS.</td>
+        </tr>
+
+        <tr>
+            <td>Public Subnet</td>
+            <td>Contains resources that can communicate with the internet.</td>
+        </tr>
+
+        <tr>
+            <td>Private Subnet</td>
+            <td>Contains resources that are not directly accessible from the internet.</td>
+        </tr>
+
+        <tr>
+            <td>Internet Gateway</td>
+            <td>Allows communication between the VPC and the internet.</td>
+        </tr>
+
+        <tr>
+            <td>Route Table</td>
+            <td>Defines how network traffic is routed.</td>
+        </tr>
+
+        <tr>
+            <td>Security Group</td>
+            <td>Acts as a virtual firewall for EC2 instances.</td>
+        </tr>
+
+    </table>
+
+    <h3>Features of Amazon VPC</h3>
+
+    <ul class="doc-list">
+
+        <li>Create isolated and secure cloud networks.</li>
+
+        <li>Design public and private subnets.</li>
+
+        <li>Control inbound and outbound traffic.</li>
+
+        <li>Secure resources using Security Groups and Network ACLs.</li>
+
+        <li>Connect to on-premises networks using VPN or Direct Connect.</li>
+
+    </ul>
+
+    <h3>Real-World Example</h3>
+
+    <p>
+
+        A banking application places its web server inside a <strong>Public Subnet</strong> so customers can access it over the internet. The database server is deployed in a <strong>Private Subnet</strong>, where it cannot be accessed directly from the internet. This design improves security while ensuring the application remains available to users.
+
+    </p>
+
+</section>
+
+<div class="note-box">
+
+    <h4>Remember</h4>
+
+    <p>
+
+        <strong>VPC = Your own private network inside AWS.</strong>
+
+    </p>
+
+</div>
+
+<!-- ================= SECURITY GROUPS ================= -->
+
+<section class="doc-section" id="security-groups">
+
+    <h2>
+
+        <i class="fa-solid fa-shield-halved"></i>
+
+        AWS Security Groups
+
+    </h2>
+
+    <img src="../assets/images/security-group-diagram.png"
+         alt="AWS Security Group">
+
+    <p>
+
+        <strong>AWS Security Groups</strong> act as virtual firewalls that control traffic to and from AWS resources such as EC2 instances. They help protect your cloud resources by allowing only authorized network traffic while blocking unauthorized access.
+
+    </p>
+
+    <p>
+
+        Every Security Group contains a set of rules that define which traffic is allowed. These rules are based on the protocol, port number and source or destination IP address.
+
+    </p>
+
+    <h3>Security Group Rules</h3>
+
+    <table class="service-table">
+
+        <tr>
+
+            <th>Rule</th>
+
+            <th>Description</th>
+
+        </tr>
+
+        <tr>
+
+            <td>Inbound Rules</td>
+
+            <td>Control incoming traffic to the EC2 instance.</td>
+
+        </tr>
+
+        <tr>
+
+            <td>Outbound Rules</td>
+
+            <td>Control outgoing traffic from the EC2 instance.</td>
+
+        </tr>
+
+    </table>
+
+    <h3>Common Ports</h3>
+
+    <table class="service-table">
+
+        <tr>
+
+            <th>Port</th>
+
+            <th>Protocol</th>
+
+            <th>Purpose</th>
+
+        </tr>
+
+        <tr>
+
+            <td>22</td>
+
+            <td>SSH</td>
+
+            <td>Remote login to Linux instances.</td>
+
+        </tr>
+
+        <tr>
+
+            <td>80</td>
+
+            <td>HTTP</td>
+
+            <td>Access websites over HTTP.</td>
+
+        </tr>
+
+        <tr>
+
+            <td>443</td>
+
+            <td>HTTPS</td>
+
+            <td>Secure website access.</td>
+
+        </tr>
+
+        <tr>
+
+            <td>3389</td>
+
+            <td>RDP</td>
+
+            <td>Remote Desktop for Windows instances.</td>
+
+        </tr>
+
+    </table>
+
+    <h3>Features</h3>
+
+    <ul class="doc-list">
+
+        <li>Acts as a virtual firewall.</li>
+
+        <li>Supports inbound and outbound traffic rules.</li>
+
+        <li>Can be attached to one or more EC2 instances.</li>
+
+        <li>Improves network security.</li>
+
+        <li>Allows only authorized users and services.</li>
+
+    </ul>
+
+    <h3>Real-World Example</h3>
+
+    <p>
+
+        Suppose you host a web application on an EC2 instance. You can allow HTTP (Port 80) and HTTPS (Port 443) for website visitors, while allowing SSH (Port 22) only from your office or personal IP address. This prevents unauthorized users from accessing the server.
+
+    </p>
+
+</section>
+
+<div class="note-box">
+
+    <h4>Remember</h4>
+
+    <p>
+
+        <strong>Security Group = Virtual Firewall for AWS Resources.</strong>
+
+    </p>
+
+</div>
+
+<div class="note-box">
+
+    <h4>Interview Tip</h4>
+
+    <p>
+
+        <strong>Question:</strong> What is a Security Group in AWS?
+
+    </p>
+
+    <p>
+
+        <strong>Answer:</strong> A Security Group is a virtual firewall that controls inbound and outbound network traffic for AWS resources such as EC2 instances using rule-based access control.
+
+    </p>
+
+</div>
+<!-- ================= ELASTIC LOAD BALANCER ================= -->
+
+<section class="doc-section" id="elastic-load-balancer">
+
+    <h2>
+
+        <i class="fa-solid fa-code-branch"></i>
+
+        Elastic Load Balancer (ELB)
+
+    </h2>
+
+    <img src="../assets/images/elastic-load-balancer.png"
+         alt="Elastic Load Balancer">
+
+    <p>
+
+        <strong>Elastic Load Balancer (ELB)</strong> is an AWS service that automatically distributes incoming application traffic across multiple EC2 instances. Instead of sending all requests to a single server, ELB balances the traffic to improve performance, reliability and availability.
+
+    </p>
+
+    <p>
+
+        If one EC2 instance becomes unavailable, ELB automatically redirects traffic to healthy instances without interrupting users.
+
+    </p>
+
+    <h3>Types of Load Balancer</h3>
+
+    <table class="service-table">
+
+        <tr>
+            <th>Type</th>
+            <th>Purpose</th>
+        </tr>
+
+        <tr>
+            <td>Application Load Balancer (ALB)</td>
+            <td>Handles HTTP and HTTPS traffic.</td>
+        </tr>
+
+        <tr>
+            <td>Network Load Balancer (NLB)</td>
+            <td>Handles high-performance TCP/UDP traffic.</td>
+        </tr>
+
+        <tr>
+            <td>Gateway Load Balancer (GWLB)</td>
+            <td>Deploys and scales network virtual appliances.</td>
+        </tr>
+
+    </table>
+
+    <h3>Features</h3>
+
+    <ul class="doc-list">
+
+        <li>Distributes traffic across multiple EC2 instances.</li>
+
+        <li>Improves application availability.</li>
+
+        <li>Performs health checks automatically.</li>
+
+        <li>Works with Auto Scaling.</li>
+
+        <li>Supports SSL/TLS termination.</li>
+
+    </ul>
+
+    <h3>Real-World Example</h3>
+
+    <p>
+
+        During an online shopping festival, thousands of users visit an e-commerce website at the same time. Instead of sending all requests to one server, ELB distributes the traffic across multiple EC2 instances, ensuring that the website remains fast and available.
+
+    </p>
+
+</section>
+
+<div class="note-box">
+
+    <h4>Remember</h4>
+
+    <p>
+
+        <strong>ELB = One Entry Point → Multiple EC2 Instances</strong>
+
+    </p>
+
+</div>
+
+<div class="note-box">
+
+    <h4>Interview Tip</h4>
+
+    <p>
+
+        <strong>Question:</strong> What is Elastic Load Balancer?
+
+    </p>
+
+    <p>
+
+        <strong>Answer:</strong> Elastic Load Balancer is an AWS service that automatically distributes incoming traffic across multiple EC2 instances to improve availability, scalability and fault tolerance.
+
+    </p>
+
+</div>
+<!-- ================= AUTO SCALING ================= -->
+
+<section class="doc-section" id="auto-scaling">
+
+    <h2>
+
+        <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+
+        Auto Scaling
+
+    </h2>
+
+    <img src="../assets/images/auto-scaling.png"
+         alt="AWS Auto Scaling">
+
+    <p>
+
+        <strong>AWS Auto Scaling</strong> automatically increases or decreases the number of EC2 instances based on application traffic. It helps maintain application performance while reducing unnecessary infrastructure costs.
+
+    </p>
+
+    <p>
+
+        During periods of high traffic, Auto Scaling launches additional EC2 instances to handle the increased load. When traffic decreases, it automatically terminates the extra instances, ensuring that you pay only for the resources you actually use.
+
+    </p>
+
+    <h3>How Auto Scaling Works</h3>
+
+    <ul class="doc-list">
+
+        <li>Monitors application traffic and performance.</li>
+
+        <li>Launches new EC2 instances when demand increases.</li>
+
+        <li>Removes extra instances when demand decreases.</li>
+
+        <li>Works together with Elastic Load Balancer (ELB).</li>
+
+        <li>Improves availability and fault tolerance.</li>
+
+    </ul>
+
+    <h3>Benefits</h3>
+
+    <table class="service-table">
+
+        <tr>
+            <th>Benefit</th>
+            <th>Description</th>
+        </tr>
+
+        <tr>
+            <td>High Availability</td>
+            <td>Keeps applications running during traffic spikes.</td>
+        </tr>
+
+        <tr>
+            <td>Cost Optimization</td>
+            <td>Removes unused EC2 instances to save money.</td>
+        </tr>
+
+        <tr>
+            <td>Automatic Scaling</td>
+            <td>No manual intervention is required.</td>
+        </tr>
+
+        <tr>
+            <td>Better Performance</td>
+            <td>Maintains fast response times for users.</td>
+        </tr>
+
+    </table>
+
+    <h3>Real-World Example</h3>
+
+    <p>
+
+        During a flash sale on an online shopping website, thousands of users access the application simultaneously. Auto Scaling automatically launches additional EC2 instances to handle the increased traffic. Once the sale ends and traffic returns to normal, the extra instances are terminated automatically.
+
+    </p>
+
+</section>
+
+<div class="note-box">
+
+    <h4>Remember</h4>
+
+    <p>
+
+        <strong>High Traffic → More EC2 Instances</strong><br>
+
+        <strong>Low Traffic → Fewer EC2 Instances</strong>
+
+    </p>
+
+</div>
+
+<div class="note-box">
+
+    <h4>Interview Tip</h4>
+
+    <p>
+
+        <strong>Question:</strong> What is Auto Scaling in AWS?
+
+    </p>
+
+    <p>
+
+        <strong>Answer:</strong> Auto Scaling is an AWS service that automatically adds or removes EC2 instances based on application demand to maintain performance and optimize costs.
+
+    </p>
+
+</div>
+<!-- ================= AMAZON CLOUDWATCH ================= -->
+
+<section class="doc-section" id="amazon-cloudwatch">
+
+    <h2>
+
+        <i class="fa-solid fa-chart-line"></i>
+
+        Amazon CloudWatch
+
+    </h2>
+
+    <img src="../assets/images/cloudwatch-workflow.png"
+         alt="Amazon CloudWatch Workflow">
+
+    <p>
+
+        <strong>Amazon CloudWatch</strong> is a monitoring and observability service provided by AWS. It helps monitor the performance, health and utilization of AWS resources such as EC2 instances, RDS databases, Load Balancers and Lambda functions.
+
+    </p>
+
+    <p>
+
+        CloudWatch continuously collects metrics, logs and events. Based on predefined alarms, it can notify administrators or trigger automated actions whenever a resource exceeds a specified threshold.
+
+    </p>
+
+    <h3>Features</h3>
+
+    <ul class="doc-list">
+
+        <li>Monitor EC2 CPU, Memory and Network usage.</li>
+
+        <li>Collect logs from AWS resources.</li>
+
+        <li>Create alarms based on metrics.</li>
+
+        <li>Send notifications using Amazon SNS.</li>
+
+        <li>Works with Auto Scaling.</li>
+
+    </ul>
+
+    <h3>Real-World Example</h3>
+
+    <p>
+
+        If the CPU utilization of an EC2 instance exceeds 80%, CloudWatch can automatically trigger an alarm and launch additional EC2 instances through Auto Scaling.
+
+    </p>
+
+</section>
+
+<div class="note-box">
+
+    <h4>Remember</h4>
+
+    <p>
+
+        <strong>CloudWatch = Monitor → Alert → Action</strong>
+
+    </p>
+
+</div>
+
+<div class="note-box">
+
+    <h4>Interview Tip</h4>
+
+    <p>
+
+        <strong>Question:</strong> What is Amazon CloudWatch?
+
+    </p>
+
+    <p>
+
+        <strong>Answer:</strong> Amazon CloudWatch is an AWS monitoring service that collects metrics, logs and events, creates alarms and helps automate responses based on resource performance.
+
+    </p>
+
+</div>
+<!-- ================= AWS CLI ================= -->
 
 <section class="doc-section" id="aws-cli">
 
-    <h2>⌨️ Common AWS CLI Commands</h2>
+    <h2>
+
+        <i class="fa-solid fa-terminal"></i>
+
+        AWS Command Line Interface (AWS CLI)
+
+    </h2>
 
     <p>
-        AWS CLI (Command Line Interface) allows users to interact with AWS services directly from the terminal. Instead of using the AWS Management Console, you can manage cloud resources using simple commands.
+
+        <strong>AWS CLI (Command Line Interface)</strong> is a command-line tool that allows you to interact with AWS services directly from your terminal or command prompt. Instead of using the AWS Management Console, you can create, manage and automate AWS resources using simple commands.
+
+    </p>
+
+    <p>
+
+        AWS CLI is widely used by Cloud and DevOps engineers because it enables automation, scripting and faster resource management.
+
+    </p>
+
+    <h3>Benefits of AWS CLI</h3>
+
+    <ul class="doc-list">
+
+        <li>Manage AWS resources from the terminal.</li>
+
+        <li>Automate repetitive tasks using shell scripts.</li>
+
+        <li>Works with all major AWS services.</li>
+
+        <li>Useful for CI/CD pipelines.</li>
+
+    </ul>
+
+    <h3>Common AWS CLI Commands</h3>
+
+    <div class="command-box">
+
+aws configure
+
+    </div>
+
+    <p>Configure your AWS Access Key, Secret Key and Region.</p>
+
+    <div class="command-box">
+
+aws ec2 describe-instances
+
+    </div>
+
+    <p>List all EC2 instances.</p>
+
+    <div class="command-box">
+
+aws s3 ls
+
+    </div>
+
+    <p>List all S3 buckets.</p>
+
+    <div class="command-box">
+
+aws s3 cp file.txt s3://bucket-name/
+
+    </div>
+
+    <p>Upload a file to an S3 bucket.</p>
+
+</section>
+
+<div class="note-box">
+
+    <h4>Remember</h4>
+
+    <p>
+
+        AWS CLI = Manage AWS Services from Terminal.
+
+    </p>
+
+</div>
+<!-- ================= AWS PRICING ================= -->
+
+<section class="doc-section" id="aws-pricing">
+
+    <h2>
+
+        <i class="fa-solid fa-indian-rupee-sign"></i>
+
+        AWS Pricing Model
+
+    </h2>
+
+    <p>
+
+        AWS follows a <strong>Pay-as-you-Go</strong> pricing model. You pay only for the resources you use. There are no long-term commitments for most services, making AWS cost-effective for both small and large organizations.
+
     </p>
 
     <table class="service-table">
 
         <tr>
-            <th>Command</th>
-            <th>Purpose</th>
+
+            <th>Pricing Model</th>
+
+            <th>Description</th>
+
         </tr>
 
         <tr>
-            <td><code>aws --version</code></td>
-            <td>Check installed AWS CLI version.</td>
+
+            <td>Pay-as-you-Go</td>
+
+            <td>Pay only for the resources you consume.</td>
+
         </tr>
 
         <tr>
-            <td><code>aws configure</code></td>
-            <td>Configure AWS Access Key and Secret Key.</td>
+
+            <td>Free Tier</td>
+
+            <td>Limited free usage for eligible AWS services.</td>
+
         </tr>
 
         <tr>
-            <td><code>aws s3 ls</code></td>
-            <td>List all S3 buckets.</td>
+
+            <td>Reserved Instances</td>
+
+            <td>Lower pricing for long-term usage commitments.</td>
+
         </tr>
 
         <tr>
-            <td><code>aws ec2 describe-instances</code></td>
-            <td>View all EC2 instances.</td>
-        </tr>
 
-        <tr>
-            <td><code>aws iam list-users</code></td>
-            <td>Display IAM users.</td>
-        </tr>
+            <td>Spot Instances</td>
 
-        <tr>
-            <td><code>aws s3 cp file.txt s3://bucket-name</code></td>
-            <td>Upload a file to an S3 bucket.</td>
-        </tr>
+            <td>Unused EC2 capacity at discounted prices.</td>
 
-        <tr>
-            <td><code>aws ec2 start-instances</code></td>
-            <td>Start an EC2 instance.</td>
-        </tr>
-
-        <tr>
-            <td><code>aws ec2 stop-instances</code></td>
-            <td>Stop an EC2 instance.</td>
         </tr>
 
     </table>
 
 </section>
+<!-- ================= AWS BEST PRACTICES ================= -->
 
-<!-- ================= REFERENCES ================= -->
+<section class="doc-section" id="best-practices">
 
-<section class="doc-section">
+    <h2>
 
-<h2>📚 References</h2>
+        <i class="fa-solid fa-circle-check"></i>
 
-<p>
-To explore AWS in more detail, visit the official learning resources below.
-</p>
+        AWS Best Practices
 
-<ul class="doc-list">
+    </h2>
 
-<li>
-<a href="https://docs.aws.amazon.com/" target="_blank">
-Official AWS Documentation
-</a>
-</li>
+    <ul class="doc-list">
 
-<li>
-<a href="https://skillbuilder.aws/" target="_blank">
-AWS Skill Builder
-</a>
-</li>
+        <li>Always enable Multi-Factor Authentication (MFA).</li>
 
-<li>
-<a href="https://aws.amazon.com/free/" target="_blank">
-AWS Free Tier
-</a>
-</li>
+        <li>Follow the Principle of Least Privilege using IAM.</li>
 
-<li>
-<a href="https://docs.aws.amazon.com/cli/" target="_blank">
-AWS CLI Documentation
-</a>
-</li></ul>
+        <li>Use Security Groups to restrict unnecessary access.</li>
+
+        <li>Take regular backups using Amazon S3.</li>
+
+        <li>Monitor resources using Amazon CloudWatch.</li>
+
+        <li>Use Auto Scaling and Load Balancer for high availability.</li>
+
+        <li>Keep AWS Access Keys secure.</li>
+
+        <li>Delete unused resources to reduce costs.</li>
+
+    </ul>
 
 </section>
+<!-- ================= REFERENCES ================= -->
+
+<section class="doc-section" id="references">
+
+    <h2>
+        <i class="fa-solid fa-book"></i>
+        References
+    </h2>
+
+    <ul class="doc-list">
+
+        <li>
+            <a href="https://docs.aws.amazon.com/"
+               target="_blank">
+               AWS Official Documentation
+            </a>
+        </li>
+
+        <li>
+            <a href="https://explore.skillbuilder.aws/"
+               target="_blank">
+               AWS Skill Builder
+            </a>
+        </li>
+
+        <li>
+            <a href="https://docs.aws.amazon.com/ec2/"
+               target="_blank">
+               Amazon EC2 Documentation
+            </a>
+        </li>
+
+        <li>
+            <a href="https://docs.aws.amazon.com/s3/"
+               target="_blank">
+               Amazon S3 Documentation
+            </a>
+        </li>
+
+        <li>
+            <a href="https://docs.aws.amazon.com/vpc/"
+               target="_blank">
+               Amazon VPC Documentation
+            </a>
+        </li>
+
+        <li>
+            <a href="https://docs.aws.amazon.com/cloudwatch/"
+               target="_blank">
+               Amazon CloudWatch Documentation
+            </a>
+        </li>
+
+    </ul>
+
+</section>
+<footer class="doc-footer">
+
+    <p>
+
+        © 2026 DevOps Learning Hub | Created by Ishita Gupta
+
+    </p>
+
+</footer>
+</main>
+
+</div>
+
+<script src="../js/script.js"></script>
+
+</body>
+
+</html>

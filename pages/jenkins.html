@@ -2,446 +2,2078 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Jenkins | DevOps Learning Hub</title>
+    <title>Jenkins Documentation | DevOps Learning Hub</title>
 
     <link rel="stylesheet" href="../css/style.css">
-
     <link rel="stylesheet" href="../css/responsive.css">
-
     <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 </head>
 
 <body>
 
 <div class="dashboard">
 
-    <!-- Sidebar -->
+    <!-- ================= Sidebar ================= -->
+
     <aside class="sidebar">
 
-    <div class="logo">
+        <div class="logo">
+           <img src="../assets/icons/logo.png" alt="DevOps Logo">
 
-       <img src="../assets/icons/logo.png" alt="DevOps Logo">
-       <div class="logo-text">
-
-        <h2>DevOps</h2>
-
-        <span>Learning Hub</span>
-
-       </div>
-
-    </div>
-
+            <div class="logo-text">
+                <h2>DevOps Hub</h2>
+                <span>Learning Hub</span>
+            </div>    
+        </div>
 
         <ul class="menu">
 
-           <li>
-
-              <a href="../index.html">
-
-                  <i class="fa-solid fa-house"></i>
-
-                  <span>Dashboard</span>
-
-               </a>
-
-           </li>
-
             <li>
-
-               <a href="docker.html">
-
-                  <i class="fa-brands fa-docker"></i>
-
-                  <span>Docker</span>
-
-               </a>
-
-            </li>
-
-             <li>
-
-                 <a href="aws.html">
-
-                     <i class="fa-brands fa-aws"></i>
-
-                     <span>AWS</span>
-
-                  </a>
-
-            </li>
-
-              <li class="active">
-
-                      <a href="jenkins.html">
-
-                         <i class="fa-solid fa-gears"></i>
-
-                          <span>Jenkins</span>
-
-                        </a>
-
-                </li>            
-  
-               <li>
-
-                  <a href="terraform.html">
-
-                    <i class="fa-solid fa-cubes"></i>
-
-                    <span>Terraform</span>
-
-                  </a>
-
+                <a href="../index.html">
+                    <i class="fa-solid fa-house"></i>
+                    Dashboard
+                </a>
             </li>
 
             <li>
-
-                  <a href="kubernetes.html">
-
-                     <i class="fa-solid fa-dharmachakra"></i>
-
-                     <span>Kubernetes</span>
-
-                 </a>
-
-             </li>
+                <a href="docker.html">
+                    <i class="fa-brands fa-docker"></i>
+                    Docker
+                </a>
+            </li>
 
             <li>
+                <a href="aws.html">
+                    <i class="fa-brands fa-aws"></i>
+                    AWS
+                </a>
+            </li>
+            <li>
+                <a href="azure.html">
+                    <i class="fa-brands fa-microsoft"></i>
+                    Azure
+                </a>
+            </li>
 
-                 <a href="linux.html">
+            <li class="active">
+                <a href="jenkins.html">
+                    <i class="fa-solid fa-gears"></i>
+                    Jenkins
+                </a>
+            </li>
 
+            <li>
+                <a href="terraform.html">
+                    <i class="fa-solid fa-layer-group"></i>
+                    Terraform
+                </a>
+            </li>
+
+            <li>
+                <a href="kubernetes.html">
+                    <i class="fa-solid fa-dharmachakra"></i>
+                    Kubernetes
+                </a>
+            </li>
+
+            <li>
+                <a href="linux.html">
                     <i class="fa-brands fa-linux"></i>
-
-                    <span>Linux</span>
-
-                 </a>
-
+                    Linux
+                </a>
             </li>
 
             <li>
-
-                 <a href="git.html">
-
+                <a href="git.html">
                     <i class="fa-brands fa-git-alt"></i>
-
-                     <span>Git & GitHub</span>
-
-                 </a>
-
+                    Git
+                </a>
             </li>
+
+            <hr>
+
+            <li>
+                <a href="roadmap.html">
+                    <i class="fa-solid fa-road"></i>
+                    Roadmap
+                </a>
+            </li>
+
+            <li>
+                <a href="cheatsheets.html">
+                    <i class="fa-solid fa-file-lines"></i>
+                    Cheat Sheets
+                </a>
+            </li>
+
+            <li>
+                <a href="interview.html">
+                    <i class="fa-solid fa-circle-question"></i>
+                    Interview Q&A
+                </a>
+            </li>
+
+            <li>
+                <a href="about.html">
+                    <i class="fa-solid fa-user"></i>
+                    About
+                </a>
+            </li>
+
         </ul>
-
-        <div class="sidebar-footer">
-
-            <label class="switch">
-
-                <input type="checkbox">
-
-                <span class="slider"></span>
-
-            </label>
-
-            <span>Dark Mode</span>
-
-        </div>
 
     </aside>
 
-    <!-- Main Content -->
+    <!-- ================= Main Content ================= -->
+
     <main class="main-content">
 
-        <!-- ================= HEADER ================= -->
+        <header class="top-header">
 
-<header class="top-header">
+            <h1>
+                <i class="fa-solid fa-gears"></i>
+                Jenkins Documentation
+            </h1>
 
-    <div class="search-box">
+            <div class="search-box">
+                 <i class="fa-solid fa-magnifying-glass"></i>
+                 <input type="text" placeholder="Search documentation...">
 
-        <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
 
-        <input type="text" placeholder="Search Jenkins topics...">
-
-    </div>
-
-    <div class="header-actions">
-
-        <button>
-
-            <i class="fa-regular fa-sun"></i>
-
-        </button>
-
-        <button>
-
-            <i class="fa-regular fa-bell"></i>
-
-        </button>
-
-        <div class="profile">
-
-            <img src="https://ui-avatars.com/api/?name=Ishita+Gupta&background=1B2A23&color=fff">
-
-            <span>Ishita Gupta</span>
-
-            <i class="fa-solid fa-angle-down"></i>
-
-        </div>
-
-    </div>
-
-</header>
+        </header>
 
 <!-- ================= WHAT IS JENKINS ================= -->
 
 <section class="doc-section" id="what-is-jenkins">
 
-    <h2>⚙️ What is Jenkins?</h2>
+    <h2>
+
+        <i class="fa-solid fa-gears"></i>
+
+        What is Jenkins?
+
+    </h2>
 
     <img src="../assets/images/what-is-jenkins.png"
          alt="What is Jenkins">
 
     <p>
-        <strong>Jenkins</strong> is an open-source automation server that automates repetitive software development tasks. Instead of manually building, testing and deploying an application every time the code changes, Jenkins performs these tasks automatically through predefined pipelines.
+
+        <strong>Jenkins</strong> is an open-source automation server that helps developers automate different stages of software development. It is mainly used to build, test and deploy applications automatically, making the development process faster and more reliable.
+
     </p>
 
     <p>
-        In a software development team, developers frequently update the application by pushing new code to a Git repository. Jenkins continuously monitors these changes and automatically starts the next steps such as building the project, running automated tests and deploying the application if everything is successful.
+
+        Before Jenkins, developers often had to build and test applications manually after every code change. This process was time-consuming and could lead to mistakes. Jenkins solves this problem by automatically performing these tasks whenever new code is added to the project.
+
     </p>
 
     <p>
-        By automating the complete delivery process, Jenkins saves time, reduces human errors and helps development teams release software faster and more reliably.
-    </p>
-    <h3>🌍 Real-World Example</h3>
 
-    <p>
-       Imagine a company where 20 developers are working on the same application. Every day, they push new code to GitHub. Without Jenkins, someone would have to manually download the latest code, build the application, run tests and deploy it to the server after every update.
+        Jenkins is one of the most popular tools used for <strong>Continuous Integration (CI)</strong> and <strong>Continuous Delivery/Deployment (CD)</strong>. It can connect with many DevOps tools such as Git, GitHub, Docker, Kubernetes, Maven, Gradle, SonarQube and AWS using plugins.
+
     </p>
 
     <p>
-       With <strong>Jenkins</strong>, this entire process is automated. As soon as a developer pushes code to GitHub, Jenkins automatically starts the pipeline, builds the application, runs the tests and deploys the latest version if everything is successful. This saves time, reduces human errors and allows teams to deliver software much faster.
+
+        Since Jenkins is written in Java, it can run on Windows, Linux and macOS. It also supports thousands of plugins that allow teams to customize Jenkins according to their project requirements.
+
     </p>
 
-    <div class="note-box">
+    <h3>Why is Jenkins Important?</h3>
 
- <h4>💡 Without Jenkins vs With Jenkins</h4>
+    <ul class="doc-list">
 
- <table class="service-table">
+        <li>Automates repetitive development tasks.</li>
 
-  <tr>
-     <th>Without Jenkins</th>
-     <th>With Jenkins</th>
- </tr>
+        <li>Builds applications automatically after every code change.</li>
 
-  <tr>
-     <td>Build application manually</td>
-     <td>Automatic build</td>
-  </tr>
+        <li>Runs tests to detect errors early.</li>
 
-   <tr>
-     <td>Run tests manually</td>
-     <td>Automated testing</td>
-   </tr>
+        <li>Supports Continuous Integration (CI) and Continuous Delivery (CD).</li>
 
-   <tr>
-     <td>Deploy manually</td>
-     <td>Automatic deployment</td>
-   </tr>
+        <li>Integrates easily with popular DevOps tools.</li>
 
-   <tr>
-      <td>More chances of human errors</td>
-      <td>Consistent and reliable process</td>
-   </tr>
+        <li>Reduces manual work and saves development time.</li>
 
-   <tr>
-     <td>Slower software delivery</td>
-     <td>Faster CI/CD pipeline</td>
-    </tr>
+    </ul>
 
-</table>
+    <h3>Real-World Example</h3>
+
+    <p>
+
+        Imagine a team is developing an online shopping website. Every day, developers upload new code to GitHub. Instead of manually downloading the code, building the project and testing it, Jenkins automatically performs these tasks whenever new code is pushed. If everything works correctly, Jenkins can even deploy the updated application to the server automatically.
+
+    </p>
+
+</section>
+
+<div class="note-box">
+
+    <h4>Remember</h4>
+
+    <p>
+
+        <strong>Jenkins = Build + Test + Deploy Applications Automatically</strong>
+
+    </p>
 
 </div>
 
+<div class="note-box">
+
+    <h4>Interview Tip</h4>
+
+    <p>
+
+        <strong>Question:</strong> What is Jenkins?
+
+    </p>
+
+    <p>
+
+        <strong>Answer:</strong> Jenkins is an open-source automation server used to automate software development tasks such as building, testing and deploying applications. It is widely used for Continuous Integration (CI) and Continuous Delivery (CD) in DevOps.
+
+    </p>
+
+</div>
+<!-- ================= WHY JENKINS ================= -->
+
+<section class="doc-section" id="why-jenkins">
+
+    <h2>
+
+        <i class="fa-solid fa-circle-check"></i>
+
+        Why Jenkins?
+
+    </h2>
+
+
+    <p>
+
+        In software development, developers make code changes every day. Before automation tools like Jenkins, teams had to build the application, run tests and deploy it manually after every change. This process was slow, repetitive and increased the chances of human errors.
+
+    </p>
+
+    <p>
+
+        Jenkins solves this problem by automating these tasks. Whenever developers push new code to a Git repository, Jenkins can automatically download the latest code, build the project, run tests and deploy the application if everything is successful.
+
+    </p>
+
+    <p>
+
+        Automation helps development teams save time, reduce manual work and deliver software faster. It also ensures that every code change is tested before being released, improving the quality and reliability of the application.
+
+    </p>
+
+    <p>
+
+        Because of these advantages, Jenkins has become one of the most widely used automation tools in DevOps and is suitable for projects of all sizes.
+
+    </p>
+
+    <h3>Benefits of Jenkins</h3>
+
+    <ul class="doc-list">
+
+        <li>Automates repetitive development tasks.</li>
+
+        <li>Builds and tests applications automatically.</li>
+
+        <li>Detects errors early during development.</li>
+
+        <li>Supports Continuous Integration and Continuous Delivery.</li>
+
+        <li>Integrates with Git, Docker, Kubernetes, AWS and many other tools.</li>
+
+        <li>Improves software quality and delivery speed.</li>
+
+    </ul>
+
+    <h3>Real-World Example</h3>
+
+    <p>
+
+        Imagine a company has 15 developers working on the same project. Every developer pushes code to GitHub several times a day. Instead of manually checking and testing every update, Jenkins automatically builds the project, runs tests and reports whether the new code is working correctly. This allows the team to find problems quickly and release new features faster.
+
+    </p>
+
 </section>
 
-<!-- ================= WHY JENKINS WAS CREATED ================= -->
+<div class="note-box">
 
-<section class="doc-section">
+    <h4>Remember</h4>
 
-<h2>🤔 Why Jenkins Was Created?</h2>
+    <p>
 
-<img src="../assets/images/why-jenkins.png"
-alt="Why Jenkins Was Created">
+        Jenkins automates the software development process, making application delivery faster, more reliable and less error-prone.
 
-<p>
-Before Jenkins, software development teams had to build, test and deploy applications manually after every code update. This process was repetitive, time-consuming and often resulted in deployment errors.
-</p>
+    </p>
 
-<p>
-Jenkins was introduced to automate these repetitive tasks. Instead of waiting for someone to build or deploy the application manually, Jenkins performs these steps automatically whenever new code is pushed to a repository.
-</p>
+</div>
 
-<table class="service-table">
+<div class="note-box">
 
-<tr>
-<th>Without Jenkins</th>
-<th>With Jenkins</th>
-</tr>
+    <h4>Interview Tip</h4>
 
-<tr>
-<td>Manual Build</td>
-<td>Automatic Build</td>
-</tr>
+    <p>
 
-<tr>
-<td>Manual Testing</td>
-<td>Automated Testing</td>
-</tr>
+        <strong>Question:</strong> Why do companies use Jenkins?
 
-<tr>
-<td>Manual Deployment</td>
-<td>Automatic Deployment</td>
-</tr>
+    </p>
 
-<tr>
-<td>Slow Releases</td>
-<td>Faster Software Delivery</td>
-</tr>
+    <p>
 
-<tr>
-<td>More Human Errors</td>
-<td>Reliable & Consistent Process</td>
-</tr>
+        <strong>Answer:</strong> Companies use Jenkins to automate building, testing and deploying applications. It reduces manual work, detects errors early and helps deliver software faster with better quality.
 
-</table>
+    </p>
+
+</div>
+<!-- ================= JENKINS ARCHITECTURE ================= -->
+
+<section class="doc-section" id="jenkins-architecture">
+
+    <h2>
+
+        <i class="fa-solid fa-diagram-project"></i>
+
+        Jenkins Architecture
+
+    </h2>
+
+    <img src="../assets/images/jenkins-architecture.png"
+         alt="Jenkins Architecture">
+
+    <p>
+
+        Jenkins follows a simple workflow to automate software development tasks. It receives the latest source code from a version control system such as GitHub, builds the application, runs automated tests and, if everything is successful, deploys the application.
+
+    </p>
+
+    <p>
+
+        In small projects, Jenkins can perform all these tasks on a single machine. In large organizations, Jenkins uses a <strong>Controller-Agent architecture</strong>, where one server manages the jobs and multiple agents perform the work. This helps execute several builds at the same time and improves performance.
+
+    </p>
+
+    <h3>Main Components of Jenkins Architecture</h3>
+
+    <table class="service-table">
+
+        <tr>
+            <th>Component</th>
+            <th>Description</th>
+        </tr>
+
+        <tr>
+            <td>Developer</td>
+            <td>Writes code and pushes it to a Git repository.</td>
+        </tr>
+
+        <tr>
+            <td>Git Repository</td>
+            <td>Stores the project source code.</td>
+        </tr>
+
+        <tr>
+            <td>Jenkins Controller</td>
+            <td>Manages jobs, schedules builds and controls agents.</td>
+        </tr>
+
+        <tr>
+            <td>Jenkins Agent</td>
+            <td>Executes build, test and deployment tasks.</td>
+        </tr>
+
+        <tr>
+            <td>Build & Test</td>
+            <td>Compiles the application and runs automated tests.</td>
+        </tr>
+
+        <tr>
+            <td>Deployment</td>
+            <td>Deploys the application to the target server or cloud platform.</td>
+        </tr>
+
+    </table>
+
+    <h3>How Jenkins Architecture Works</h3>
+
+    <ol class="doc-list">
+
+        <li>A developer writes code and pushes it to GitHub.</li>
+
+        <li>Jenkins detects the new code automatically.</li>
+
+        <li>Jenkins starts a build job.</li>
+
+        <li>The application is compiled and tested.</li>
+
+        <li>If all tests pass, Jenkins deploys the application.</li>
+
+        <li>The team receives a success or failure notification.</li>
+
+    </ol>
+
+    <h3>Real-World Example</h3>
+
+    <p>
+
+        A company is developing a banking application. Every time a developer pushes new code to GitHub, Jenkins automatically starts a build, runs all test cases and deploys the updated application to a testing server. If any test fails, Jenkins stops the deployment and notifies the development team so the issue can be fixed quickly.
+
+    </p>
 
 </section>
 
+<div class="note-box">
+
+    <h4>Remember</h4>
+
+    <p>
+
+        <strong>Developer → GitHub → Jenkins → Build → Test → Deploy</strong>
+
+    </p>
+
+</div>
+
+<div class="note-box">
+
+    <h4>Interview Tip</h4>
+
+    <p>
+
+        <strong>Question:</strong> Explain Jenkins Architecture.
+
+    </p>
+
+    <p>
+
+        <strong>Answer:</strong> Jenkins Architecture consists of a Controller and one or more Agents. The Controller manages jobs, while the Agents perform build, test and deployment tasks. This architecture allows multiple jobs to run efficiently and supports Continuous Integration and Continuous Delivery.
+
+    </p>
+
+</div>
+<!-- ================= FEATURES OF JENKINS ================= -->
+
+<section class="doc-section" id="features-of-jenkins">
+
+    <h2>
+
+        <i class="fa-solid fa-star"></i>
+
+        Features of Jenkins
+
+    </h2>
+
+
+    <p>
+
+        Jenkins provides many features that make software development faster and more efficient. It automates repetitive tasks, supports Continuous Integration and Continuous Delivery, and works with many popular DevOps tools. Because of its flexibility and large plugin ecosystem, Jenkins is used by organizations of all sizes.
+
+    </p>
+
+    <p>
+
+        Whether you are working on a small personal project or a large enterprise application, Jenkins helps automate the build, test and deployment process, reducing manual effort and improving software quality.
+
+    </p>
+
+    <h3>Key Features of Jenkins</h3>
+
+    <table class="service-table">
+
+        <tr>
+            <th>Feature</th>
+            <th>Description</th>
+        </tr>
+
+        <tr>
+            <td>Open Source</td>
+            <td>Jenkins is free to use and supported by a large community.</td>
+        </tr>
+
+        <tr>
+            <td>Automation</td>
+            <td>Automates building, testing and deploying applications.</td>
+        </tr>
+
+        <tr>
+            <td>Plugin Support</td>
+            <td>Offers thousands of plugins to extend its functionality.</td>
+        </tr>
+
+        <tr>
+            <td>Cross-Platform</td>
+            <td>Runs on Windows, Linux and macOS.</td>
+        </tr>
+
+        <tr>
+            <td>Easy Integration</td>
+            <td>Works with Git, GitHub, Docker, Kubernetes, Maven, Gradle, AWS and many other tools.</td>
+        </tr>
+
+        <tr>
+            <td>Pipeline Support</td>
+            <td>Allows users to create automated CI/CD pipelines.</td>
+        </tr>
+
+        <tr>
+            <td>Distributed Builds</td>
+            <td>Supports Controller-Agent architecture to run multiple jobs simultaneously.</td>
+        </tr>
+
+        <tr>
+            <td>Notifications</td>
+            <td>Sends build status through email, Slack and other communication tools.</td>
+        </tr>
+
+    </table>
+
+    <h3>Benefits of These Features</h3>
+
+    <ul class="doc-list">
+
+        <li>Reduces manual work.</li>
+
+        <li>Speeds up software delivery.</li>
+
+        <li>Improves code quality through automated testing.</li>
+
+        <li>Supports team collaboration.</li>
+
+        <li>Works with modern DevOps tools.</li>
+
+        <li>Can be customized using plugins.</li>
+
+    </ul>
+
+    <h3>Real-World Example</h3>
+
+    <p>
+
+        A software company uses Jenkins with GitHub, Docker and AWS. Whenever a developer pushes new code, Jenkins automatically builds the application, runs tests, creates a Docker image and deploys the latest version to a cloud server. This entire process happens without manual intervention, saving time and reducing deployment errors.
+
+    </p>
+
+</section>
+
+<div class="note-box">
+
+    <h4>Remember</h4>
+
+    <p>
+
+        Jenkins is popular because it is <strong>Free, Open Source, Easy to Integrate, Highly Customizable and Supports CI/CD Pipelines.</strong>
+
+    </p>
+
+</div>
+
+<div class="note-box">
+
+    <h4>Interview Tip</h4>
+
+    <p>
+
+        <strong>Question:</strong> What are the main features of Jenkins?
+
+    </p>
+
+    <p>
+
+        <strong>Answer:</strong> Jenkins provides automation, plugin support, pipeline creation, cross-platform compatibility, distributed builds, notifications and easy integration with tools like Git, Docker, Kubernetes and AWS.
+
+    </p>
+
+</div>
+<!-- ================= INSTALLING JENKINS ================= -->
+
+<section class="doc-section" id="installing-jenkins">
+
+    <h2>
+
+        <i class="fa-solid fa-download"></i>
+
+        Installing Jenkins
+
+    </h2>
+
+    <img src="../assets/images/install-jenkins.png"
+         alt="Installing Jenkins">
+
+    <p>
+
+        Before using Jenkins, you need to install it on your system or a server. Jenkins is written in Java, so Java must be installed before installing Jenkins. After installation, Jenkins runs as a web application that you can access from your browser.
+
+    </p>
+
+    <p>
+
+        Jenkins can be installed on Windows, Linux and macOS. It can also run inside a Docker container or on cloud platforms such as AWS.
+
+    </p>
+
+    <h3>Prerequisites</h3>
+
+    <ul class="doc-list">
+
+        <li>Java (JDK 17 or later) should be installed.</li>
+
+        <li>A supported operating system such as Windows, Linux or macOS.</li>
+
+        <li>Administrator or root access to install software.</li>
+
+        <li>Internet connection to download Jenkins.</li>
+
+    </ul>
+
+    <h3>Steps to Install Jenkins</h3>
+
+    <ol class="doc-list">
+
+        <li>Install Java on your system.</li>
+
+        <li>Download Jenkins from the official Jenkins website.</li>
+
+        <li>Run the installer or install it using your package manager.</li>
+
+        <li>Start the Jenkins service.</li>
+
+        <li>Open your browser and visit <strong>http://localhost:8080</strong>.</li>
+
+        <li>Enter the initial administrator password.</li>
+
+        <li>Install the recommended plugins.</li>
+
+        <li>Create the first administrator account.</li>
+
+        <li>Jenkins is now ready to use.</li>
+
+    </ol>
+
+    <h3>Default Port</h3>
+
+    <table class="service-table">
+
+        <tr>
+            <th>Item</th>
+            <th>Value</th>
+        </tr>
+
+        <tr>
+            <td>Default URL</td>
+            <td>http://localhost:8080</td>
+        </tr>
+
+        <tr>
+            <td>Default Port</td>
+            <td>8080</td>
+        </tr>
+
+    </table>
+
+    <h3>Real-World Example</h3>
+
+    <p>
+
+        A DevOps engineer installs Jenkins on an Ubuntu server. After opening <strong>http://localhost:8080</strong>, the engineer completes the setup, installs the recommended plugins and connects Jenkins with GitHub. The team can now automate building and testing their applications.
+
+    </p>
+
+</section>
+
+<div class="note-box">
+
+    <h4>Remember</h4>
+
+    <p>
+
+        <strong>Java → Install Jenkins → Open localhost:8080 → Install Plugins → Create Admin User</strong>
+
+    </p>
+
+</div>
+
+<div class="note-box">
+
+    <h4>Interview Tip</h4>
+
+    <p>
+
+        <strong>Question:</strong> What are the prerequisites for installing Jenkins?
+
+    </p>
+
+    <p>
+
+        <strong>Answer:</strong> Before installing Jenkins, Java (JDK 17 or later) must be installed. After installing Jenkins, open <strong>http://localhost:8080</strong>, unlock Jenkins using the initial password, install the recommended plugins and create an administrator account.
+
+    </p>
+
+</div>
+<!-- ================= JENKINS DASHBOARD ================= -->
+
+<section class="doc-section" id="jenkins-dashboard">
+
+    <h2>
+
+        <i class="fa-solid fa-gauge-high"></i>
+
+        Jenkins Dashboard
+
+    </h2>
+
+    <img src="../assets/images/jenkins-dashboard.png"
+         alt="Jenkins Dashboard">
+
+    <p>
+
+        After installing Jenkins and completing the initial setup, the first screen you see is the <strong>Jenkins Dashboard</strong>. It is the main page where you can create projects, manage jobs, install plugins, configure settings and monitor build activities.
+
+    </p>
+
+    <p>
+
+        The dashboard provides quick access to all important features of Jenkins. From here, you can create new pipelines, check build history, manage users and configure the Jenkins server.
+
+    </p>
+
+    <p>
+
+        As you create more projects, the dashboard displays information such as build status, last build time and whether a build was successful or failed.
+
+    </p>
+
+    <h3>Main Parts of the Jenkins Dashboard</h3>
+
+    <table class="service-table">
+
+        <tr>
+            <th>Section</th>
+            <th>Description</th>
+        </tr>
+
+        <tr>
+            <td>New Item</td>
+            <td>Create a new Jenkins project or pipeline.</td>
+        </tr>
+
+        <tr>
+            <td>Build History</td>
+            <td>Shows previous successful and failed builds.</td>
+        </tr>
+
+        <tr>
+            <td>Manage Jenkins</td>
+            <td>Configure Jenkins settings, plugins and users.</td>
+        </tr>
+
+        <tr>
+            <td>Dashboard</td>
+            <td>Displays all available Jenkins projects.</td>
+        </tr>
+
+        <tr>
+            <td>Manage Users</td>
+            <td>Create and manage Jenkins user accounts.</td>
+        </tr>
+
+        <tr>
+            <td>Credentials</td>
+            <td>Store passwords, SSH keys and API tokens securely.</td>
+        </tr>
+
+    </table>
+
+    <h3>What Can You Do from the Dashboard?</h3>
+
+    <ul class="doc-list">
+
+        <li>Create Freestyle and Pipeline projects.</li>
+
+        <li>Monitor build progress.</li>
+
+        <li>View build logs and reports.</li>
+
+        <li>Install or update plugins.</li>
+
+        <li>Manage Jenkins configuration.</li>
+
+        <li>Configure credentials and security.</li>
+
+    </ul>
+
+    <h3>Real-World Example</h3>
+
+    <p>
+
+        A DevOps engineer logs in to Jenkins every morning and opens the dashboard. From there, they check whether the previous night's builds were successful, create new pipeline jobs for upcoming projects and review build logs if any deployment has failed.
+
+    </p>
+
+</section>
+
+<div class="note-box">
+
+    <h4>Remember</h4>
+
+    <p>
+
+        <strong>The Jenkins Dashboard is the central place to create, manage and monitor all Jenkins projects.</strong>
+
+    </p>
+
+</div>
+
+<div class="note-box">
+
+    <h4>Interview Tip</h4>
+
+    <p>
+
+        <strong>Question:</strong> What is the Jenkins Dashboard?
+
+    </p>
+
+    <p>
+
+        <strong>Answer:</strong> The Jenkins Dashboard is the main interface of Jenkins where users can create projects, monitor builds, manage plugins, configure settings and view build history.
+
+    </p>
+
+</div>
+<!-- ================= FREESTYLE PROJECT ================= -->
+
+<section class="doc-section" id="freestyle-project">
+
+    <h2>
+
+        <i class="fa-solid fa-folder-open"></i>
+
+        Freestyle Project
+
+    </h2>
+
+    <img src="../assets/images/freestyle-project.png"
+         alt="Jenkins Freestyle Project">
+
+    <p>
+
+        A <strong>Freestyle Project</strong> is the simplest and most commonly used project type in Jenkins. It allows you to automate tasks such as compiling code, running tests, executing scripts and deploying applications without writing a pipeline script.
+
+    </p>
+
+    <p>
+
+        Freestyle Projects are easy to create and are a good choice for beginners who are learning Jenkins. They provide a graphical interface where you can configure build steps, source code repositories and post-build actions.
+
+    </p>
+
+    <p>
+
+        Although many modern projects use Jenkins Pipelines, Freestyle Projects are still widely used for simple automation tasks and learning the basics of Jenkins.
+
+    </p>
+
+    <h3>Steps to Create a Freestyle Project</h3>
+
+    <ol class="doc-list">
+
+        <li>Open the Jenkins Dashboard.</li>
+
+        <li>Click <strong>New Item</strong>.</li>
+
+        <li>Enter a project name.</li>
+
+        <li>Select <strong>Freestyle Project</strong>.</li>
+
+        <li>Click <strong>OK</strong>.</li>
+
+        <li>Configure the source code repository if required.</li>
+
+        <li>Add build steps such as running shell commands or executing scripts.</li>
+
+        <li>Click <strong>Save</strong>.</li>
+
+        <li>Select <strong>Build Now</strong> to run the project.</li>
+
+    </ol>
+
+    <h3>Main Features</h3>
+
+    <ul class="doc-list">
+
+        <li>Simple and easy to configure.</li>
+
+        <li>No pipeline scripting is required.</li>
+
+        <li>Supports build triggers.</li>
+
+        <li>Can execute shell or batch commands.</li>
+
+        <li>Works with Git and many Jenkins plugins.</li>
+
+        <li>Displays build history and console output.</li>
+
+    </ul>
+
+    <h3>Real-World Example</h3>
+
+    <p>
+
+        A developer wants to compile a Java application whenever new code is pushed to GitHub. Instead of running the build manually, a Freestyle Project automatically downloads the latest code, executes the build command and displays whether the build was successful or failed.
+
+    </p>
+
+</section>
+
+<div class="note-box">
+
+    <h4>Remember</h4>
+
+    <p>
+
+        <strong>Freestyle Project is the easiest way to automate build tasks in Jenkins without writing a pipeline.</strong>
+
+    </p>
+
+</div>
+
+<div class="note-box">
+
+    <h4>Interview Tip</h4>
+
+    <p>
+
+        <strong>Question:</strong> What is a Freestyle Project in Jenkins?
+
+    </p>
+
+    <p>
+
+        <strong>Answer:</strong> A Freestyle Project is a basic Jenkins project used to automate tasks such as building, testing and running scripts through a graphical interface without writing pipeline code.
+
+    </p>
+
+</div>
 <!-- ================= JENKINS PIPELINE ================= -->
 
 <section class="doc-section" id="jenkins-pipeline">
 
-<h2>🚀 Jenkins Pipeline</h2>
+    <h2>
 
-<img src="../assets/images/jenkins-pipeline.png"
-alt="Jenkins Pipeline">
+        <i class="fa-solid fa-code-branch"></i>
 
-<p>
-A Jenkins Pipeline is a series of automated stages that transform source code into a deployed application. Every stage runs automatically, ensuring faster and more reliable software delivery.
-</p>
+        Jenkins Pipeline
 
-<table class="service-table">
+    </h2>
 
-<tr>
-<th>Stage</th>
-<th>Action</th>
-</tr>
+    <img src="../assets/images/jenkins-pipeline.png"
+         alt="Jenkins Pipeline">
 
-<tr>
-<td>Source</td>
-<td>Fetch latest code from Git.</td>
-</tr>
+    <p>
 
-<tr>
-<td>Build</td>
-<td>Compile the application.</td>
-</tr>
+        A <strong>Jenkins Pipeline</strong> is a series of automated steps that define how an application is built, tested and deployed. Instead of performing each task manually, Jenkins executes them one after another in the correct order.
 
-<tr>
-<td>Test</td>
-<td>Run automated tests.</td>
-</tr>
+    </p>
 
-<tr>
-<td>Package</td>
-<td>Create deployable artifacts.</td>
-</tr>
+    <p>
 
-<tr>
-<td>Deploy</td>
-<td>Deploy to the target server.</td>
-</tr>
+        A pipeline is written as code using a <strong>Jenkinsfile</strong>. This file contains all the instructions required to build, test and deploy the application. Because the pipeline is stored with the project source code, every team member follows the same automated process.
 
-<tr>
-<td>Monitor</td>
-<td>Track application health.</td>
-</tr>
+    </p>
 
-</table>
+    <p>
+
+        Pipelines make software delivery faster, more reliable and easier to manage. If any stage fails, Jenkins immediately stops the pipeline and reports the error, allowing developers to fix the problem before deployment.
+
+    </p>
+
+    <h3>Typical Pipeline Stages</h3>
+
+    <table class="service-table">
+
+        <tr>
+            <th>Stage</th>
+            <th>Purpose</th>
+        </tr>
+
+        <tr>
+            <td>Source</td>
+            <td>Download the latest code from GitHub or Git.</td>
+        </tr>
+
+        <tr>
+            <td>Build</td>
+            <td>Compile the application.</td>
+        </tr>
+
+        <tr>
+            <td>Test</td>
+            <td>Run automated tests to check for errors.</td>
+        </tr>
+
+        <tr>
+            <td>Deploy</td>
+            <td>Deploy the application to the target server or cloud.</td>
+        </tr>
+
+    </table>
+
+    <h3>Advantages of Jenkins Pipeline</h3>
+
+    <ul class="doc-list">
+
+        <li>Automates the complete software delivery process.</li>
+
+        <li>Reduces manual work.</li>
+
+        <li>Improves consistency across projects.</li>
+
+        <li>Detects errors early.</li>
+
+        <li>Easy to update because the pipeline is written as code.</li>
+
+        <li>Supports Continuous Integration and Continuous Delivery.</li>
+
+    </ul>
+
+    <h3>Real-World Example</h3>
+
+    <p>
+
+        A company develops a banking application. Whenever a developer pushes code to GitHub, Jenkins automatically downloads the latest code, builds the application, runs all test cases and deploys it to the testing server. If any test fails, deployment is stopped and the team is notified immediately.
+
+    </p>
+
+</section>
 
 <div class="note-box">
 
-<h4>💡 Pipeline Flow</h4>
+    <h4>Remember</h4>
 
-<p>
+    <p>
 
-Code → Build → Test → Package → Deploy → Monitor
+        <strong>Pipeline = Source Code → Build → Test → Deploy</strong>
 
-</p>
+    </p>
 
 </div>
-
-</section>
-
-<!-- ================= HOW JENKINS HELPS ================= -->
-
-<section class="doc-section">
-
-<h2>💼 How Jenkins Speeds Up Software Delivery</h2>
-
-<p>
-Jenkins automates repetitive development tasks, allowing teams to focus on writing code instead of manually building, testing and deploying applications.
-</p>
-
-<table class="service-table">
-
-<tr>
-<th>Development Challenge</th>
-<th>Jenkins Solution</th>
-</tr>
-
-<tr>
-<td>Repeated manual builds</td>
-<td>Automatic builds after every commit.</td>
-</tr>
-
-<tr>
-<td>Time-consuming testing</td>
-<td>Runs automated test suites.</td>
-</tr>
-
-<tr>
-<td>Slow deployments</td>
-<td>Deploys applications automatically.</td>
-</tr>
-
-<tr>
-<td>Frequent human errors</td>
-<td>Provides consistent CI/CD pipelines.</td>
-</tr>
-
-<tr>
-<td>Delayed software releases</td>
-<td>Enables faster and continuous delivery.</td>
-</tr>
-
-</table>
 
 <div class="note-box">
 
-<h4>🌍 Industry Example</h4>
+    <h4>Interview Tip</h4>
 
-<p>
+    <p>
 
-In a software company with multiple developers, Jenkins automatically builds, tests and deploys every code update, allowing teams to release new features quickly without manual intervention.
+        <strong>Question:</strong> What is a Jenkins Pipeline?
 
-</p>
+    </p>
+
+    <p>
+
+        <strong>Answer:</strong> A Jenkins Pipeline is a set of automated stages that build, test and deploy an application. It is written as code in a Jenkinsfile and helps automate the complete CI/CD process.
+
+    </p>
+
+</div>
+<!-- ================= JENKINSFILE ================= -->
+
+<section class="doc-section" id="jenkinsfile">
+
+    <h2>
+
+        <i class="fa-solid fa-file-code"></i>
+
+        Jenkinsfile
+
+    </h2>
+
+    <img src="../assets/images/jenkinsfile-workflow.png"
+         alt="Jenkinsfile Workflow">
+
+    <p>
+
+        A <strong>Jenkinsfile</strong> is a text file that contains the instructions for a Jenkins Pipeline. It tells Jenkins what steps to perform, such as building the project, running tests and deploying the application.
+
+    </p>
+
+    <p>
+
+        The Jenkinsfile is usually stored in the project's Git repository along with the source code. This allows every team member to use the same pipeline and keeps the build process consistent across different environments.
+
+    </p>
+
+    <p>
+
+        Instead of configuring jobs manually through the Jenkins dashboard, developers can define the entire pipeline in code. This approach is called <strong>Pipeline as Code</strong>.
+
+    </p>
+
+    <h3>Why Use a Jenkinsfile?</h3>
+
+    <ul class="doc-list">
+
+        <li>Stores the pipeline with the project source code.</li>
+
+        <li>Easy to update and maintain.</li>
+
+        <li>Provides the same build process for every developer.</li>
+
+        <li>Supports version control using Git.</li>
+
+        <li>Reduces manual configuration.</li>
+
+        <li>Improves automation and consistency.</li>
+
+    </ul>
+
+    <h3>Basic Jenkinsfile Example</h3>
+
+    <div class="command-box">
+
+pipeline {<br>
+&nbsp;&nbsp;agent any<br><br>
+
+&nbsp;&nbsp;stages {<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;stage('Build') {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;steps {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;echo 'Building Application'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br><br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;stage('Test') {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;steps {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;echo 'Running Tests'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br><br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;stage('Deploy') {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;steps {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;echo 'Deploying Application'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+
+&nbsp;&nbsp;}<br>
+
+}
+
+    </div>
+
+    <p>
+
+        In this example, Jenkins performs three stages. It first builds the application, then runs the tests and finally deploys the application if the previous stages are completed successfully.
+
+    </p>
+
+    <h3>Real-World Example</h3>
+
+    <p>
+
+        A company stores its Jenkinsfile in the same GitHub repository as its application code. Whenever a developer pushes new code, Jenkins reads the Jenkinsfile and automatically performs the build, testing and deployment process without any manual intervention.
+
+    </p>
+
+</section>
+
+<div class="note-box">
+
+    <h4>Remember</h4>
+
+    <p>
+
+        <strong>Jenkinsfile = Pipeline as Code.</strong> It contains all the instructions needed to build, test and deploy an application.
+
+    </p>
 
 </div>
 
+<div class="note-box">
+
+    <h4>Interview Tip</h4>
+
+    <p>
+
+        <strong>Question:</strong> What is a Jenkinsfile?
+
+    </p>
+
+    <p>
+
+        <strong>Answer:</strong> A Jenkinsfile is a text file that defines a Jenkins Pipeline using code. It contains all the stages and steps required to automate the build, test and deployment process.
+
+    </p>
+
+</div>
+<!-- ================= TYPES OF JENKINS PIPELINE ================= -->
+
+<section class="doc-section" id="types-of-jenkins-pipeline">
+
+    <h2>
+
+        <i class="fa-solid fa-code"></i>
+
+        Types of Jenkins Pipeline
+
+    </h2>
+
+
+    <p>
+
+        Jenkins provides two main types of pipelines: <strong>Declarative Pipeline</strong> and <strong>Scripted Pipeline</strong>. Both are used to automate the software development process, but they differ in syntax, flexibility and complexity.
+
+    </p>
+
+    <p>
+
+        Declarative Pipeline is easier to read and write, making it the preferred choice for beginners and most projects. Scripted Pipeline offers greater flexibility but requires knowledge of the Groovy programming language.
+
+    </p>
+
+    <h3>Declarative Pipeline</h3>
+
+    <p>
+
+        A Declarative Pipeline follows a predefined structure. It is simple to understand and is recommended for most Jenkins users because it provides a clean and organized way to define CI/CD pipelines.
+
+    </p>
+
+    <h3>Scripted Pipeline</h3>
+
+    <p>
+
+        A Scripted Pipeline is written using Groovy scripting. It gives developers more control over the pipeline and allows complex logic, conditions and loops. However, it is more difficult to write and maintain than a Declarative Pipeline.
+
+    </p>
+
+    <h3>Comparison</h3>
+
+    <table class="service-table">
+
+        <tr>
+            <th>Feature</th>
+            <th>Declarative Pipeline</th>
+            <th>Scripted Pipeline</th>
+        </tr>
+
+        <tr>
+            <td>Syntax</td>
+            <td>Simple and structured</td>
+            <td>Groovy-based scripting</td>
+        </tr>
+
+        <tr>
+            <td>Learning</td>
+            <td>Easy for beginners</td>
+            <td>Requires Groovy knowledge</td>
+        </tr>
+
+        <tr>
+            <td>Flexibility</td>
+            <td>Limited but sufficient for most projects</td>
+            <td>Highly flexible</td>
+        </tr>
+
+        <tr>
+            <td>Maintenance</td>
+            <td>Easy to maintain</td>
+            <td>Can become complex</td>
+        </tr>
+
+        <tr>
+            <td>Recommended For</td>
+            <td>Most CI/CD projects</td>
+            <td>Advanced workflows</td>
+        </tr>
+
+    </table>
+
+    <h3>Which Pipeline Should You Use?</h3>
+
+    <p>
+
+        If you are learning Jenkins or working on a standard CI/CD project, use a <strong>Declarative Pipeline</strong>. It is easier to write, easier to understand and follows best practices. Use a <strong>Scripted Pipeline</strong> only when you need advanced logic or greater control over the workflow.
+
+    </p>
+
+    <h3>Real-World Example</h3>
+
+    <p>
+
+        A startup creates a CI/CD pipeline to build and deploy its web application. Since the workflow is simple, the team uses a Declarative Pipeline. A large enterprise with multiple conditions, custom scripts and complex deployment rules uses a Scripted Pipeline for greater flexibility.
+
+    </p>
+
 </section>
+
+<div class="note-box">
+
+    <h4>Remember</h4>
+
+    <p>
+
+        <strong>Declarative Pipeline = Simple and Recommended</strong><br>
+        <strong>Scripted Pipeline = Flexible but More Complex</strong>
+
+    </p>
+
+</div>
+
+<div class="note-box">
+
+    <h4>Interview Tip</h4>
+
+    <p>
+
+        <strong>Question:</strong> What are the two types of Jenkins Pipeline?
+
+    </p>
+
+    <p>
+
+        <strong>Answer:</strong> Jenkins provides Declarative Pipeline and Scripted Pipeline. Declarative Pipeline is simple and recommended for most projects, while Scripted Pipeline is more flexible and is used for advanced automation.
+
+    </p>
+
+</div>
+<!-- ================= JENKINS WITH GITHUB ================= -->
+
+<section class="doc-section" id="jenkins-github">
+
+    <h2>
+
+        <i class="fa-brands fa-github"></i>
+
+        Jenkins with GitHub
+
+    </h2>
+
+    <img src="../assets/images/jenkins-github-integration.png"
+         alt="Jenkins with GitHub">
+
+    <p>
+
+        Jenkins and GitHub are commonly used together to automate the software development process. Developers store their source code in GitHub, while Jenkins automatically builds, tests and deploys the application whenever new code is pushed to the repository.
+
+    </p>
+
+    <p>
+
+        Instead of downloading the latest code and running build commands manually, Jenkins performs these tasks automatically. This saves time, reduces manual work and ensures that every code change is tested before deployment.
+
+    </p>
+
+    <p>
+
+        Jenkins can connect to GitHub using webhooks or by checking the repository at regular intervals. Whenever a change is detected, Jenkins starts the pipeline automatically.
+
+    </p>
+
+    <h3>How Jenkins Works with GitHub</h3>
+
+    <ol class="doc-list">
+
+        <li>A developer writes or updates the application code.</li>
+
+        <li>The code is pushed to a GitHub repository.</li>
+
+        <li>GitHub notifies Jenkins using a webhook.</li>
+
+        <li>Jenkins downloads the latest source code.</li>
+
+        <li>Jenkins builds the application.</li>
+
+        <li>Automated tests are executed.</li>
+
+        <li>If all tests pass, Jenkins deploys the application.</li>
+
+    </ol>
+
+    <h3>Benefits of GitHub Integration</h3>
+
+    <ul class="doc-list">
+
+        <li>Automatically detects code changes.</li>
+
+        <li>Reduces manual build and testing.</li>
+
+        <li>Supports Continuous Integration.</li>
+
+        <li>Improves software quality.</li>
+
+        <li>Provides quick feedback after every code commit.</li>
+
+        <li>Makes team collaboration easier.</li>
+
+    </ul>
+
+    <h3>Real-World Example</h3>
+
+    <p>
+
+        A team is developing an online banking application. Every time a developer pushes new code to GitHub, Jenkins automatically starts the pipeline. It downloads the latest code, builds the application, runs automated tests and deploys it to the testing server. If any test fails, Jenkins immediately notifies the team so the issue can be fixed before the application is released.
+
+    </p>
+
+</section>
+
+<div class="note-box">
+
+    <h4>Remember</h4>
+
+    <p>
+
+        <strong>GitHub stores the code, while Jenkins automatically builds, tests and deploys it.</strong>
+
+    </p>
+
+</div>
+
+<div class="note-box">
+
+    <h4>Interview Tip</h4>
+
+    <p>
+
+        <strong>Question:</strong> How does Jenkins integrate with GitHub?
+
+    </p>
+
+    <p>
+
+        <strong>Answer:</strong> Jenkins connects to a GitHub repository using webhooks or polling. Whenever new code is pushed, Jenkins automatically downloads the latest code, builds the project, runs tests and deploys the application if the build is successful.
+
+    </p>
+
+</div>
+<!-- ================= JENKINS WITH DOCKER ================= -->
+
+<section class="doc-section" id="jenkins-docker">
+
+    <h2>
+
+        <i class="fa-brands fa-docker"></i>
+
+        Jenkins with Docker
+
+    </h2>
+
+    <img src="../assets/images/jenkins-docker-integration.png"
+         alt="Jenkins with Docker">
+
+    <p>
+
+        Jenkins and Docker are often used together in DevOps to automate application deployment. Jenkins handles the automation process, while Docker packages the application and its dependencies into a container that can run consistently on any system.
+
+    </p>
+
+    <p>
+
+        Instead of installing software and libraries manually on every server, Jenkins can automatically build a Docker image and run it as a container. This makes deployment faster, more reliable and easier to manage.
+
+    </p>
+
+    <p>
+
+        By combining Jenkins with Docker, development and operations teams can create a complete CI/CD workflow where applications are built, tested and deployed inside containers.
+
+    </p>
+
+    <h3>How Jenkins Works with Docker</h3>
+
+    <ol class="doc-list">
+
+        <li>A developer pushes code to GitHub.</li>
+
+        <li>Jenkins detects the new code.</li>
+
+        <li>Jenkins starts the pipeline.</li>
+
+        <li>Jenkins builds a Docker image using the Dockerfile.</li>
+
+        <li>The Docker image is tested.</li>
+
+        <li>Jenkins runs the Docker container or deploys it to a server.</li>
+
+    </ol>
+
+    <h3>Benefits of Using Docker with Jenkins</h3>
+
+    <ul class="doc-list">
+
+        <li>Creates the same environment for development and production.</li>
+
+        <li>Automates Docker image creation.</li>
+
+        <li>Reduces deployment errors.</li>
+
+        <li>Makes applications portable across different systems.</li>
+
+        <li>Supports fast and reliable CI/CD pipelines.</li>
+
+        <li>Works well with Kubernetes and cloud platforms.</li>
+
+    </ul>
+
+    <h3>Real-World Example</h3>
+
+    <p>
+
+        A company develops a web application using Docker. Whenever a developer pushes new code to GitHub, Jenkins automatically builds a new Docker image, runs basic tests and starts the updated container on the testing server. If everything works correctly, the same image is later deployed to the production environment.
+
+    </p>
+
+</section>
+
+<div class="note-box">
+
+    <h4>Remember</h4>
+
+    <p>
+
+        <strong>Jenkins automates the process, while Docker packages and runs the application inside containers.</strong>
+
+    </p>
+
+</div>
+
+<div class="note-box">
+
+    <h4>Interview Tip</h4>
+
+    <p>
+
+        <strong>Question:</strong> Why is Docker used with Jenkins?
+
+    </p>
+
+    <p>
+
+        <strong>Answer:</strong> Docker is used with Jenkins to automatically build, test and deploy applications inside containers. This provides a consistent environment, reduces deployment issues and makes the CI/CD process faster and more reliable.
+
+    </p>
+
+</div>
+<!-- ================= JENKINS CI/CD WORKFLOW ================= -->
+
+<section class="doc-section" id="jenkins-cicd-workflow">
+
+    <h2>
+
+        <i class="fa-solid fa-arrows-rotate"></i>
+
+        Jenkins CI/CD Workflow
+
+    </h2>
+
+    <img src="../assets/images/jenkins-cicd-workflow.png"
+         alt="Jenkins CI/CD Workflow">
+
+    <p>
+
+        A Jenkins CI/CD workflow shows how an application moves from source code to deployment automatically. Instead of performing every task manually, Jenkins executes each stage in the correct order whenever developers push new code to the repository.
+
+    </p>
+
+    <p>
+
+        The workflow begins when a developer commits code to GitHub. Jenkins detects the change, downloads the latest source code, builds the application, runs automated tests and deploys the application if every stage is completed successfully.
+
+    </p>
+
+    <p>
+
+        This automated process helps teams release software faster, reduces manual effort and improves application quality by testing every code change before deployment.
+
+    </p>
+
+    <h3>Steps in the Jenkins CI/CD Workflow</h3>
+
+    <ol class="doc-list">
+
+        <li>Developer writes or updates the application code.</li>
+
+        <li>The code is pushed to a GitHub repository.</li>
+
+        <li>GitHub triggers Jenkins using a webhook.</li>
+
+        <li>Jenkins downloads the latest source code.</li>
+
+        <li>The application is built.</li>
+
+        <li>Automated tests are executed.</li>
+
+        <li>If the tests are successful, Jenkins creates a deployment package or Docker image.</li>
+
+        <li>The application is deployed to the target server or cloud platform.</li>
+
+        <li>The team receives a notification about the build result.</li>
+
+    </ol>
+
+    <h3>Benefits of the CI/CD Workflow</h3>
+
+    <ul class="doc-list">
+
+        <li>Automates the complete software delivery process.</li>
+
+        <li>Detects errors before deployment.</li>
+
+        <li>Reduces manual work.</li>
+
+        <li>Delivers software faster.</li>
+
+        <li>Improves application quality and reliability.</li>
+
+        <li>Supports continuous software updates.</li>
+
+    </ul>
+
+    <h3>Real-World Example</h3>
+
+    <p>
+
+        A company develops an online learning platform. Whenever a developer pushes new code to GitHub, Jenkins automatically starts the CI/CD pipeline. It builds the application, runs automated tests, creates a Docker image and deploys the updated version to a testing server. After successful testing, the same application is deployed to the production server, allowing users to access the latest features without manual deployment.
+
+    </p>
+
+</section>
+
+<div class="note-box">
+
+    <h4>Remember</h4>
+
+    <p>
+
+        <strong>Code → Build → Test → Package → Deploy → Monitor</strong>
+
+    </p>
+
+</div>
+
+<div class="note-box">
+
+    <h4>Interview Tip</h4>
+
+    <p>
+
+        <strong>Question:</strong> Explain the Jenkins CI/CD workflow.
+
+    </p>
+
+    <p>
+
+        <strong>Answer:</strong> In a Jenkins CI/CD workflow, developers push code to GitHub, Jenkins automatically builds the application, runs tests, creates a deployment package or Docker image and deploys the application if all stages are successful.
+
+    </p>
+
+</div>
+<!-- ================= POPULAR JENKINS PLUGINS ================= -->
+
+<section class="doc-section" id="jenkins-plugins">
+
+    <h2>
+
+        <i class="fa-solid fa-puzzle-piece"></i>
+
+        Popular Jenkins Plugins
+
+    </h2>
+
+    <p>
+
+        One of the biggest advantages of Jenkins is its large collection of plugins. Plugins add new features and allow Jenkins to integrate with different DevOps tools and cloud platforms. Instead of building every feature from scratch, you can simply install the required plugin and extend Jenkins according to your project needs.
+
+    </p>
+
+    <p>
+
+        Jenkins provides thousands of plugins for source code management, build tools, testing, notifications, cloud services and container platforms. These plugins help automate the complete software delivery process.
+
+    </p>
+
+    <h3>Commonly Used Jenkins Plugins</h3>
+
+    <table class="service-table">
+
+        <tr>
+            <th>Plugin</th>
+            <th>Purpose</th>
+        </tr>
+
+        <tr>
+            <td>Git Plugin</td>
+            <td>Connects Jenkins with Git repositories.</td>
+        </tr>
+
+        <tr>
+            <td>GitHub Plugin</td>
+            <td>Integrates Jenkins with GitHub repositories and webhooks.</td>
+        </tr>
+
+        <tr>
+            <td>Docker Plugin</td>
+            <td>Builds and manages Docker containers.</td>
+        </tr>
+
+        <tr>
+            <td>Maven Integration</td>
+            <td>Builds Java applications using Maven.</td>
+        </tr>
+
+        <tr>
+            <td>Gradle Plugin</td>
+            <td>Supports Gradle-based projects.</td>
+        </tr>
+
+        <tr>
+            <td>Pipeline Plugin</td>
+            <td>Creates and manages Jenkins Pipelines.</td>
+        </tr>
+
+        <tr>
+            <td>Blue Ocean</td>
+            <td>Provides a modern and user-friendly Jenkins interface.</td>
+        </tr>
+
+        <tr>
+            <td>Slack Notification</td>
+            <td>Sends build notifications to Slack channels.</td>
+        </tr>
+
+        <tr>
+            <td>Email Extension</td>
+            <td>Sends email notifications after builds.</td>
+        </tr>
+
+        <tr>
+            <td>SonarQube Scanner</td>
+            <td>Performs code quality analysis.</td>
+        </tr>
+
+    </table>
+
+    <h3>Benefits of Jenkins Plugins</h3>
+
+    <ul class="doc-list">
+
+        <li>Extend Jenkins functionality easily.</li>
+
+        <li>Integrate with popular DevOps tools.</li>
+
+        <li>Automate build, testing and deployment.</li>
+
+        <li>Improve collaboration through notifications.</li>
+
+        <li>Customize Jenkins according to project requirements.</li>
+
+    </ul>
+
+    <h3>Real-World Example</h3>
+
+    <p>
+
+        A DevOps team uses the GitHub Plugin to detect code changes, the Docker Plugin to build container images, the SonarQube Plugin to check code quality and the Slack Plugin to notify the team whenever a build succeeds or fails. Together, these plugins automate the complete CI/CD process.
+
+    </p>
+
+</section>
+
+<div class="note-box">
+
+    <h4>Remember</h4>
+
+    <p>
+
+        <strong>Plugins make Jenkins more powerful by connecting it with different tools and services.</strong>
+
+    </p>
+
+</div>
+
+<div class="note-box">
+
+    <h4>Interview Tip</h4>
+
+    <p>
+
+        <strong>Question:</strong> Why are plugins important in Jenkins?
+
+    </p>
+
+    <p>
+
+        <strong>Answer:</strong> Plugins extend the functionality of Jenkins and allow it to integrate with tools such as Git, GitHub, Docker, Maven, Gradle, SonarQube and Slack, making CI/CD automation easier and more efficient.
+
+    </p>
+
+</div>
+<!-- ================= COMMON JENKINS COMMANDS ================= -->
+
+<section class="doc-section" id="jenkins-commands">
+
+    <h2>
+
+        <i class="fa-solid fa-terminal"></i>
+
+        Common Jenkins Commands
+
+    </h2>
+
+
+    <p>
+
+        Jenkins provides several commands that help administrators and DevOps engineers manage the Jenkins server. These commands are commonly used to start, stop, restart and check the status of the Jenkins service, especially on Linux systems.
+
+    </p>
+
+    <p>
+
+        Knowing these basic commands is useful while installing Jenkins, troubleshooting issues or managing Jenkins on a remote server.
+
+    </p>
+
+    <h3>Frequently Used Jenkins Commands</h3>
+
+    <table class="service-table">
+
+        <tr>
+            <th>Command</th>
+            <th>Purpose</th>
+        </tr>
+
+        <tr>
+            <td><code>sudo systemctl start jenkins</code></td>
+            <td>Starts the Jenkins service.</td>
+        </tr>
+
+        <tr>
+            <td><code>sudo systemctl stop jenkins</code></td>
+            <td>Stops the Jenkins service.</td>
+        </tr>
+
+        <tr>
+            <td><code>sudo systemctl restart jenkins</code></td>
+            <td>Restarts the Jenkins service.</td>
+        </tr>
+
+        <tr>
+            <td><code>sudo systemctl status jenkins</code></td>
+            <td>Displays the current status of Jenkins.</td>
+        </tr>
+
+        <tr>
+            <td><code>sudo systemctl enable jenkins</code></td>
+            <td>Starts Jenkins automatically after system boot.</td>
+        </tr>
+
+        <tr>
+            <td><code>java -jar jenkins.war</code></td>
+            <td>Runs Jenkins using the WAR file.</td>
+        </tr>
+
+    </table>
+
+    <h3>Useful Commands</h3>
+
+    <div class="command-box">
+
+sudo systemctl status jenkins
+
+    </div>
+
+    <p>
+
+        Checks whether the Jenkins service is running correctly.
+
+    </p>
+
+    <div class="command-box">
+
+sudo systemctl restart jenkins
+
+    </div>
+
+    <p>
+
+        Restarts Jenkins after making configuration changes.
+
+    </p>
+
+    <div class="command-box">
+
+sudo systemctl start jenkins
+
+    </div>
+
+    <p>
+
+        Starts the Jenkins service if it is stopped.
+
+    </p>
+
+    <h3>Real-World Example</h3>
+
+    <p>
+
+        A DevOps engineer installs a new Jenkins plugin. After the installation, the engineer restarts the Jenkins service using the <strong>sudo systemctl restart jenkins</strong> command so that the changes take effect.
+
+    </p>
+
+</section>
+
+<div class="note-box">
+
+    <h4>Remember</h4>
+
+    <p>
+
+        <strong>start → stop → restart → status</strong> are the most commonly used Jenkins service commands.
+
+    </p>
+
+</div>
+
+<div class="note-box">
+
+    <h4>Interview Tip</h4>
+
+    <p>
+
+        <strong>Question:</strong> Which command is used to check the status of Jenkins?
+
+    </p>
+
+    <p>
+
+        <strong>Answer:</strong> The command <code>sudo systemctl status jenkins</code> is used to check whether the Jenkins service is running successfully.
+
+    </p>
+
+</div>
+<!-- ================= REFERENCES ================= -->
+
+<section class="doc-section" id="references">
+
+    <h2>
+
+        <i class="fa-solid fa-book"></i>
+
+        References
+
+    </h2>
+
+   
+
+    <ul class="doc-list">
+
+        <li>
+
+            <a href="https://www.jenkins.io/"
+               target="_blank">
+
+                Jenkins Official Website
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="https://www.jenkins.io/doc/"
+               target="_blank">
+
+                Jenkins Official Documentation
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="https://www.jenkins.io/doc/book/pipeline/"
+               target="_blank">
+
+                Jenkins Pipeline Documentation
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="https://www.jenkins.io/doc/book/installing/"
+               target="_blank">
+
+                Jenkins Installation Guide
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="https://www.jenkins.io/doc/book/using/using-jenkins/"
+               target="_blank">
+
+                Using Jenkins
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="https://www.jenkins.io/doc/book/managing/plugins/"
+               target="_blank">
+
+                Jenkins Plugins Documentation
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="https://git-scm.com/doc"
+               target="_blank">
+
+                Git Documentation
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="https://docs.docker.com/"
+               target="_blank">
+
+                Docker Documentation
+
+            </a>
+
+        </li>
+
+    </ul>
+
+</section>
+
+<footer class="doc-footer">
+
+    <p>
+
+        © 2026 DevOps Learning Hub | Created by Ishita Gupta
+
+    </p>
+
+</footer>
